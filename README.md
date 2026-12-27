@@ -19,7 +19,7 @@ Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar
 3. Peça a missão 1 com número: lista, abordados, responderam, reunião, proposta, pago, R$.
 
 ## Regras da casa
-- Prova é número. Nome forte é marca, não promessa de resultado.
+- Nome forte é marca, não promessa de resultado. O que vale é cliente respondendo, reunião marcada e venda fechada.
 - Script que chama serviço externo só roda com aprovação e custo mostrados antes.
 - Chave, senha e código nunca em conversa aberta.
 - Não inventar número, depoimento, prazo ou escassez.

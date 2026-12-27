@@ -125,7 +125,7 @@
 
 - **O que faz:** E-mail frio, assunto, bullet americano e funil de e-mail pra transformar lista com gatilho em conversa e reunião.
 - **Pra quem é:** Quem vende serviço B2B pra clínica, construtora, engenharia, loja e empresa local.
-- **Como vira dinheiro:** Conversa qualificada vira reunião, proposta e mensalidade. Nome é marca; prova é número.
+- **Como vira dinheiro:** Conversa qualificada vira reunião, proposta e mensalidade. Nome é marca; o que vale é conversa virando reunião e venda.
 - **Pedido pronto pra copiar:** `Monte minha máquina de e-mails pra vender [serviço] pra [nicho] em [cidade]: lista com gatilho, assuntos, 4 e-mails e métrica.`
 - Pasta (slug técnico): `maquina-emails-vende-milhoes`
 

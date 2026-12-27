@@ -1,11 +1,11 @@
 ---
 name: maquina-emails-vende-milhoes
-description: A Máquina de E-mails que Vende Milhões — cold email B2B, bullets americanos de curiosidade, funis de e-mail, assuntos, sequências e alternativas free. Use para achar cliente por e-mail, escrever swipe, montar funil de nutrição/venda e medir conversa qualificada. Nunca prometer milhões nem resultado; nome é marca, prova é número.
+description: A Máquina de E-mails que Vende Milhões — cold email B2B, bullets americanos de curiosidade, funis de e-mail, assuntos, sequências e alternativas free. Use para achar cliente por e-mail, escrever swipe, montar funil de nutrição/venda e medir conversa qualificada. Nunca prometer milhões nem resultado; nome é marca; o que vale é conversa virando reunião e venda.
 ---
 
 # A Máquina de E-mails que Vende Milhões
 
-Nome é marca. Prova é número: abordados → responderam → reunião → proposta → pago → R$.
+Nome é marca. O caminho que importa: abordados → responderam → reunião → proposta → pago → R$.
 Nunca inventar resultado, depoimento, escassez, prazo ou número. Sem prova, marcar [PREENCHER].
 
 ## Sistema em 1 frase
