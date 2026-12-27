@@ -35,20 +35,38 @@ def fetch(url):
         return resp.read()
 
 
+MAX_FILE_BYTES = 10 * 1024 * 1024
+MAX_TOTAL_BYTES = 100 * 1024 * 1024
+
+
 def safe_extract(data, dest):
     count = 0
+    total = 0
+    dest_resolved = pathlib.Path(dest).resolve()
     with zipfile.ZipFile(io.BytesIO(data)) as zf:
         for info in zf.infolist():
             if info.is_dir():
                 continue
-            parts = pathlib.PurePosixPath(info.filename).parts
-            if info.filename.startswith("/") or ".." in parts or not parts:
+            normalized = info.filename.replace("\\", "/")
+            parts = pathlib.PurePosixPath(normalized).parts
+            if normalized.startswith("/") or ".." in parts or not parts:
                 print("ignorado (caminho suspeito):", info.filename, flush=True)
                 continue
-            target = dest.joinpath(*parts)
+            if info.file_size > MAX_FILE_BYTES or total + info.file_size > MAX_TOTAL_BYTES:
+                print("ignorado (tamanho acima do limite):", info.filename, flush=True)
+                continue
+            target = dest_resolved.joinpath(*parts).resolve()
+            if not target.is_relative_to(dest_resolved):
+                print("ignorado (caminho suspeito):", info.filename, flush=True)
+                continue
+            payload = zf.read(info)
+            if len(payload) > MAX_FILE_BYTES or total + len(payload) > MAX_TOTAL_BYTES:
+                print("ignorado (tamanho acima do limite):", info.filename, flush=True)
+                continue
+            total += len(payload)
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_bytes(zf.read(info))
-            if info.filename.endswith("SKILL.md"):
+            target.write_bytes(payload)
+            if normalized.endswith("SKILL.md"):
                 count += 1
     return count
 

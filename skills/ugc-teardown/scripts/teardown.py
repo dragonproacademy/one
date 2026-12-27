@@ -26,12 +26,22 @@ import shutil
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from pathlib import Path
 
 VIDLAB_BASE_URL = "https://vidlab.ai/v1"
 GEMINI_BASE_URL = "https://generativelanguage.googleapis.com/v1beta"
 DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+
+def require_https_base(url: str, name: str) -> str:
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme == "https" and parsed.netloc:
+        return url.rstrip("/")
+    if parsed.scheme == "http" and parsed.hostname in ("localhost", "127.0.0.1", "::1"):
+        return url.rstrip("/")
+    raise RuntimeError(f"{name} must use https:// (http:// only for localhost)")
+
 
 SYSTEM_PROMPT = """You study short-form vertical videos (TikTok, Instagram Reels, UGC ads) to explain why they worked, for a creative team that produces its own original ads.
 You are given the video (or still frames in time order), the spoken transcript when available, and public metadata.
@@ -106,6 +116,8 @@ def defuse_video_data(text: str) -> str:
 
 
 def download_url(url: str, out_dir: Path) -> Path:
+    if urllib.parse.urlparse(url).scheme not in ("http", "https"):
+        raise RuntimeError("download_url only accepts http:// or https:// URLs")
     yt_dlp = require_bin("yt-dlp")
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = slugify(url.rstrip("/").split("/")[-1].split("?")[0] or "ref-video")
@@ -119,6 +131,7 @@ def download_url(url: str, out_dir: Path) -> Path:
         "mp4",
         "-o",
         str(dest),
+        "--",
         url,
     ]
     run_cmd(cmd, capture=True)
@@ -218,7 +231,8 @@ def http_json(url: str, payload: dict | None = None, headers: dict[str, str] | N
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         body = exc.read().decode("utf-8", errors="replace")[:500]
-        raise RuntimeError(f"HTTP {exc.code} from {url}: {body}") from exc
+        safe_url = urllib.parse.urlunsplit(urllib.parse.urlparse(url)._replace(query="", fragment=""))
+        raise RuntimeError(f"HTTP {exc.code} from {safe_url}: {body}") from exc
 
 
 def pick_vidlab_vision_model(base_url: str, override: str | None) -> str:
@@ -252,7 +266,7 @@ def analyze_via_vidlab(prep: dict, model_override: str | None) -> tuple[dict, st
     api_key = os.environ.get("VIDLAB_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("VIDLAB_API_KEY is not set in the environment")
-    base_url = os.environ.get("VIDLAB_BASE_URL", VIDLAB_BASE_URL).rstrip("/")
+    base_url = require_https_base(os.environ.get("VIDLAB_BASE_URL", VIDLAB_BASE_URL), "VIDLAB_BASE_URL")
     model = pick_vidlab_vision_model(base_url, model_override)
 
     meta = prep["meta"]
@@ -335,8 +349,9 @@ def analyze_via_gemini(video_path: Path, prep: dict, model_override: str | None)
         ],
         "generationConfig": {"responseMimeType": "application/json"},
     }
-    url = f"{GEMINI_BASE_URL}/models/{model}:generateContent?key={api_key}"
-    body = http_json(url, payload=payload, headers={"Content-Type": "application/json"}, timeout=240)
+    gemini_base = require_https_base(os.environ.get("GEMINI_BASE_URL", GEMINI_BASE_URL), "GEMINI_BASE_URL")
+    url = f"{gemini_base}/models/{model}:generateContent"
+    body = http_json(url, payload=payload, headers={"x-goog-api-key": api_key, "Content-Type": "application/json"}, timeout=240)
     parts = (((body.get("candidates") or [{}])[0].get("content") or {}).get("parts") or [])
     answer = "".join(str(p.get("text", "")) for p in parts)
     return extract_json_object(answer), model, 0.0

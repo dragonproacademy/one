@@ -26,6 +26,7 @@ import pathlib
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -55,6 +56,9 @@ def build_body(prompt, refs, aspect, size):
 def call(body):
     key = require("GEMINI_API_KEY", "去 Google AI Studio 创建 API Key")
     base = setting("GEMINI_BASE_URL", DEFAULT_BASE).rstrip("/")
+    _parsed = urllib.parse.urlparse(base)
+    if not ((_parsed.scheme == "https" and _parsed.netloc) or (_parsed.scheme == "http" and _parsed.hostname in ("localhost", "127.0.0.1", "::1"))):
+        raise SystemExit("GEMINI_BASE_URL must use https:// (http:// only for localhost)")
     model = setting("GEMINI_IMAGE_MODEL", DEFAULT_MODEL)
     req = urllib.request.Request(
         f"{base}/v1beta/models/{model}:generateContent",

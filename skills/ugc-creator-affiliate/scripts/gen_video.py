@@ -99,7 +99,13 @@ def final_prompt(text, lang, audio):
 
 
 def base_url():
-    return setting("MUSE2API_BASE", "http://127.0.0.1:18610").rstrip("/")
+    url = setting("MUSE2API_BASE", "http://127.0.0.1:18610").rstrip("/")
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme == "https" and parsed.netloc:
+        return url
+    if parsed.scheme == "http" and parsed.hostname in ("localhost", "127.0.0.1", "::1"):
+        return url
+    raise SystemExit("MUSE2API_BASE must use https:// (http:// only for localhost)")
 
 
 def headers():
@@ -133,7 +139,14 @@ def download(url, out):
     parsed = urllib.parse.urlparse(url)
     if parsed.path.startswith("/v1/media/"):
         url = base_url() + parsed.path
-    req = urllib.request.Request(url, headers={"Authorization": headers()["Authorization"]})
+        parsed = urllib.parse.urlparse(url)
+    if parsed.scheme not in ("http", "https"):
+        raise RuntimeError("download only accepts http:// or https:// URLs")
+    base = urllib.parse.urlparse(base_url())
+    dl_headers = {}
+    if (parsed.scheme, parsed.netloc) == (base.scheme, base.netloc):
+        dl_headers["Authorization"] = headers()["Authorization"]
+    req = urllib.request.Request(url, headers=dl_headers)
     tmp = out.with_suffix(out.suffix + ".part")
     with urllib.request.urlopen(req, timeout=300) as resp, open(tmp, "wb") as f:
         f.write(resp.read())

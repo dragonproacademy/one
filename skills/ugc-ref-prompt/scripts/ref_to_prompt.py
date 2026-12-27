@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 import uuid
 from pathlib import Path
@@ -30,6 +31,15 @@ from pathlib import Path
 VIDLAB_BASE_URL = "https://vidlab.ai/v1"
 MAX_PROMPT_CHARS = 2000
 MAX_PINS = 8
+
+def require_https_base(url: str, name: str) -> str:
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme == "https" and parsed.netloc:
+        return url.rstrip("/")
+    if parsed.scheme == "http" and parsed.hostname in ("localhost", "127.0.0.1", "::1"):
+        return url.rstrip("/")
+    raise RuntimeError(f"{name} must use https:// (http:// only for localhost)")
+
 
 DESCRIBE_SYSTEM = f"""You write the text prompt for an image model that makes realistic phone-shot UGC photos.
 You are shown reference pins a creative director saved to a moodboard, plus a short brief.
@@ -88,7 +98,8 @@ def http_json(url: str, payload: dict | None = None, headers: dict[str, str] | N
             return json.loads(resp.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         body = exc.read().decode("utf-8", errors="replace")[:500]
-        raise RuntimeError(f"HTTP {exc.code} from {url}: {body}") from exc
+        safe_url = urllib.parse.urlunsplit(urllib.parse.urlparse(url)._replace(query="", fragment=""))
+        raise RuntimeError(f"HTTP {exc.code} from {safe_url}: {body}") from exc
 
 
 def pick_vision_model(base_url: str, override: str | None) -> str:
@@ -195,8 +206,16 @@ def draft_prompt(
     return prompt, model, price
 
 
-def download_file(url: str, dest: Path, headers: dict[str, str] | None = None) -> None:
-    req = urllib.request.Request(url, headers=headers or {})
+def download_file(url: str, dest: Path, headers: dict[str, str] | None = None, trusted_base: str | None = None) -> None:
+    parsed = urllib.parse.urlparse(url)
+    if parsed.scheme not in ("http", "https"):
+        raise RuntimeError("download_file only accepts http:// or https:// URLs")
+    safe_headers = dict(headers or {})
+    if "Authorization" in safe_headers:
+        trusted = urllib.parse.urlparse(trusted_base or "")
+        if (parsed.scheme, parsed.netloc) != (trusted.scheme, trusted.netloc):
+            safe_headers.pop("Authorization", None)
+    req = urllib.request.Request(url, headers=safe_headers)
     with urllib.request.urlopen(req, timeout=120) as resp:
         dest.write_bytes(resp.read())
 
@@ -269,7 +288,7 @@ def generate_images(
         if outputs and isinstance(outputs[0], dict) and outputs[0].get("url"):
             download_file(str(outputs[0]["url"]), dest)
         else:
-            download_file(f"{base_url}/generations/{gen_id}/content", dest, headers={"Authorization": f"Bearer {api_key}"})
+            download_file(f"{base_url}/generations/{gen_id}/content", dest, headers={"Authorization": f"Bearer {api_key}"}, trusted_base=base_url)
         saved.append(dest)
         print(f"  [{idx}/{takes}] saved -> {dest}")
     return saved
@@ -299,7 +318,7 @@ def main(argv: list[str]) -> int:
     api_key = os.environ.get("VIDLAB_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("VIDLAB_API_KEY is not set in the environment")
-    base_url = os.environ.get("VIDLAB_BASE_URL", VIDLAB_BASE_URL).rstrip("/")
+    base_url = require_https_base(os.environ.get("VIDLAB_BASE_URL", VIDLAB_BASE_URL), "VIDLAB_BASE_URL")
 
     pin_paths = [Path(p).resolve() for p in args.pins[:MAX_PINS]]
     for p in pin_paths:
