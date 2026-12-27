@@ -1,5 +1,7 @@
 # ONE — 42 Funcionários Digitais
 
+![ONE](capa-repo-one.webp)
+
 
 Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar, proteger e reter.
 
