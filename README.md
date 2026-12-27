@@ -1,7 +1,5 @@
 # ONE — 42 Funcionários Digitais
 
-![ONE](capa-repo-one.webp)
-
 
 Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar, proteger e reter.
 
@@ -25,3 +23,81 @@ Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar
 - Script que chama serviço externo só roda com aprovação e custo mostrados antes.
 - Chave, senha e código nunca em conversa aberta.
 - Não inventar número, depoimento, prazo ou escassez.
+
+## Instalar por CLI
+
+Um comando baixa o sistema inteiro:
+
+```bash
+git clone https://github.com/dragonproacademy/one.git && cd one
+```
+
+Depois instala as 42 skills na ferramenta que tu já usa:
+
+```bash
+./install.sh claude      # Claude Code  -> ~/.claude/skills
+./install.sh cursor      # Cursor       -> .cursor/rules + skills/
+./install.sh codex       # Codex        -> ~/.codex/skills
+./install.sh antigravity # Antigravity  -> ~/.gemini/skills
+./install.sh opencode    # OpenCode     -> ~/.config/opencode/skills
+./install.sh grok        # Grok/bots    -> usa AGENTS.md na raiz
+./install.sh all         # tudo de uma vez
+```
+
+No Windows (PowerShell):
+
+```powershell
+git clone https://github.com/dragonproacademy/one.git; cd one
+./install.ps1 claude
+```
+
+Sem git? Baixa o ZIP em **Code > Download ZIP**, abre a pasta e roda o mesmo comando.
+
+## Os 42 funcionários
+
+| # | Funcionário | O que faz | Pasta |
+|---|---|---|---|
+| 1 | **Descubra Se Vende Antes de Gastar** | Ensina a perguntar do jeito certo pra saber se a pessoa quer mesmo comprar, sem cair em elogio vazio. | `mom-test-pro` |
+| 2 | **Conheça Seu Comprador de Verdade** | Desenha quem é seu comprador: o que ele sofre, o que ele quer e o que ele já tentou. | `customer-avatar-builder` |
+| 3 | **Veja o Que o Concorrente Faz Pra Vender** | Abre o anúncio e a página do concorrente e mostra o truque que ele usa pra vender. | `competitor-ad-intel` |
+| 4 | **Copie o Que Já Vende e Faça Melhor** | Pega de 3 a 5 concorrentes que já vendem, compara lado a lado e monta seu caminho até a primeira venda. | `robe` |
+| 5 | **O Que Faz o Cliente Dizer Sim** | Mostra as 7 coisas que a cabeça do cliente precisa ver antes de abrir a carteira. | `brain-audit` |
+| 6 | **Foco Total no Que Dá Dinheiro** | Corta a distração e aponta a única coisa que merece sua energia hoje. | `cerebro-de-midas` |
+| 7 | **Conselho Direto Pra Decidir Sem Travar** | Olha seu momento e dá o conselho reto: o que fazer, o que largar e o próximo passo. | `conselheiro` |
+| 8 | **Saia do Travamento e Execute** | Transforma a cabeça travada num plano de uma página, com número e prazo. | `pandora-mindset-engine` |
+| 9 | **Conselho dos Maiores Vendedores do Mundo** | Um conselho com 8 mestres de venda e negócio pra opinar na sua oferta, preço e caminho. | `billion-dollar-business-generica` |
+| 10 | **Oferta Insana** | Escreve a página, o anúncio e a mensagem que fazem a pessoa querer comprar. | `copy-ofertas-irresistiveis` |
+| 11 | **Fábrica de Funcionários Digitais** | Cria um funcionário de IA novo, do zero, pra fazer uma tarefa do seu negócio todo dia. | `fabrica-de-mentes` |
+| 12 | **Máquina de Cliente Todo Dia** | Sistema pra negócio local receber cliente todo dia: acha a empresa, mostra onde ela perde cliente, entrega um presente e fecha. | `sistema-cliente-todo-dia` |
+| 13 | **A Máquina de E-mails que Vende Milhões** | E-mail frio, assunto, bullet americano e funil de e-mail pra transformar lista com gatilho em conversa e reunião. | `maquina-emails-vende-milhoes` |
+| 14 | **Vídeos Que Parecem Cliente Real** | Passo a passo pra criar vídeo estilo cliente de verdade falando do produto, com IA. | `brain-ugc-kit` |
+| 15 | **Vídeo Falando Pra Câmera Sem Aparecer** | Cria o vídeo de uma pessoa falando do seu produto, sem você precisar gravar. | `muse-ugc-video` |
+| 16 | **Vendedor Virtual Que Não Cansa** | Cria um personagem fixo que apresenta seus produtos em vídeo e foto, sempre com a mesma cara. | `ugc-creator-affiliate` |
+| 17 | **Roteiro Curto Que Prende e Vende** | Escreve o roteiro do vídeo curto: os 3 primeiros segundos prendem, o resto vende. | `ugc-scriptwriter` |
+| 18 | **Desmonte o Vídeo Que Vendeu Muito** | Abre um vídeo que bombou e mostra, segundo a segundo, por que ele funcionou. | `ugc-teardown` |
+| 19 | **Copie o Estilo da Foto Perfeita** | Olha uma foto de referência e escreve a receita pra gerar outra no mesmo estilo. | `ugc-ref-prompt` |
+| 20 | **Foto Vira Receita Pra Recriar Igual** | Transforma uma foto que você gostou na receita pronta pra recriar parecida. | `photo-reverse-prompt` |
+| 21 | **Edição de Vídeo Que Segura o Dedo** | Monta e corta o vídeo no ritmo certo, com legenda no lugar certo e sem parte morta. | `ugc-montage` |
+| 22 | **Vídeo Limpo e Leve Pra Postar** | Deixa o vídeo no tamanho e qualidade certos pra cada rede, sem ficar pesado nem borrado. | `video-pro` |
+| 23 | **Página Bonita Sem Cara de Robô** | Limpa a página ou tela tirando o enfeite inútil e deixando só o que ajuda a vender. | `deslop-ui` |
+| 24 | **Código Simples Sem Enrolação** | Faz o programa do jeito mais simples que funciona, sem inventar complicação. | `ponytail` |
+| 25 | **Anúncios Mega Lucrativos no Instagram e Facebook** | Monta o plano completo do anúncio: pra quem mostrar, quanto gastar e o que o vídeo precisa dizer. | `meta-ads-planner` |
+| 26 | **Texto de Anúncio Que Faz Clicar** | Escreve o texto do anúncio em 3 versões fortes, prontas pra testar. | `meta-ads-writer` |
+| 27 | **Apareça Quando o Cliente Procura Pra Comprar** | Escreve o anúncio do Google que aparece na hora em que a pessoa já quer comprar. | `google-ads-writer` |
+| 28 | **Campanha no Google Montada do Zero** | Monta a estrutura inteira da campanha do Google, pronta pra ligar. | `campaign-architect` |
+| 29 | **Descubra o Que o Cliente Digita Pra Comprar** | Lista as palavras que a pessoa digita no Google quando está pronta pra comprar. | `keyword-research` |
+| 30 | **Corte o Gasto Inútil do Google** | Olha onde seu dinheiro do Google foi parar e corta o clique que não vira cliente. | `search-terms-miner` |
+| 31 | **Raio-X da Conta de Anúncio** | Passa a conta de anúncio inteira no raio-X e lista os consertos na ordem do dinheiro. | `account-audit` |
+| 32 | **Saiba Quando Aumentar ou Cortar o Anúncio** | Diz, com número na mesa, onde pôr mais dinheiro e onde cortar. | `budget-scaling-advisor` |
+| 33 | **Conte Cada Venda Sem Errar** | Garante que cada venda e cada mensagem sejam contadas uma vez só, sem furo. | `conversion-tracking-setup` |
+| 34 | **O Fechador: Conversa Que Vira Contrato** | Estrategista de venda que monta a oferta, quebra a objeção e fecha o contrato. | `doctor-sales-alfred` |
+| 35 | **Reunião Hoje, Entrega Amanhã** | Cliente agenda, a reunião é registrada, e a proposta com a primeira entrega sai em até 24 horas. | `reuniao-max` |
+| 36 | **Relatório Que o Cliente Entende e Renova** | Transforma número chato em relatório simples que o cliente lê e entende o valor. | `client-report-writer` |
+| 37 | **Pague Menos Imposto Dentro da Lei** | Mostra onde sua empresa paga imposto a mais e o caminho legal pra pagar menos e proteger o que é seu. | `anti-leon` |
+| 38 | **General da Estratégia Pra Vencer Sem Brigar** | Um conselho de guerra que analisa sua situação e entrega um plano de batalha com prazo. | `napoleon` |
+| 39 | **Saia da Dívida e Faça o Dinheiro Trabalhar** | Organiza o dinheiro da casa: corta o vazamento, monta a reserva e faz sobrar pra investir. | `liberdade-financeira` |
+| 40 | **Mentor do Dinheiro e da Liberdade** | Mentor financeiro direto: patrimônio, liberdade e cabeça de quem constrói riqueza. | `senhor-x-financial-advisor-v4` |
+| 41 | **Cliente Feliz Que Compra de Novo** | Cuida do cliente depois da venda: acompanha o resultado, pede a prova e oferece o próximo passo. | `pos-venda-max` |
+| 42 | **Dinheiro Todo Mês Sem Caçar Cliente Novo** | Sistema pra cliente ficar, renovar e gastar mais, em vez de cancelar em silêncio. | `retencao-receita-recorrente` |
+
+Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
