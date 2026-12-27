@@ -1,0 +1,703 @@
+{
+  "playbook": [
+    {
+      "t": "Pick a format that already won",
+      "s": "Never invent. Find an outlier and reverse engineer it.",
+      "b": [
+        [
+          "Why",
+          "Most AI UGC flops because the format was made up. A format that already got 10× its account's average views has proven psychology baked in. Your job is to copy the structure, not the content."
+        ],
+        [
+          "Do this",
+          [
+            "Find 20 outlier UGC ads in your niche (10× the account average or more). darkugc, TikTok Creative Center and the Meta Ad Library are the fastest sources.",
+            "For each one write down: the first 3 words, the first visual, the length, the moment the product appears, and the CTA.",
+            "Group them into 3 formats you'll test, e.g. 'talking head confession', 'green screen reaction', 'POV problem to fix'.",
+            "Pick ONE to start. Master it before adding a second."
+          ]
+        ],
+        [
+          "Watch for",
+          "Copying the exact script word for word. Copy the beats and the timing, then rewrite it for your product."
+        ]
+      ],
+      "r": "No outlier reference, no video."
+    },
+    {
+      "t": "Build a creator that stays the same",
+      "s": "One face, one setting, one voice. Consistency is the whole trick.",
+      "b": [
+        [
+          "Why",
+          "People trust a face they've seen before. If your creator's face shifts between clips, the ad reads as AI instantly and trust is gone."
+        ],
+        [
+          "Do this",
+          [
+            "Write an identity block: age, skin tone, hair, eyes, 2–3 distinct features (freckles, a nose ring, a chipped tooth). Keep it under 40 words.",
+            "Generate a character sheet: front, 3/4 left, 3/4 right, profile, neutral and smiling. Prompt #1–#4 in the library.",
+            "Save the best 3 images as your reference set. Every future generation uses them.",
+            "Pick a home setting (bedroom, car, kitchen) and reuse it for 80% of videos."
+          ]
+        ],
+        [
+          "Watch for",
+          "Over-describing. Too many details make the model drift. Fewer, sharper features stay consistent."
+        ]
+      ],
+      "r": "Paste the exact same identity block into every prompt. Never paraphrase it."
+    },
+    {
+      "t": "Engineer the hook",
+      "s": "The first 1.5 seconds decide everything.",
+      "b": [
+        [
+          "Why",
+          "Viewers decide to scroll before they hear a full sentence. The hook is a visual plus a line plus on-screen text, all hitting at once."
+        ],
+        [
+          "Do this",
+          [
+            "Start mid-action: already talking, already holding the phone, already reacting. No 'hey guys'.",
+            "Make the on-screen text a different angle from the spoken line, so they double up instead of repeating.",
+            "Write 10 hooks for every ad. Use the script vault categories: curiosity, call-out, confession, contrarian, result-first.",
+            "Put the product or the payoff in frame by second 3."
+          ]
+        ],
+        [
+          "Watch for",
+          "Hooks that need context. If a stranger can't get it with the sound off, rewrite it."
+        ]
+      ],
+      "r": "Every ad ships with at least 3 hook variations."
+    },
+    {
+      "t": "Write the script",
+      "s": "Hook → problem → turn → proof → CTA in 15–30 seconds.",
+      "b": [
+        [
+          "The structure",
+          [
+            "HOOK (0–2s): pattern break and a promise.",
+            "PROBLEM (2–7s): one specific, relatable pain. Specific beats general: 'I had $11 left on the 20th' beats 'saving is hard'.",
+            "TURN (7–12s): 'then I found…' with the product on screen.",
+            "PROOF (12–22s): show it working. A screen recording, a before/after, a number.",
+            "CTA (last 3s): one action, said casually: 'it's free, link's in my bio'."
+          ]
+        ],
+        [
+          "Voice",
+          "Write how people talk: short words, fragments, filler that sounds real ('like', 'honestly', 'ok so'). Read it out loud. If it sounds like an ad, cut it."
+        ],
+        [
+          "Watch for",
+          "Feature lists. Pick ONE feature that solves the ONE problem in the hook."
+        ]
+      ],
+      "r": "One ad = one problem = one feature."
+    },
+    {
+      "t": "Generate consistent stills",
+      "s": "Images first, video second. Always.",
+      "b": [
+        [
+          "Why",
+          "It's cheaper to fix a bad image than a bad video. Lock the look in stills and treat video as animating a frame you already approved."
+        ],
+        [
+          "Do this",
+          [
+            "Generate the first frame of every shot as an image, using your reference set and identity block.",
+            "Use phone-camera language: 'shot on iPhone front camera, slight wide-angle distortion, natural window light'. Avoid 'cinematic', '8k' and 'masterpiece', because they make it look like an ad.",
+            "Add imperfections on purpose: flyaway hairs, a slightly messy background, uneven light, skin texture.",
+            "Generate 4, pick 1. Check hands, teeth, earrings and text before moving on."
+          ]
+        ],
+        [
+          "Watch for",
+          "Perfect skin and perfect lighting. Real UGC is slightly unflattering."
+        ]
+      ],
+      "r": "If the still doesn't pass as a real phone photo, don't animate it."
+    },
+    {
+      "t": "Image to video: make it move like a phone",
+      "s": "Micro-motion sells realism.",
+      "b": [
+        [
+          "Do this",
+          [
+            "Describe camera motion like a handheld phone: 'subtle handheld shake, slight drift, the creator adjusts the grip'.",
+            "Add micro-expressions: blinks, eyebrow raises, a small head tilt, glancing away then back.",
+            "Keep shots 3–5 seconds. Long generations drift. Cut between them like a real creator would.",
+            "For product shots, describe exactly how the hand holds the product and keep the motion simple."
+          ]
+        ],
+        [
+          "Watch for",
+          "Big movements (walking, spinning, standing up). They break faces and hands. Talking-head energy is where AI looks most real."
+        ]
+      ],
+      "r": "Small motion, short clips, many cuts."
+    },
+    {
+      "t": "Voice and lip sync",
+      "s": "Bad audio kills more AI ads than bad visuals.",
+      "b": [
+        [
+          "Do this",
+          [
+            "Choose one voice that matches the face and keep it forever. Same as the identity block.",
+            "Write the script with pauses and fillers. Generate the voice in short chunks (1–2 sentences) so the delivery stays natural.",
+            "Add room tone: a quiet background, a faint fan or street noise. Dead-silent backgrounds sound fake.",
+            "Lip sync the talking shots only. B-roll and screen recordings carry the voice as voiceover."
+          ]
+        ],
+        [
+          "Watch for",
+          "Over-acted, radio-host delivery. Prompt for 'casual, slightly tired, talking to a friend'."
+        ]
+      ],
+      "r": "If it sounds like an ad read, regenerate it."
+    },
+    {
+      "t": "Edit for retention",
+      "s": "Captions, cuts, proof.",
+      "b": [
+        [
+          "Do this",
+          [
+            "A cut or visual change every 1.5–3 seconds.",
+            "Burned-in captions, 2–4 words at a time, centered in the upper-middle (clear of UI).",
+            "Show the product for real: a screen recording of the app, the product in hand, a result on screen.",
+            "Use 1 trending, low-volume sound under the voice. The voice is always the loudest thing.",
+            "End on the CTA frame. No outro, no logo slate."
+          ]
+        ],
+        [
+          "Watch for",
+          "Polish. Hard transitions and fancy templates read as an ad. Plain jump cuts read as a person."
+        ]
+      ],
+      "r": "It should look like it was edited on a phone in 10 minutes."
+    },
+    {
+      "t": "Post like a creator, not a brand",
+      "s": "Volume, warm accounts, clean testing.",
+      "b": [
+        [
+          "Do this",
+          [
+            "Run 2–5 creator accounts per product, each with its own creator identity.",
+            "Warm each new account for 5–7 days: watch and engage in your niche before posting.",
+            "Post 1–3 times a day per account. Consistency beats bursts.",
+            "Test ONE variable at a time: same video, new hook. Or same hook, new format.",
+            "Write captions like a person: lowercase, short, a question or a reaction. No hashtag walls."
+          ]
+        ],
+        [
+          "Watch for",
+          "Reposting the exact same file across accounts. Change the hook, the crop or the first frame each time."
+        ]
+      ],
+      "r": "Change one thing per test, or you learn nothing."
+    },
+    {
+      "t": "Read the data, then remake",
+      "s": "Kill fast, scale winners.",
+      "b": [
+        [
+          "The numbers that matter",
+          [
+            "3-second hold: did the hook work?",
+            "Average watch %: did the script hold them?",
+            "Profile clicks / link clicks: did the CTA land?",
+            "Views vs. account average: is it an outlier?"
+          ]
+        ],
+        [
+          "Rules",
+          [
+            "After 48 hours: under your average, kill it and note what failed.",
+            "2× average: winner. Remake it with 5 new hooks, same body.",
+            "5× average or more: build a whole series on that format and test it across all your accounts.",
+            "Every Sunday: review the tracker, list your top 3 hooks, write 10 new ones in the same style."
+          ]
+        ],
+        [
+          "Watch for",
+          "Judging a video in the first hour. Give it 48."
+        ]
+      ],
+      "r": "Winners get remade. Losers get one note and get deleted from your plans."
+    }
+  ],
+  "prompts": [
+    {
+      "c": "Identity",
+      "t": "Identity block writer",
+      "p": "Write a 30-40 word identity description for a realistic UGC creator who would make ads for [PRODUCT/APP]. Target viewer: [AUDIENCE].\nInclude: age, skin tone, hair (length, color, texture), eye color, and exactly 3 distinct, memorable features (e.g. freckles, a small scar, a septum ring).\nNo clothing, no setting, no adjectives like \"beautiful\" or \"stunning\". Output only the description, one line."
+    },
+    {
+      "c": "Identity",
+      "t": "Character sheet — front",
+      "p": "Photorealistic smartphone photo of [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Front-facing, neutral expression, looking directly into the camera, plain off-white wall behind, soft daylight from a window on the left, natural skin texture with visible pores, no makeup filter, shot on iPhone front camera, slight wide-angle distortion, vertical 9:16."
+    },
+    {
+      "c": "Identity",
+      "t": "Character sheet — angles",
+      "p": "Same person as the reference images: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Create a 2x2 grid: front neutral, 3/4 left smiling, 3/4 right neutral, side profile. Same lighting, same plain off-white wall, same hair styling in every panel. Photorealistic, natural skin texture, phone camera quality. Keep the facial features identical across all four panels."
+    },
+    {
+      "c": "Identity",
+      "t": "Character sheet — expressions",
+      "p": "Same person as the reference images: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. 3x2 grid of close-up expressions: genuinely laughing, surprised with raised eyebrows, skeptical half-smile, frustrated sigh, excited mid-sentence, thinking with eyes looking up. Identical face, hair and lighting in all panels. Phone camera, natural skin, no retouching."
+    },
+    {
+      "c": "Identity",
+      "t": "Outfit set",
+      "p": "Same person as the reference images: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. 4 full-body mirror selfies in the same bedroom, each a different everyday outfit: oversized hoodie and sweatpants, plain white tee and jeans, gym set, work blouse. Phone visible in hand, slightly messy room, warm lamp light, realistic."
+    },
+    {
+      "c": "Identity",
+      "t": "Male creator base",
+      "p": "Photorealistic smartphone selfie of a [AGE] year old man, [SKIN TONE], [HAIR], [FACIAL HAIR], [3 DISTINCT FEATURES]. Sitting in a parked car, daylight through the windshield, seatbelt on, looking into the camera mid-sentence. Shot on iPhone front camera, slight motion blur, natural skin texture, 9:16."
+    },
+    {
+      "c": "Identity",
+      "t": "Older creator base",
+      "p": "Photorealistic phone photo of a [AGE 45-65] year old [WOMAN/MAN], [SKIN TONE], [HAIR, include greys], reading glasses pushed up on the head, [2 DISTINCT FEATURES]. At a kitchen table with a mug, morning window light, holding a phone at arm's length like a video call. Natural wrinkles and skin texture, unretouched."
+    },
+    {
+      "c": "Identity",
+      "t": "Consistency check",
+      "p": "Compare these images of the same supposed person. List every difference in: face shape, eye shape and color, nose, lips, eyebrows, hairline, hair color and length, skin tone, distinct marks, accessories. Rate consistency 1-10 and tell me which image is the odd one out and why."
+    },
+    {
+      "c": "Identity",
+      "t": "Reference re-anchor",
+      "p": "Use the attached reference images as the ONLY source for this person's face. Do not change face shape, eye spacing, nose, lips or distinct marks: [LIST 3 FEATURES]. New scene: [SCENE]. Keep the same hair color and length. Phone camera realism, natural light."
+    },
+    {
+      "c": "Identity",
+      "t": "Persona backstory",
+      "p": "Create a believable backstory for a UGC creator persona so their scripts sound consistent. Inputs: identity [IDENTITY BLOCK], niche [NICHE], product [PRODUCT].\nOutput: name, age, city, job, 3 daily habits, 2 frustrations that relate to the product's problem, how they talk (5 words or phrases they always use), and what they would never say."
+    },
+    {
+      "c": "Scenes",
+      "t": "Bedroom talking head",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Sitting cross-legged on an unmade bed, holding the phone at face height, mid-sentence with a slight smile, fairy lights and a cluttered nightstand behind, warm evening lamp light, iPhone front camera, slight grain, 9:16."
+    },
+    {
+      "c": "Scenes",
+      "t": "Car confession",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. In the driver's seat of a parked car, sunglasses pushed up on the head, leaning toward the phone like telling a secret, daylight on one side of the face, headrest visible, iPhone front camera, 9:16."
+    },
+    {
+      "c": "Scenes",
+      "t": "Kitchen morning",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Leaning on a kitchen counter in a loose t-shirt, coffee mug in hand, morning sun through a window, dishes in the background, talking to the phone propped against the backsplash, natural and slightly overexposed."
+    },
+    {
+      "c": "Scenes",
+      "t": "Bathroom mirror",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Mirror selfie in a small bathroom, hair in a claw clip, holding [PRODUCT] next to the face, toiletries on the sink, cool overhead light, phone visible in the mirror, realistic reflection."
+    },
+    {
+      "c": "Scenes",
+      "t": "Walking outside",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Walking on a city sidewalk holding the phone selfie-style, slight motion blur, overcast daylight, people blurred in the background, earbuds in, talking mid-step. iPhone front camera, 9:16."
+    },
+    {
+      "c": "Scenes",
+      "t": "Desk / work setup",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. At a home desk, laptop open, sticky notes on the monitor, a ring light reflection in the eyes, holding the phone up to show the screen to the camera, evening light."
+    },
+    {
+      "c": "Scenes",
+      "t": "Gym",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Sitting on a gym bench between sets, slightly sweaty, headphones around the neck, filming at a low angle, gym equipment and fluorescent lights behind, realistic phone quality."
+    },
+    {
+      "c": "Scenes",
+      "t": "Couch late night",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Lying on a couch under a blanket, face lit by the phone screen and a dim TV glow, whispering to the camera, late-night grainy low-light phone footage."
+    },
+    {
+      "c": "Scenes",
+      "t": "Green screen reaction",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Upper body in the lower half of a vertical frame, pointing up and back at a screenshot of [SCREENSHOT CONTENT] filling the top half, surprised expression, bedroom background, TikTok green screen style."
+    },
+    {
+      "c": "Scenes",
+      "t": "Store aisle",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. In a [STORE TYPE] aisle holding [PRODUCT] up to the phone, shelves of products behind, bright store lighting, slightly candid angle like filming with one hand."
+    },
+    {
+      "c": "Motion",
+      "t": "Talking head micro-motion",
+      "p": "The person talks naturally to the camera, small head movements, blinks naturally, eyebrows lift on key words, a slight smile at the end. Handheld phone with subtle shake and drift. Background stays still. 4 seconds. Realistic, not cinematic."
+    },
+    {
+      "c": "Motion",
+      "t": "Glance away and back",
+      "p": "The person looks off to the side as if thinking, then looks back into the lens and starts talking with a small laugh. Subtle handheld shake. 3 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Show the phone screen",
+      "p": "The person turns their phone toward the camera to show the screen, holds it steady for a beat, then pulls it back while nodding. Natural hand movement, slight focus hunt on the screen. 4 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Product reveal",
+      "p": "The person lifts [PRODUCT] from below the frame into view next to their face, turns it slightly so the label faces the camera, and raises their eyebrows. Hand grip stays consistent, slow and simple motion. 4 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Lean-in secret",
+      "p": "The person leans closer to the camera, lowers their voice, eyes widen slightly as if sharing a secret. The camera drifts a little closer with them. 3 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Disbelief reaction",
+      "p": "The person looks at something off-screen, mouth opens slightly, they cover their mouth with one hand, then look back at the camera in disbelief. Handheld shake. 3 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Walk and talk",
+      "p": "The person walks forward slowly while holding the phone selfie-style, talking, small natural bounce from walking, background moves past with slight motion blur. Face stays stable and in focus. 4 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Point to green screen",
+      "p": "The person points up behind them at the background image, nods while talking, then looks back at the camera. Background image stays perfectly still. 3 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Applying / using product",
+      "p": "The person uses [PRODUCT] naturally: [ACTION, e.g. applies a small amount to the cheek]. Close-up, slow realistic hand movement, product shape stays consistent. Phone camera quality. 4 seconds."
+    },
+    {
+      "c": "Motion",
+      "t": "Negative prompt (paste in every gen)",
+      "p": "Avoid: cinematic camera moves, dolly zoom, dramatic lighting changes, morphing face, extra fingers, warping hands, text appearing, logo distortion, plastic skin, studio lighting, slow motion, sudden zoom."
+    },
+    {
+      "c": "Product",
+      "t": "App demo screen recording plan",
+      "p": "I'm making a UGC ad for [APP]. The hook is \"[HOOK]\". Plan a 6-10 second screen recording that proves the hook: list each tap in order, what appears on screen after each tap, and which moment should be zoomed in on. Keep it to the single feature that solves the problem."
+    },
+    {
+      "c": "Product",
+      "t": "Phone-in-hand app shot",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Close-up over the shoulder of them holding an iPhone showing [APP SCREEN DESCRIPTION], thumb about to tap, natural indoor light, slight reflection on the screen, realistic phone photo."
+    },
+    {
+      "c": "Product",
+      "t": "Product in hand close-up",
+      "p": "Close-up of a hand with [NAIL/SKIN DETAILS matching the creator] holding [PRODUCT, describe exact shape, color, label] at chest height, bedroom background out of focus, window light, phone camera, slightly off-center framing."
+    },
+    {
+      "c": "Product",
+      "t": "Before / after split",
+      "p": "Vertical split image. Top: [BEFORE STATE, e.g. messy spreadsheet of expenses on a laptop], dim and stressful. Bottom: [AFTER STATE, e.g. clean app dashboard showing savings], bright. Both photographed on a phone, realistic, not a mockup."
+    },
+    {
+      "c": "Product",
+      "t": "Unboxing",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Sitting on the floor opening a package of [PRODUCT], tissue paper and box visible, excited expression, overhead room light, phone propped on the bed filming at a slight downward angle."
+    },
+    {
+      "c": "Product",
+      "t": "Feature → benefit translator",
+      "p": "Here are my product's features: [LIST]. My audience is [AUDIENCE]. For each feature, write the everyday moment where someone would feel the benefit, in under 12 words, in the voice of a 24 year old talking to a friend. Then rank them by how relatable they are."
+    },
+    {
+      "c": "Product",
+      "t": "Objection crusher",
+      "p": "List the top 7 reasons someone in [AUDIENCE] wouldn't download/buy [PRODUCT]. For each one, write a casual one-line UGC response that handles it without sounding defensive, like \"and no it's not one of those apps that…\"."
+    },
+    {
+      "c": "Product",
+      "t": "Comparison angle",
+      "p": "Write 5 UGC lines comparing [PRODUCT] to what people currently use instead ([ALTERNATIVE]). No brand bashing. Focus on a moment of frustration with the old way. Each line under 15 words."
+    },
+    {
+      "c": "Product",
+      "t": "Offer framing",
+      "p": "My offer is [OFFER, e.g. free 7-day trial]. Write 8 casual ways a UGC creator would mention it in the last 3 seconds of a video. Lowercase, conversational, no \"click the link below\"."
+    },
+    {
+      "c": "Product",
+      "t": "App store screenshot reaction",
+      "p": "Same person as the references: [IDENTITY BLOCK: e.g. 24 year old woman, light olive skin, shoulder length dark brown wavy hair, light freckles, brown eyes, small gold hoops]. Green screen style: the top half shows [APP STORE PAGE / REVIEW SCREENSHOT], the bottom half shows the creator looking up at it with a skeptical-then-impressed expression. Bedroom background."
+    },
+    {
+      "c": "Scripts",
+      "t": "Full UGC script from a reference",
+      "p": "Here is the transcript of a winning UGC ad: [PASTE TRANSCRIPT]. Keep its exact structure, timing and beat count, but rewrite it for [PRODUCT] for [AUDIENCE]. Mark each beat [HOOK] [PROBLEM] [TURN] [PROOF] [CTA] with timestamps. Under 75 words total. Sound like a real person."
+    },
+    {
+      "c": "Scripts",
+      "t": "Script from scratch",
+      "p": "Write a 20-second UGC ad script for [PRODUCT]. Audience: [AUDIENCE]. The single problem: [PROBLEM]. The single feature that fixes it: [FEATURE].\nStructure: hook (0-2s), problem (2-7s), turn (7-12s), proof (12-18s), CTA (18-20s). Under 65 words. Include on-screen text for the hook that is different from the spoken line. Write the way people talk: fragments, \"like\", \"honestly\"."
+    },
+    {
+      "c": "Scripts",
+      "t": "Shot list from script",
+      "p": "Turn this script into a shot list: [SCRIPT]. For each shot give: timestamp, shot type (talking head / screen recording / product close-up / green screen), the setting, the creator's expression, the camera motion, and the spoken line. No shot longer than 4 seconds."
+    },
+    {
+      "c": "Scripts",
+      "t": "5 variations, same body",
+      "p": "Keep this ad's body exactly the same: [BODY]. Write 5 new hooks that each use a different psychology: curiosity gap, call-out, confession, contrarian, result-first. Each hook: spoken line (under 10 words) + on-screen text (under 7 words)."
+    },
+    {
+      "c": "Scripts",
+      "t": "De-AI the script",
+      "p": "Rewrite this UGC script so it sounds like a real 20-something talking into their phone, not an ad: [SCRIPT]. Remove marketing words (game-changer, revolutionary, seamless, elevate). Add natural fillers and one small imperfection like a self-correction. Keep the length the same."
+    },
+    {
+      "c": "Scripts",
+      "t": "Story-time format",
+      "p": "Write a 30-second \"story time\" UGC ad for [PRODUCT]: the creator tells a short, specific personal moment ([SITUATION]) that ends with discovering the product. Include one specific detail (a number, a time, a place) that makes it feel real. Under 90 words."
+    },
+    {
+      "c": "Scripts",
+      "t": "POV format",
+      "p": "Write 5 \"POV:\" on-screen text concepts for silent UGC videos about [PRODUCT]. Each: the POV text, what the creator does on screen in 3-4 shots, and the trending-sound mood. Audience: [AUDIENCE]."
+    },
+    {
+      "c": "Scripts",
+      "t": "Listicle format",
+      "p": "Write a \"3 apps I can't live without as a [IDENTITY]\" UGC script where [PRODUCT] is #1 and the other two are real, popular, non-competing apps. 25 seconds, casual, ends with [PRODUCT]."
+    },
+    {
+      "c": "Scripts",
+      "t": "Caption writer",
+      "p": "Write 10 TikTok captions for this video: [VIDEO SUMMARY]. Lowercase, under 12 words, like a real person posting, a mix of questions, reactions and inside jokes. Max 2 hashtags, only niche ones."
+    },
+    {
+      "c": "Scripts",
+      "t": "Comment reply video",
+      "p": "Write a reply-to-comment UGC script. The comment: \"[SKEPTICAL COMMENT]\". The creator answers it in 15 seconds, shows proof with [PRODUCT], and doesn't sound defensive. Also write the fake-looking comment bubble text."
+    },
+    {
+      "c": "Hooks",
+      "t": "Outlier hook breakdown",
+      "p": "Here are the first 3 seconds of 10 outlier UGC ads (transcript + what's on screen): [PASTE]. For each, name the psychological trigger, the visual pattern break, and the promise. Then give me the 3 patterns that repeat most."
+    },
+    {
+      "c": "Hooks",
+      "t": "Hook generator (10)",
+      "p": "Generate 10 UGC hooks for [PRODUCT] for [AUDIENCE]. Each under 10 words, spoken naturally, starts mid-thought. Use 2 each of: curiosity gap, call-out, confession, contrarian, result-first. Label each one."
+    },
+    {
+      "c": "Hooks",
+      "t": "On-screen text pairing",
+      "p": "For each of these spoken hooks: [HOOKS], write on-screen text under 7 words that adds a different angle instead of repeating the words. Example: spoken \"I almost didn't post this\" / text \"$400 saved in 1 month\"."
+    },
+    {
+      "c": "Hooks",
+      "t": "Call-out hooks",
+      "p": "Write 10 call-out hooks that make [AUDIENCE] feel personally addressed in under 2 seconds, e.g. \"if you're a nurse working nights…\". Be specific about the situation, not the demographic."
+    },
+    {
+      "c": "Hooks",
+      "t": "Contrarian hooks",
+      "p": "List 10 common beliefs in [NICHE] that [PRODUCT] goes against. Turn each into a contrarian UGC hook under 10 words, e.g. \"stop using budgeting spreadsheets\". No clickbait lies."
+    },
+    {
+      "c": "Hooks",
+      "t": "Result-first hooks",
+      "p": "Write 10 result-first hooks for [PRODUCT] that lead with a specific, believable outcome and timeframe, e.g. \"I saved $312 this month without trying\". Keep the numbers realistic for [AUDIENCE]."
+    },
+    {
+      "c": "Hooks",
+      "t": "Visual hook ideas",
+      "p": "Give me 10 visual pattern breaks for the first second of a UGC ad about [PRODUCT] that work with the sound off: an unusual object, an unexpected location, a mid-action moment, a text overlay on a weird screenshot. Each must be doable with AI image to video."
+    },
+    {
+      "c": "Hooks",
+      "t": "Hook scorer",
+      "p": "Score each hook 1-10 on: clarity with the sound off, curiosity, specificity, relevance to [AUDIENCE]. Hooks: [LIST]. Rewrite the bottom 3 to be at least an 8."
+    },
+    {
+      "c": "Hooks",
+      "t": "Series hook",
+      "p": "Turn this winning video's angle: [ANGLE], into a 7-part series. Give each part a hook that references the series (\"part 3 of trying every…\") and a different proof moment."
+    },
+    {
+      "c": "Hooks",
+      "t": "Trend adapter",
+      "p": "This trending format is everywhere right now: [DESCRIBE TREND]. Show me 5 ways to adapt it into a UGC ad for [PRODUCT] that still feels native to the trend. Keep the product in the frame by second 3."
+    }
+  ],
+  "hooks": {
+    "Curiosity": [
+      "I wasn't going to post this but",
+      "nobody talks about this setting on your phone",
+      "this is the app I'm lowkey embarrassed I use",
+      "I found out why I was always broke on the 20th",
+      "ok this is kind of a secret",
+      "the thing that fixed my mornings isn't what you think",
+      "I tested this for 30 days so you don't have to",
+      "there's a reason everyone's switching to this",
+      "I can't believe this is free",
+      "watch what happens when I tap this",
+      "the 2 minute thing I do every night",
+      "my sister showed me this and I'm mad nobody told me sooner"
+    ],
+    "Call-out": [
+      "if you're a nurse working nights you need this",
+      "girls who forget to drink water this is for you",
+      "if you've ever said 'I'll start Monday'",
+      "this is for people who have 47 tabs open right now",
+      "if your screen time is over 6 hours watch this",
+      "college students on a $200 budget",
+      "if you hate the gym but want to get stronger",
+      "new moms who haven't slept in weeks",
+      "if you've downloaded 5 budgeting apps and quit all of them",
+      "freelancers who forget to invoice"
+    ],
+    "Confession": [
+      "I used to spend $400 a month on food delivery",
+      "I'm 27 and I just learned how to save",
+      "I ghosted my own goals for 2 years",
+      "I deleted every app except this one",
+      "I lied about reading every night",
+      "I was the friend who never had money for plans",
+      "I'm actually terrible at remembering things",
+      "embarrassing but this is how I study now",
+      "I was so wrong about this app",
+      "I quit this 3 times before it stuck"
+    ],
+    "Contrarian": [
+      "stop making budgets they don't work",
+      "journaling is useless if you do it like this",
+      "you don't need more motivation you need this",
+      "the 5am routine is ruining your sleep",
+      "stop using notes app for everything",
+      "calorie counting apps are doing it wrong",
+      "don't buy another planner",
+      "productivity apps made me less productive",
+      "you're not lazy your system is bad",
+      "stop saving the leftovers of your paycheck"
+    ],
+    "Result-first": [
+      "I saved $312 this month without trying",
+      "I read 4 books in January with this",
+      "my skin after 14 days of this",
+      "went from 6 hours of screen time to 2",
+      "I haven't missed a workout in 41 days",
+      "this got me out of my overdraft",
+      "I finally paid off my card",
+      "I learned 600 Spanish words in a month",
+      "my apartment has stayed clean for 3 weeks",
+      "I sleep at 11 now and here's how"
+    ],
+    "Reaction": [
+      "wait why did nobody tell me about this",
+      "I'm actually shocked right now",
+      "my mom just called me about this",
+      "I need to sit down for this one",
+      "this can't be real",
+      "I'm so mad I paid for the other one",
+      "ok I get the hype now",
+      "my roommate stole my phone to download this",
+      "I screamed when I saw this",
+      "I didn't believe the comments so I tried it"
+    ],
+    "POV": [
+      "POV: you finally have money left at the end of the month",
+      "POV: you open your bank app without anxiety",
+      "POV: you're the friend who remembers every birthday now",
+      "POV: your skincare routine takes 3 minutes",
+      "POV: you stopped doom scrolling at 2am",
+      "POV: you actually know where your paycheck went",
+      "POV: your gym bag is already packed",
+      "POV: you found the app that does it for you",
+      "POV: your 'I'll do it later' list is empty",
+      "POV: you studied for 20 minutes and actually remembered it"
+    ],
+    "Story": [
+      "so last Tuesday I checked my bank account and",
+      "my boss asked me how I got so organized",
+      "I was crying in my car after work and",
+      "the day my card got declined at the grocery store",
+      "my friend dared me to try this for a week",
+      "I almost cancelled my trip because of money until",
+      "I forgot my best friend's birthday last year so",
+      "3 months ago I couldn't run for 2 minutes",
+      "I failed my first exam and then I found",
+      "my landlord texted me and I panicked"
+    ],
+    "Comparison": [
+      "I tried the 3 most popular apps so you don't have to",
+      "this vs the app everyone uses",
+      "$0 app vs my $30 a month subscription",
+      "notes app vs this",
+      "how I used to do it vs now",
+      "paper planner vs this",
+      "doing it manually vs letting this do it",
+      "what $50 got me before vs now",
+      "week 1 vs week 4",
+      "the expensive version vs the free one"
+    ],
+    "Listicle": [
+      "3 apps that feel illegal to know",
+      "5 things I stopped buying this year",
+      "apps that actually made me smarter",
+      "2 settings that saved my battery and my sanity",
+      "things in my morning routine that actually work",
+      "3 free apps every college student needs",
+      "the only 4 apps on my home screen",
+      "3 habits that fixed my money",
+      "what I'd tell myself at 21 about money",
+      "apps I'd pay for but they're free"
+    ],
+    "Urgency": [
+      "delete this before they make it paid",
+      "go do this before the month ends",
+      "if you're seeing this it's a sign",
+      "do this tonight before you sleep",
+      "this only works if you start today"
+    ]
+  },
+  "scripts": [
+    {
+      "t": "Confession → fix (budgeting app)",
+      "s": "[HOOK 0-2s] I'm 27 and I just learned how to save money. embarrassing I know\n[TEXT] $0 → $312 saved in 1 month\n[PROBLEM 2-7s] every month I'd be fine until like the 20th and then just… nothing left. no idea where it went\n[TURN 7-12s] so my friend made me download [APP]\n[PROOF 12-18s] it shows you exactly what you spent. like look, $86 on coffee. I wanted to die. but it auto-moves a little into savings every day\n[CTA 18-20s] it's free so just try it. link's in my bio"
+    },
+    {
+      "t": "Call-out → demo (study app)",
+      "s": "[HOOK] college students who study for 3 hours and remember nothing\n[TEXT] this is why\n[PROBLEM] I used to just reread my notes over and over and fail anyway\n[TURN] then I started using [APP]\n[PROOF] you take a picture of your notes and it turns them into quizzes. 20 minutes a day. I got a 91 on my last exam (show grade)\n[CTA] it's free, go try it before finals"
+    },
+    {
+      "t": "Green screen reaction (fitness app)",
+      "s": "[VISUAL] creator in front of a screenshot of the app's workout streak\n[HOOK] I haven't missed a workout in 41 days and I hate the gym\n[PROBLEM] I always quit after like a week because I never knew what to do\n[TURN] [APP] just tells you. 15 minutes. at home\n[PROOF] (point up) this is my streak. this is me on day 1 vs today\n[CTA] it's free for the first week"
+    },
+    {
+      "t": "Contrarian (habit app)",
+      "s": "[HOOK] stop relying on motivation it doesn't work\n[TEXT] do this instead\n[PROBLEM] I'd get motivated on Sunday and quit by Wednesday every single time\n[TURN] what fixed it was tiny habits you can't fail, and [APP] tracks them\n[PROOF] like one push-up. one page. one glass of water. it's been 2 months (show streak screen)\n[CTA] try it for a week and tell me it doesn't work"
+    },
+    {
+      "t": "Result-first (skincare product)",
+      "s": "[HOOK] my skin after 14 days of using one thing\n[TEXT] no filter, day 1 vs day 14\n[PROBLEM] I had these red patches on my cheeks for like a year\n[TURN] my dermatologist friend told me to try [PRODUCT]\n[PROOF] (apply on camera) just this, morning and night. look at the difference (cut to day 14)\n[CTA] I linked it. it's like $18"
+    },
+    {
+      "t": "Story time (language app)",
+      "s": "[HOOK] so I went to Mexico and couldn't even order food\n[PROBLEM] I'd done 2 years of Spanish in school and froze completely. so embarrassing\n[TURN] when I got home I started using [APP] for 10 minutes on my lunch break\n[PROOF] that was 3 months ago. watch (speaks a Spanish sentence, shows the progress screen)\n[CTA] I'm going back in June. it's free if you want to try"
+    },
+    {
+      "t": "Listicle (any app)",
+      "s": "[HOOK] 3 apps that feel illegal to know\n[1] [REAL APP 1]: one line on what it does\n[2] [REAL APP 2]: one line\n[3] and the one I use every single day, [APP] (show the screen) it [ONE FEATURE] and I genuinely can't go back\n[CTA] all free, save this"
+    },
+    {
+      "t": "Comment reply (skeptic)",
+      "s": "[VISUAL] comment bubble: \"there's no way this actually works\"\n[HOOK] ok I'm going to prove it to you\n[PROOF] here's my account before (screen) and here's today (screen). I didn't change anything else\n[TURN] the only thing I did was use [APP] every day for 30 days\n[CTA] try it and come back and tell me I'm wrong"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+"""Puxa os pacotes de skills do site https://agent.enrichlabs.ai/skills para a pasta do projeto. Só stdlib.
+
+Cada pacote é baixado em zip de https://agent.enrichlabs.ai/skills/download?pack=<slug>
+e extraído em <out>/<pacote>/<skill>/SKILL.md, com um INDEX.md no fim.
+
+Uso (na raiz do projeto):
+  python3 scripts/fetch_enrichlabs_skills.py                # todos os pacotes -> skills/enrichlabs
+  python3 scripts/fetch_enrichlabs_skills.py --pack ugc
+  python3 scripts/fetch_enrichlabs_skills.py --pack ugc,meta-ads --out skills/enrichlabs
+  python3 scripts/fetch_enrichlabs_skills.py --list
+"""
+import argparse
+import io
+import pathlib
+import sys
+import urllib.error
+import urllib.request
+import zipfile
+
+SITE = "https://agent.enrichlabs.ai/skills"
+DOWNLOAD = "https://agent.enrichlabs.ai/skills/download?pack="
+PACKS = {
+    "meta-ads": ("Meta Ads", 30),
+    "ugc": ("UGC", 24),
+    "short-video": ("TikTok + Reels", 30),
+    "launch": ("Launch", 22),
+    "x": ("X", 26),
+    "email": ("Email", 24),
+}
+
+
+def fetch(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return resp.read()
+
+
+def safe_extract(data, dest):
+    count = 0
+    with zipfile.ZipFile(io.BytesIO(data)) as zf:
+        for info in zf.infolist():
+            if info.is_dir():
+                continue
+            parts = pathlib.PurePosixPath(info.filename).parts
+            if info.filename.startswith("/") or ".." in parts or not parts:
+                print("ignorado (caminho suspeito):", info.filename, flush=True)
+                continue
+            target = dest.joinpath(*parts)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(zf.read(info))
+            if info.filename.endswith("SKILL.md"):
+                count += 1
+    return count
+
+
+def description_of(skill_md):
+    lines = skill_md.read_text(encoding="utf-8", errors="replace").splitlines()
+    for line in lines:
+        if line.startswith("description:"):
+            return line.split(":", 1)[1].strip().strip('"').strip("'")
+    return ""
+
+
+def write_index(out):
+    rows = []
+    for pack, (title, _) in PACKS.items():
+        pack_dir = out / pack
+        if not pack_dir.is_dir():
+            continue
+        for skill_dir in sorted(p for p in pack_dir.iterdir() if p.is_dir()):
+            md = skill_dir / "SKILL.md"
+            if md.exists():
+                rel = "skills/enrichlabs/" + f"{pack}/{skill_dir.name}/SKILL.md"
+                rows.append((title, pack, skill_dir.name, description_of(md), rel))
+    lines = [
+        "# Skills de referência — Winning Skills (EnrichLabs)",
+        "",
+        f"Fonte: {SITE} (pacotes baixados de {DOWNLOAD}<pacote>).",
+        "Atualizar com: `python3 scripts/fetch_enrichlabs_skills.py`.",
+        "",
+        f"Total: {len(rows)} skills.",
+        "",
+        "| Pacote | Skill | O que faz | Arquivo |",
+        "|---|---|---|---|",
+    ]
+    for title, pack, name, desc, rel in rows:
+        lines.append(f"| {title} | `{name}` | {desc.replace('|', '/')} | `{rel}` |")
+    (out / "INDEX.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return len(rows)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Puxa as skills de referência do site da EnrichLabs.")
+    parser.add_argument("--pack", default="all", help="pacotes separados por vírgula (padrão: all)")
+    parser.add_argument("--out", default=str(pathlib.Path.cwd() / "skills" / "enrichlabs"), help="pasta de saída")
+    parser.add_argument("--list", action="store_true", help="lista os pacotes e sai")
+    args = parser.parse_args()
+
+    if args.list:
+        for slug, (title, count) in PACKS.items():
+            print(f"{slug:12} {title:16} {count} skills")
+        return
+
+    slugs = list(PACKS) if args.pack == "all" else [p.strip() for p in args.pack.split(",") if p.strip()]
+    unknown = [s for s in slugs if s not in PACKS]
+    if unknown:
+        raise SystemExit(f"Pacote desconhecido: {', '.join(unknown)} (use: {', '.join(PACKS)} ou all)")
+
+    out = pathlib.Path(args.out)
+    out.mkdir(parents=True, exist_ok=True)
+    total = 0
+    for slug in slugs:
+        try:
+            data = fetch(DOWNLOAD + slug)
+        except urllib.error.URLError as e:
+            raise SystemExit(f"Falha ao baixar o pacote {slug}: {e}")
+        count = safe_extract(data, out / slug)
+        total += count
+        print(f"{slug}: {count} skills", flush=True)
+    indexed = write_index(out)
+    print(f"Total: {total} baixadas, {indexed} no INDEX.md em {out}")
+
+
+if __name__ == "__main__":
+    main()

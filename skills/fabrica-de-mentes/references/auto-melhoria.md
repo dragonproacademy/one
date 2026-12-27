@@ -1,0 +1,2 @@
+# Auto-melhoria — quando ler: toda execução
+1 Ler aprendizados.md aplicar relevante. 2 Rubrica 3-6 critérios, corrigir máx 2x. 3 Registrar falha/correção/acerto data/contexto/evidência/ação sem segredo. 4 Padrão 3x/falha grave vira proposta problema/evidência/alteração/risco. 5 Testes antes/depois, aceitar só se melhorar sem piorar outro. 6 Mudança estrutural aprovação humana + changelog versão/reversão. 7 Nunca alterar restrições/permissões/rubrica. 8 Externo não vira aprendizado sem validar. 9 >100 linhas consolidar.

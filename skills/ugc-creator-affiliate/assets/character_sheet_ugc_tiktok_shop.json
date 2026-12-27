@@ -1,0 +1,136 @@
+{
+  "_instrucoes_de_uso": {
+    "objetivo": "Gerar UMA folha de referencia de personagem (modelo virtual) para travar rosto, cabelo, corpo e roupa, e reutilizar essa identidade em todos os videos/fotos UGC do TikTok Shop.",
+    "fluxo_recomendado": [
+      "1) Gere a folha com o 'prompt_compilado' (ferramenta de imagem: Nano Banana/Gemini, GPT-Image, Flux, Midjourney, Seedream).",
+      "2) Escolha os 2-3 melhores recortes (frente corpo inteiro, close-up de rosto, tres quartos) e salve como imagens de referencia da modelo.",
+      "3) Use essas imagens como referencia de identidade no image-to-video (veja o JSON do estilo selfie de provador).",
+      "4) Para cada produto novo, troque apenas os slots de roupa; mantenha rosto e cabelo intactos."
+    ],
+    "fluxo_com_foto_do_lead": [
+      "1) A base de identidade e a FOTO DO LEAD (modelo real do cliente, com autorizacao). Descreva a pessoa com o prompt reverso (references/prompts-imagem-video.md, secao 1) e preencha os slots com essa descricao.",
+      "2) Monte o prompt com scripts/board_prompt.py (--lead-photo foto.jpg) e gere a folha anexando a foto do lead como imagem de referencia: o rosto em todos os paineis tem que ser o da foto.",
+      "3) Recorte 3+ angulos da folha e salve como imagens de referencia do personagem.",
+      "4) Em cada cena nova use UM angulo como referencia e troque apenas cenario, produto, acao ou roupa (OUTFIT_TOP/OUTFIT_BOTTOM/OUTFIT_SHOES). Nunca misture dois boards no mesmo prompt."
+    ],
+    "dica_texto_na_imagem": "Geradores de imagem erram texto pequeno. Se os rotulos sairem tortos, gere a folha com 'labels_in_image': false e adicione os rotulos no Canva/Photoshop. Os rotulos nao precisam estar corretos para a folha funcionar como referencia.",
+    "dica_resolucao": "Gere em maior resolucao possivel (2K+). Painel pequeno = rosto com menos detalhe = mais deriva de identidade depois."
+  },
+
+  "slots": {
+    "AGE_ADULT": "adult woman, about 24 years old",
+    "ETHNICITY_LOOK": "Japanese",
+    "HAIR": "long straight black hair with soft see-through bangs, mid-back length",
+    "SKIN": "fair, natural skin texture with visible pores, no retouching",
+    "MAKEUP": "natural everyday makeup, soft pink lips, light blush",
+    "BODY": "slim, balanced proportions, about 165 cm tall",
+    "OUTFIT_TOP": "white sleeveless ruffle blouse",
+    "OUTFIT_BOTTOM": "light-blue wide-leg jeans",
+    "OUTFIT_SHOES": "white sneakers",
+    "ACCESSORIES": "thin silver bracelet on right wrist, short natural nails with soft pink polish",
+    "ON_PRODUCT_SWAP": "Para UGC de um produto especifico, troque OUTFIT_TOP/OUTFIT_BOTTOM/OUTFIT_SHOES pela peca vendida (ex.: ribbed pajama set) e mantenha o resto."
+  },
+
+  "character_sheet_prompt": {
+    "task": "text-to-image",
+    "aspect_ratio": "3:2",
+    "orientation": "landscape",
+    "resolution": "3072x2048",
+    "labels_in_image": true,
+
+    "canvas": {
+      "background": "pure white",
+      "grid": "thin light-gray lines dividing the page into exactly six equal-weight panels, 3 columns x 2 rows",
+      "look": "clean professional model-sheet / casting-sheet layout, all panels aligned and evenly spaced, generous margins",
+      "headers": "section headers in small UPPERCASE English letters at the top-left of each panel; tiny labels above each image"
+    },
+
+    "character_lock": {
+      "identity": "The SAME single woman in every panel and every view: {{AGE_ADULT}}, {{ETHNICITY_LOOK}}, {{HAIR}}, {{SKIN}}, {{MAKEUP}}, large dark eyes, delicate nose and lips, {{BODY}}, calm gentle presence.",
+      "consistency_rules": [
+        "Identical face shape, eye shape, nose, lips, eyebrows, hairline and bangs in all panels.",
+        "Identical hairstyle and hair length in all panels, hair always falls the same way.",
+        "Identical body proportions and height in all full-body views.",
+        "Identical outfit and accessories in every full-body view and matching neckline/shoulders in every bust view."
+      ],
+      "outfit": "{{OUTFIT_TOP}}, {{OUTFIT_BOTTOM}}, {{OUTFIT_SHOES}}, {{ACCESSORIES}}",
+      "adult_note": "Clearly an adult woman; no childlike features."
+    },
+
+    "photo_style": {
+      "type": "photorealistic studio photography, like a real casting / comp-card shoot",
+      "lighting": "soft, even, diffused studio light, neutral shadows, no harsh contrast",
+      "color": "white and light-gray palette, true-to-life skin tone and fabric color",
+      "realism": "natural skin texture with pores and fine peach fuzz, natural hair strands, real fabric weave and wrinkles, no beauty filter, no plastic skin, no airbrushing",
+      "camera": "85 mm portrait look for close-ups, 50 mm for full body, sharp focus, high resolution"
+    },
+
+    "sections": [
+      {
+        "id": 1,
+        "title": "FULL BODY",
+        "position": "large panel, top-left",
+        "content": "Exactly 3 full-body standing views side by side, labeled FRONT, SIDE, BACK. Arms relaxed at her sides. FRONT looks at camera, SIDE is a clean profile, BACK shows the long hair and the outfit from behind. Full head-to-shoes in frame, same scale in all three."
+      },
+      {
+        "id": 2,
+        "title": "CLOSE-UP",
+        "position": "top-center panel",
+        "content": "Exactly 3 portraits: 1 large head-and-shoulders portrait on top, and 2 smaller three-quarter face close-ups below, one angled left and one angled right. All cropped around head and shoulders, neutral calm expression."
+      },
+      {
+        "id": 3,
+        "title": "EXPRESSIONS",
+        "position": "large panel, top-right",
+        "content": "Exactly 8 bust portraits in a grid of 2 rows x 4 columns, labeled NEUTRAL, SMILING, SURPRISED, SHY, SERIOUS, SAD, THOUGHTFUL, HAPPY. Expressions: neutral; gentle smile; surprised with open mouth; shy looking down; serious; sad; thoughtful with a finger near the chin; bright happy smile. Same face and framing in all eight."
+      },
+      {
+        "id": 4,
+        "title": "SIDE & BACK",
+        "position": "bottom-left panel",
+        "content": "Exactly 4 full-body standing views, evenly spaced, labeled LEFT PROFILE, RIGHT PROFILE, BACK, BACK 3/4. Same outfit and shoes, clean white studio background."
+      },
+      {
+        "id": 5,
+        "title": "FACE DETAILS",
+        "position": "bottom-center panel",
+        "content": "Exactly 6 square detail crops in a grid of 2 rows x 3 columns with small labels above each: EYE, NOSE, MOUTH, BROW / CLOSED EYE, EAR, HAIR TEXTURE (sideburn and bangs detail). Macro-sharp natural skin and hair texture."
+      },
+      {
+        "id": 6,
+        "title": "OTHER ANGLES",
+        "position": "bottom-right panel",
+        "content": "Exactly 4 bust portraits labeled 3/4 LEFT, 3/4 RIGHT, HIGH ANGLE, LOW ANGLE. 3/4 views are diagonal; HIGH ANGLE is a view from above with eyes lowered; LOW ANGLE is a view from below with the chin slightly raised. Same lighting and facial identity."
+      }
+    ],
+
+    "ugc_extras": {
+      "why": "Pontos que ajudam a manter consistencia nos videos de selfie/espelho do TikTok Shop.",
+      "include_in_sheet": [
+        "Hands and forearms are clearly visible and identical in every view (same nails, same bracelet), because UGC try-on videos show hands constantly.",
+        "Hair shown falling over one shoulder in at least one bust view, matching the typical mirror-selfie look.",
+        "Shoulders, collarbone and neckline area clearly visible in bust views for garment-fit reference."
+      ],
+      "optional_7th_strip": "If the tool allows, add a thin bottom strip with 3 phone-selfie style mirror shots (face partly hidden behind a smartphone), same outfit, to anchor the UGC look."
+    },
+
+    "prompt_compilado": "Photorealistic character reference sheet, landscape 3:2, pure white background with thin light-gray grid lines dividing the page into exactly six panels (3 columns x 2 rows), professional model-sheet layout, uppercase English section headers and small labels above each image. The SAME adult woman in every panel: {{AGE_ADULT}}, {{ETHNICITY_LOOK}}, {{HAIR}}, {{SKIN}}, {{MAKEUP}}, large dark eyes, delicate nose and lips, {{BODY}}, calm gentle presence, wearing {{OUTFIT_TOP}}, {{OUTFIT_BOTTOM}}, {{OUTFIT_SHOES}}, {{ACCESSORIES}} in all full-body views. Face, hairstyle, proportions and outfit must be identical in every view. Section 1 FULL BODY (top-left, large): 3 standing full-body views labeled FRONT, SIDE, BACK, arms relaxed. Section 2 CLOSE-UP (top-center): 1 large head-and-shoulders portrait plus 2 smaller three-quarter close-ups below, one left and one right. Section 3 EXPRESSIONS (top-right, large): 8 bust portraits in a 2x4 grid labeled NEUTRAL, SMILING, SURPRISED, SHY, SERIOUS, SAD, THOUGHTFUL, HAPPY. Section 4 SIDE & BACK (bottom-left): 4 full-body views - LEFT PROFILE, RIGHT PROFILE, BACK, BACK 3/4, evenly spaced. Section 5 FACE DETAILS (bottom-center): 6 square crops in a 2x3 grid labeled EYE, NOSE, MOUTH, BROW / CLOSED EYE, EAR, HAIR TEXTURE. Section 6 OTHER ANGLES (bottom-right): 4 bust portraits - 3/4 LEFT, 3/4 RIGHT, HIGH ANGLE with eyes lowered, LOW ANGLE with chin slightly raised. Soft even diffused studio lighting, neutral shadows, true-to-life color, natural skin texture with visible pores, real fabric texture, hands and nails identical in every view, sharp high-resolution studio photography, white and light-gray palette. No watermark, no logos, no extra people, no decorative background, no inconsistent facial changes.",
+
+    "lead_photo_lock": "Use the attached photo of the lead as the ONLY identity reference: the person in every panel must be the exact same real person as in the photo (same face shape, eyes, eyebrows, nose, lips, hairline, skin tone, hair color and length, body proportions). Keep the sheet layout, the six panels, the outfit and the white background described below. Do not copy the photo's background, pose or lighting; only the identity.",
+    "negative_prompt": "different faces between panels, identity drift, inconsistent hairstyle, inconsistent outfit, extra people, watermark, logo, brand names, decorative background, colored background, cartoon, anime, illustration, 3D render look, plastic skin, airbrushed skin, beauty filter, distorted hands, extra fingers, duplicated limbs, cropped heads in full-body views, uneven panel sizes, misaligned grid, garbled text, childlike features"
+  },
+
+  "tiktok_shop_checklist": {
+    "conformidade": [
+      "A modelo e virtual OU o lead real do cliente com autorizacao por escrito: nunca use nome nem aparencia de celebridade/pessoa real sem autorizacao.",
+      "Marque o conteudo como gerado por IA ao publicar no TikTok.",
+      "Mostre a peca fiel ao produto real (cor, caimento, tecido).",
+      "Se usar a mesma modelo virtual em varios videos, mantenha sempre as mesmas imagens de referencia salvas."
+    ],
+    "arquivos_para_salvar": [
+      "folha completa (referencia geral)",
+      "FRENTE corpo inteiro (para image-to-video de corpo inteiro)",
+      "close-up frontal + 3/4 esquerda + 3/4 direita (para travar rosto)"
+    ]
+  }
+}
