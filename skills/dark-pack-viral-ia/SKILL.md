@@ -48,4 +48,4 @@ Detalhe de cada formato, entrada → saída e prompt-base: `references/formatos.
 - Conteúdo repetitivo idêntico derruba canal: variar tema, objeto e gancho, manter o formato.
 - Fonte externa de skills/prompts (AI Century e outras): usar a ideia e o formato, escrever prompt próprio em português; não redistribuir arquivo/prompt alheio como coleção. MCP de terceiro só com aprovação do usuário, sabendo que ele recebe os argumentos da conversa.
 
-Fontes, links e o que cada recurso externo faz: `references/fontes.md`.
+Catálogo completo de formatos dark pra escolher e testar: `references/catalogo-completo.md`. Fontes, links e o que cada recurso externo faz: `references/fontes.md`.
