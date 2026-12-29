@@ -63,3 +63,19 @@ aponta pra [parte do corpo], gesticula, câmera fixa, 10 a 30 segundos,
 vertical 9:16, sem legenda queimada
 ```
 Fala: gancho de dor comum + explicação simples do corpo + frase final repetível.
+
+## Skeleton Falante v2 — personagem travado (melhorado)
+Bloco de personagem fixo, repetir palavra por palavra em toda cena:
+```
+Skeleton do ONE: esqueleto 3D simpático de ossos marfim, olhos grandes
+expressivos nas órbitas, faixa vermelha na testa, proporções de desenho
+animado, mandíbula que se move ao falar, sem gore, sem texto
+```
+Cena:
+```
+[bloco fixo acima] em [cenário único do vídeo inteiro], [uma ação só],
+apontando pra [parte do corpo], que brilha levemente em laranja pra marcar
+o tema, câmera fixa na altura dos olhos, luz quente, vertical 9:16
+```
+Vídeo: uma ação por clipe de 5–10s; roteiro em cenas com tempo (gancho 0–3s, explicação, reação, frase final). Cenário igual no vídeo inteiro. Capa: skeleton olhando pra câmera + parte do corpo brilhando + 3 palavras.
+Evitar: trocar acessório/cor do osso entre cenas, duas ações no mesmo clipe, texto queimado, órgão realista/gore.
