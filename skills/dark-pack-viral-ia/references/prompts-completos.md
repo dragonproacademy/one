@@ -1,673 +1,1082 @@
-# Prompts completos do Dark Pack — biblioteca própria, em português
+# Prompts completos do Dark Pack v2 — biblioteca própria, em português
 
-Prompt nosso, reescrito do zero pra cada formato do catálogo. Trocar os [colchetes], um movimento só por cena, personagem descrito igual palavra por palavra em toda cena. Sem personagem/marca/rosto alheio, sem promessa de ganho ou cura. Legenda entra na edição, nunca queimada no prompt. Todo vídeo sai com capa de 3 palavras.
+Padrão v2 em todos os 70 formatos: bloco fixo repetido palavra por palavra, assinatura visual, uma ação só por clipe, cenário único, câmera/luz definidos, tempos de cena, capa de 3 palavras e lista do que evitar. Tudo original nosso, sem personagem/marca/rosto alheio, sem promessa de ganho ou cura. Legenda entra na edição, nunca queimada.
 
-Regra de fala geral: 10s ≈ 25 palavras, 30s ≈ 75, 60s ≈ 150. Gancho nos 3 primeiros segundos, uma ideia só por vídeo.
+Regra de fala geral: 10s ≈ 25 palavras, 30s ≈ 75, 60s ≈ 150. Gancho 0–3s sempre.
+
 
 ## AI Shorts
 
 ### 1. Pixel Science
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: cena em pixel art 16-bit de [fato curioso: objeto/personagem simples]
-em [cenário mínimo], cores fortes, contorno limpo, vertical 9:16, sem texto
-Vídeo: [cena igual] animada em loop curto, [ação única: cai/quebra/acende],
-efeito sonoro 8-bit no impacto, 15 a 25s, vertical 9:16
+personagem pixel 16-bit de [tema], contorno preto grosso, paleta de 5 cores fortes; assinatura visual: moeda dourada piscando no canto da tela; sem texto na imagem, vertical 9:16
 ```
-Fala: narração curta ou só legenda, fato em 1 frase + explicação em 1 frase.
-Gancho: "Isso acontece em 1 segundo e ninguém percebe."
+Cena:
+```
+[bloco fixo acima] em fundo mínimo de [lugar] em pixel, cai/quebra/acende num impacto só, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–25s, narração ou legenda: fato em 1 frase + explicação em 1 frase.
+Gancho: "Isso acontece em 1 segundo"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: FATO ESCONDIDO AQUI.
+Evitar: mudar paleta entre cenas, texto dentro da imagem; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 2. História Narrada (Zelva)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [personagem travado: idade, roupa, traço marcante] em [lugar e época],
-expressão [medo/curiosidade], luz cinematográfica, vertical 9:16, sem texto
-Vídeo por cena: [personagem igual] faz [ação única da cena], câmera
-[aproxima/afasta devagar], 5 a 8s por cena, vertical 9:16
+personagem travado de [idade, roupa, traço marcante], desenho 2D chapado; assinatura visual: lenço/objeto de cor [cor] sempre com ele; sem texto na imagem, vertical 9:16
 ```
-Fala: 60–105s, fato real conferido em fonte, começo pelo momento mais tenso.
-Gancho: "Em [ano], um [pessoa comum] fez algo que ninguém acreditou."
+Cena:
+```
+[bloco fixo acima] em um lugar e época por vídeo: [lugar, ano], faz a ação única da cena, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 60–105s narrados, fato conferido em fonte, começa pelo momento tenso.
+Gancho: "Em [ano], ninguém acreditou"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: HISTÓRIA QUE NINGUÉM CONTOU.
+Evitar: inventar fato, trocar roupa do personagem; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 3. Mini Kittens
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: gatinhos minúsculos fotorrealistas de [cor] dentro de [objeto grande:
-xícara, sapato, caixa], escala impossível, luz suave, vertical 9:16, sem texto
-Vídeo: gatinhos [brincam/escalam/dormem] dentro de [objeto], câmera macro
-parada, movimento fofo e lento, 10s, vertical 9:16
+gatinhos minúsculos fotorrealistas de [cor], olhos grandes; assinatura visual: coleirinha vermelha em todos; sem texto na imagem, vertical 9:16
 ```
-Fala: sem fala, só som ambiente e legenda curta.
-Gancho: "Eles cabem onde você menos espera."
+Cena:
+```
+[bloco fixo acima] em dentro de [objeto grande: xícara/sapato/caixa], brincam/escalam/dormem dentro do objeto, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala, som ambiente e legenda curta.
+Gancho: "Eles cabem onde você menos espera"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: MINI GATINHOS ESCONDIDOS.
+Evitar: escala mudando, patas extras; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 4. Vertical Sprint
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [personagem próprio] correndo e atravessando [estrutura: ponte,
-escada infinita, telhados] sem parar, câmera seguindo de frente e de cima
-alternando, sensação de velocidade, 10 a 15s, vertical 9:16, sem texto
+corredor próprio de [roupa de cor forte], tênis branco; assinatura visual: faixa na testa da cor da roupa; sem texto na imagem, vertical 9:16
 ```
-Fala: sem fala ou contagem regressiva na legenda.
-Gancho: "Ele não pode parar nem por 1 segundo."
+Cena:
+```
+[bloco fixo acima] em uma estrutura só: [ponte/escada/telhados], corre atravessando a estrutura sem parar, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala ou contagem na legenda.
+Gancho: "Ele não pode parar"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: CORRE SEM PARAR.
+Evitar: cortes que quebram a corrida, cenário trocando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 5. Lava Drop
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [objeto comum] caindo de câmera helicóptero em direção a um lago de
-lava brilhante, câmera acompanha a queda de cima, respingo de lava no
-impacto, 8 a 15s, vertical 9:16, sem texto
+objeto comum [objeto] em detalhe alto, câmera helicóptero; assinatura visual: anel de fumaça laranja ao redor da lava; sem texto na imagem, vertical 9:16
 ```
-Fala: sem fala, som de queda e impacto.
+Cena:
+```
+[bloco fixo acima] em lago de lava brilhante visto de cima, cai e respinga na lava, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 8–15s sem fala, som de queda e impacto.
 Gancho: "O que acontece se jogar isso na lava?"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: JOGOU NA LAVA.
+Evitar: pessoa na cena, lava virando água; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 6. Funny Animal Stunts
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [animal] em posição de largada em [cenário], expressão determinada,
-luz de dia, vertical 9:16, sem texto
-Vídeo: [animal igual] faz [acrobacia impossível engraçada] e pousa de forma
-cômica, câmera fixa, 10s, vertical 9:16
+animal [animal] de expressão determinada, pelagem [cor]; assinatura visual: bandana azul no pescoço; sem texto na imagem, vertical 9:16
 ```
-Fala: sem fala, efeito sonoro cômico no pouso.
-Gancho: "Ele treinou a vida toda pra isso."
+Cena:
+```
+[bloco fixo acima] em um cenário só: [quintal/pista], faz a acrobacia impossível e pousa cômico, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala, efeito cômico no pouso.
+Gancho: "Ele treinou a vida toda pra isso"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: ACROBACIA IMPOSSÍVEL DELE.
+Evitar: animal mudando de cor, pouso cortado; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 7. POV Water Slide
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: primeira pessoa descendo um tobogã gigante de [cor/tema], curvas
-fechadas, água espirrando na lente, vista de [cidade/praia/floresta] no
-final, sensação de velocidade, 10 a 20s, vertical 9:16, sem texto
+primeira pessoa, mãos visíveis nas bordas do tobogã; assinatura visual: tobogã da cor [cor] em todo vídeo da série; sem texto na imagem, vertical 9:16
 ```
-Fala: sem fala, som de água e vento.
+Cena:
+```
+[bloco fixo acima] em um tobogã gigante só, vista de [cidade/praia], desce as curvas até a vista final, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala, água e vento.
 Gancho: "Você desceria nisso aqui?"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DESCIDA SEM FREIO.
+Evitar: mostrar rosto, trocar cor do tobogã; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 8. Pet Comedy
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [pet descrito: espécie, cor, acessório] com expressão humana de
-[reclamação/surpresa] em [cômodo da casa], vertical 9:16, sem texto
-Vídeo: [pet igual] reage a [situação do dia a dia] com gestos exagerados,
-câmera fixa na altura dele, 10 a 15s, vertical 9:16
+pet [espécie, cor] de expressão humana exagerada; assinatura visual: gravatinha borboleta [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda como se fosse o pensamento do pet, 1 frase por cena.
-Gancho: "Meu pet quando eu falo a palavra passeio."
+Cena:
+```
+[bloco fixo acima] em um cômodo só da casa: [cômodo], reage à situação com gesto exagerado, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s, legenda como pensamento do pet, 1 frase por cena.
+Gancho: "Meu pet quando ouve passeio"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: PENSAMENTO DO PET.
+Evitar: pet virando gente, legenda queimada; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## Cinematic / consistência
 
-### 9. Cast Swap (só com elenco próprio)
+### 9. Cast Swap (só elenco próprio)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: refazer a cena de referência trocando todo o elenco por [personagens
-próprios da folha de referência], mesmo enquadramento e ritmo, cenário
-novo [lugar], 10 a 30s, vertical 9:16, sem texto, sem rosto de famoso
+personagens próprios da folha de referência, roupas travadas; assinatura visual: objeto de cor [cor] presente em toda cena; sem texto na imagem, vertical 9:16
 ```
-Fala: roteiro reescrito, nunca a fala original.
-Gancho: "Mesma cena, outro elenco, outro final."
+Cena:
+```
+[bloco fixo acima] em cenário novo único: [lugar], refaz a cena com elenco próprio, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–30s, roteiro reescrito, nunca a fala original.
+Gancho: "Mesma cena, outro elenco"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: OUTRO ELENCO, OUTRO FINAL.
+Evitar: rosto de famoso, copiar diálogo alheio; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
-### 10. Studio de Cena (Seedance/Kling/Magi/Wan — modelo que o usuário usa)
+### 10. Studio de Cena (modelo que o usuário usa)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem-mestra: [personagem travado] em [cenário], pose neutra, luz [tipo],
-vertical 9:16, sem texto
-Vídeo por cena: [personagem igual] faz [ação única], câmera [movimento],
-continuidade de roupa e luz com a cena anterior, 5s por cena, vertical 9:16
+personagem travado [descrição completa], roupa e luz contínuas; assinatura visual: acessório fixo [acessório]; sem texto na imagem, vertical 9:16
 ```
-Fala: uma linha por cena, gravada com a mesma voz travada.
-Gancho: "Cena 1 de uma história que você vai querer terminar."
+Cena:
+```
+[bloco fixo acima] em um cenário por vídeo: [cenário], ação única da cena, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 5s por cena, uma linha de fala por cena, mesma voz travada.
+Gancho: "Cena 1 dessa história"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: COMEÇA A HISTÓRIA.
+Evitar: trocar voz/roupa entre cenas; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 11. Frame Match
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: recriar o enquadramento de [frame de referência] com [personagem
-próprio], mesma luz e ângulo, cenário [novo/igual], vertical 9:16, sem texto
+personagem próprio [descrição], mesmo ângulo do frame; assinatura visual: ponto de cor [cor] no figurino; sem texto na imagem, vertical 9:16
 ```
-Fala: não se aplica, é imagem de partida pro vídeo.
-Gancho: "O mesmo ângulo, outra história."
+Cena:
+```
+[bloco fixo acima] em cenário [novo/igual] único, ocupa o enquadramento de referência, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: imagem de partida, sem fala.
+Gancho: "O mesmo ângulo, outra história"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: MESMO ÂNGULO AQUI.
+Evitar: copiar pessoa do frame, marca alheia; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 12. Image Recreation
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: versão nova de [imagem de referência] trocando [elemento] por
-[elemento próprio], mantendo composição, cor dominante e luz, vertical
-9:16, sem texto, sem marca alheia
+versão própria de [imagem], composição e cor dominante mantidas; assinatura visual: elemento trocado sempre [elemento próprio]; sem texto na imagem, vertical 9:16
 ```
-Fala: não se aplica.
-Gancho: "Igual, mas do nosso jeito."
+Cena:
+```
+[bloco fixo acima] em mesmo fundo da referência, troca um elemento só da imagem, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: imagem, sem fala.
+Gancho: "Igual, mas do nosso jeito"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DO NOSSO JEITO.
+Evitar: manter marca/rosto alheio; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 13. Character Sheet Master
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Folha de personagem de [personagem próprio: idade, cabelo, roupa, traço
-marcante] em fundo neutro: corpo inteiro de frente, de lado e de costas,
-3 expressões [alegre/sério/surpreso], mesma roupa em todos, sem texto
+personagem próprio [idade, cabelo, roupa, traço] em fundo neutro; assinatura visual: acessório assinatura [acessório] em todas as poses; sem texto na imagem, vertical 9:16
 ```
-Fala: não se aplica; esta folha entra como referência em toda geração da série.
-Gancho: "Um personagem, mil vídeos, sempre a mesma cara."
+Cena:
+```
+[bloco fixo acima] em fundo neutro único, corpo inteiro frente/lado/costas + 3 expressões, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: folha de referência, sem fala; entra em toda geração.
+Gancho: "Um personagem, mil vídeos"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SEMPRE A MESMA CARA.
+Evitar: roupa mudando entre poses, texto na folha; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## ASMR
 
 ### 14. Macro ASMR
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: macro extremo de [objeto] sobre fundo preto, mãos [cortando/apertando/
-raspando] devagar, som nítido de cada toque, luz lateral suave, 15 a 30s,
-vertical 9:16, sem texto, sem rosto
+objeto [objeto] em macro extremo sobre fundo preto; assinatura visual: luva preta fosca nas mãos; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, só o som do objeto.
-Gancho: legenda "Ouve isso até o fim."
+Cena:
+```
+[bloco fixo acima] em mesa preta única, sem rosto, corta/aperta/raspa devagar, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s sem fala, som nítido de cada toque.
+Gancho: "Ouve isso até o fim"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: OUVE ATÉ O FIM.
+Evitar: fala por cima, som sujo, rosto aparecendo; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 15. Slime Face
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: rosto genérico de desenho coberto por slime [cor] escorrendo devagar,
-textura brilhante, fundo [cor contrastante], som gosmento suave, 10 a 15s,
-vertical 9:16, sem texto
+rosto genérico de desenho, traço simples; assinatura visual: slime da cor [cor] em toda série; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: "Não pisca."
+Cena:
+```
+[bloco fixo acima] em fundo de cor contrastante único, slime escorre devagar pelo rosto, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala, som gosmento suave.
+Gancho: "Não pisca"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NÃO PISCA AGORA.
+Evitar: rosto realista, cor do slime mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 16. Doodle ASMR
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: desenho simples de [personagem de traço] interagindo com [objeto real
-molhado/brilhante] sobre mesa, traço se mexendo quadro a quadro, som de
-água leve, 10 a 15s, vertical 9:16, sem texto
+personagem de traço preto simples, olho redondo; assinatura visual: chapéu de papel [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma ou legenda de 3 palavras.
-Gancho: "Ele mora dentro da mesa."
+Cena:
+```
+[bloco fixo acima] em mesa única com [objeto molhado], interage com objeto real brilhante, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala ou legenda de 3 palavras.
+Gancho: "Ele mora dentro da mesa"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: MORA NA MESA.
+Evitar: traço mudando de estilo, texto queimado; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 17. Hydraulic Press
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: prensa hidráulica esmagando [objeto comum] em câmera lenta, câmera
-fixa de frente, som de esmagamento, objeto se deformando até o fim,
-10 a 20s, vertical 9:16, sem texto, sem pessoa
+prensa hidráulica cinza, objeto [objeto] no centro; assinatura visual: faixa amarela de segurança na prensa; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma; legenda só com o nome do objeto.
-Gancho: "Isso aqui aguenta quantas toneladas?"
+Cena:
+```
+[bloco fixo acima] em fundo de oficina desfocado único, esmagar em câmera lenta até o fim, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala, legenda só com nome do objeto.
+Gancho: "Isso aguenta quantas toneladas?"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: QUANTAS TONELADAS AGUENTA.
+Evitar: pessoa na cena, corte antes do fim; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 18. ASMR Mouth Eating
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: macro de boca de desenho/personagem genérico comendo [comida crocante],
-som crocante exagerado e limpo, fundo simples, 10 a 15s, vertical 9:16,
-sem texto — conferir política da plataforma antes de postar
+boca de desenho genérica, lábios [cor]; assinatura visual: comida crocante [comida] sempre no centro; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: "O crocante mais alto da internet."
+Cena:
+```
+[bloco fixo acima] em fundo simples de uma cor, morde e mastiga em macro, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala, crocante limpo; conferir política da plataforma.
+Gancho: "O crocante mais alto"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: CROCANTE MAIS ALTO.
+Evitar: rosto real, som estourado; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## YouTube Automation / estilos
 
 ### 19. Low Poly PS1
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [personagem próprio] em [cenário] em 3D low poly estilo jogo antigo,
-textura simples, névoa leve, vertical 9:16, sem texto
-Vídeo: [personagem igual] faz [ação única] com movimento travado de jogo
-antigo, câmera fixa, 10 a 30s, vertical 9:16
+personagem próprio low poly, textura simples, névoa leve; assinatura visual: mochila vermelha quadrada; sem texto na imagem, vertical 9:16
 ```
-Fala: narração curta, história em 3 atos.
-Gancho: "Isso parece jogo velho, mas a história é real."
+Cena:
+```
+[bloco fixo acima] em um cenário low poly só: [lugar], ação única com movimento travado de jogo antigo, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–30s, narração curta em 3 atos.
+Gancho: "Parece jogo velho, história real"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: JOGO VELHO, HISTÓRIA REAL.
+Evitar: textura HD infiltrada, marca de jogo; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 20. PS2 Style
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [cidade/bairro] em 3D estilo console dos anos 2000, luz de fim de
-tarde, [personagem próprio] em primeiro plano, vertical 9:16, sem texto,
-sem marca de jogo alheio
-Vídeo: câmera passeando por [rua/cenário] com [personagem] andando,
-10 a 20s, vertical 9:16
+bairro 3D estilo console anos 2000, luz de fim de tarde; assinatura visual: personagem de jaqueta [cor] em primeiro plano; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda nostálgica ou narração curta.
-Gancho: "Você já morou numa rua assim."
+Cena:
+```
+[bloco fixo acima] em uma rua só: [rua/bairro], anda pela rua enquanto câmera passeia, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, legenda nostálgica ou narração curta.
+Gancho: "Você já morou numa rua assim"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: RUA DA INFÂNCIA.
+Evitar: logo/marca de jogo alheio, gráfico moderno; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 21. Retro Toons 1930
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: desenho preto e branco estilo anos 1930 de [personagem próprio com
-luvas brancas], cenário simples desenhado à mão, vertical 9:16, sem texto
-Vídeo: [personagem igual] dança/faz [ação cômica] com movimento elástico,
-música instrumental antiga livre de direitos, 10 a 20s, vertical 9:16
+desenho preto e branco anos 1930, personagem de luvas brancas; assinatura visual: gravata borboleta preta grande; sem texto na imagem, vertical 9:16
 ```
-Fala: sem fala ou falas curtas com voz caricata própria.
-Gancho: "Desenho de 1930, piada de hoje."
+Cena:
+```
+[bloco fixo acima] em cenário desenhado à mão único, dança/faz ação cômica elástica, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, música instrumental livre, fala curta caricata própria.
+Gancho: "Desenho de 1930, piada de hoje"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: PIADA DE HOJE.
+Evitar: personagem famoso antigo, cor infiltrada; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 22. Comic Studio
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: quadrinhos de [personagem próprio] em [situação], traço forte, cor
-chapada, 3 quadros empilhados na vertical, sem balão de texto
-Vídeo: quadros ganham movimento leve um por vez, zoom no último quadro,
-10 a 20s, vertical 9:16
+personagem próprio de traço forte, cor chapada; assinatura visual: balão vazio sempre no mesmo canto; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda por quadro, 1 frase cada.
-Gancho: "O último quadro muda tudo."
+Cena:
+```
+[bloco fixo acima] em uma situação só em 3 quadros verticais, 3 quadros, movimento leve um por vez, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, legenda por quadro, 1 frase cada.
+Gancho: "O último quadro muda tudo"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: ÚLTIMO QUADRO MUDA.
+Evitar: texto dentro do balão gerado, traço mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 23. Anime Studio
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [personagem próprio] em estilo anime genérico, [cenário], luz de
-[pôr do sol/chuva], vertical 9:16, sem texto, sem personagem de anime famoso
-Vídeo: [personagem igual] faz [ação única] com cabelo e roupa se mexendo
-no vento, câmera aproxima devagar, 10 a 20s, vertical 9:16
+personagem próprio anime genérico [cabelo, roupa]; assinatura visual: presilha/emblema [cor] no cabelo; sem texto na imagem, vertical 9:16
 ```
-Fala: narração ou legenda de frase marcante própria.
-Gancho: "Ele esperou 10 anos por esse momento."
+Cena:
+```
+[bloco fixo acima] em um cenário só: [lugar], luz de [pôr do sol/chuva], ação única com cabelo e roupa no vento, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, narração ou frase marcante própria.
+Gancho: "Ele esperou 10 anos"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: ESPEROU 10 ANOS.
+Evitar: personagem de anime famoso, olho mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 24. 2D Cartoon
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: desenho 2D colorido de [personagem próprio] em [cenário simples],
-contorno grosso, vertical 9:16, sem texto
-Vídeo: [personagem igual] faz [ação cômica única] com exagero de desenho,
-10 a 30s, vertical 9:16
+desenho 2D colorido, contorno grosso, personagem [descrição]; assinatura visual: boné [cor] virado pra trás; sem texto na imagem, vertical 9:16
 ```
-Fala: história curta narrada ou legenda.
-Gancho: "Ele só queria [coisa simples]. Deu tudo errado."
+Cena:
+```
+[bloco fixo acima] em cenário simples único: [lugar], ação cômica única exagerada, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–30s, história curta narrada ou legenda.
+Gancho: "Ele só queria uma coisa simples"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DEU TUDO ERRADO.
+Evitar: estilo mudando entre cenas; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 25. Painterly 3D
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [personagem/cenário] em 3D com pincelada de pintura, cores quentes,
-luz de janela, vertical 9:16, sem texto
-Vídeo: câmera desliza pela cena pintada, [elemento] se mexendo devagar,
-10 a 20s, vertical 9:16
+cena 3D com pincelada de pintura, cores quentes; assinatura visual: janela com luz dourada sempre à esquerda; sem texto na imagem, vertical 9:16
 ```
-Fala: narração calma ou só música livre de direitos.
-Gancho: "Uma pintura que respira."
+Cena:
+```
+[bloco fixo acima] em um ambiente pintado só: [lugar], elemento se mexe devagar na cena pintada, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, narração calma ou música livre.
+Gancho: "Uma pintura que respira"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: PINTURA QUE RESPIRA.
+Evitar: fotorrealismo infiltrado; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 26. Break The Screen
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [personagem/objeto próprio] saindo da tela em direção à câmera,
-quebrando a moldura imaginária, efeito de profundidade, fundo [cenário],
-5 a 10s, vertical 9:16, sem texto
+personagem/objeto próprio [descrição] em fundo [cenário]; assinatura visual: moldura rachada brilhando nas bordas; sem texto na imagem, vertical 9:16
 ```
-Fala: 1 frase curta de impacto.
-Gancho: "Ele saiu da tela."
+Cena:
+```
+[bloco fixo acima] em um fundo só atrás da moldura, sai da tela em direção à câmera, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 5–10s, 1 frase curta de impacto.
+Gancho: "Ele saiu da tela"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SAIU DA TELA.
+Evitar: duas ações, moldura sumindo; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## Advertisement / venda
 
 ### 27. Object Talk (Objeto/Produto Falante)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: personagem 3D fofo de animação de [objeto/produto], olhos grandes,
-boca pequena, bracinhos curtos, expressão [reclamando/orgulhoso], em
-[cenário brasileiro simples], luz quente, vertical 9:16, sem texto
-Vídeo: [personagem igual] fala pra câmera com lip-sync e gesticula, câmera
-fixa na altura dos olhos, 10s, vertical 9:16, sem legenda queimada
+personagem 3D fofo de [objeto], olhos grandes, boca pequena, bracinhos curtos; assinatura visual: adesivo/estrela [cor] no peito do objeto; sem texto na imagem, vertical 9:16
 ```
-Fala: 25 palavras máx., dor engraçada + virada + frase repetível; vendendo, fechar com CTA única.
-Gancho: "Eu sou a [objeto] e ninguém me valoriza."
+Cena:
+```
+[bloco fixo acima] em cenário brasileiro simples único: [lugar], fala pra câmera gesticulando, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s ≈25 palavras: dor engraçada + virada + frase repetível; vendendo, CTA única.
+Gancho: "Eu sou a [objeto] e ninguém me valoriza"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NINGUÉM ME VALORIZA.
+Evitar: legenda queimada, fingir depoimento de cliente; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 28. Brand Cartoon (Mascote de Marca)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: mascote 3D fofo cuja cabeça é [forma/logo própria da marca], corpo
-pequeno, segurando [produto], fundo limpo da cor da marca, vertical 9:16,
-sem texto
-Vídeo: [mascote igual] apresenta [produto] falando pra câmera, aponta pro
-produto, câmera fixa, 30s, vertical 9:16, sem legenda queimada
+mascote 3D fofo cuja cabeça é [forma própria da marca], corpo pequeno; assinatura visual: cor da marca [cor] no corpo inteiro; sem texto na imagem, vertical 9:16
 ```
-Fala: 75 palavras, dor em 3s → apresentação → prova mostrável → oferta/preço → CTA. Mascote apresenta, não finge ser cliente.
-Gancho: "Sua [dor] tem nome e sobrenome."
+Cena:
+```
+[bloco fixo acima] em fundo limpo da cor da marca, apresenta o produto apontando pra ele, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 30s ≈75 palavras: dor 3s → apresenta → prova mostrável → oferta → CTA.
+Gancho: "Sua dor tem nome"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: MASCOTE APRESENTA AQUI.
+Evitar: mascote fingindo ser cliente, logo alheio; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 29. Skeleton Shorts (Skeleton Falante)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: esqueleto 3D estilizado e simpático, olhos grandes nas órbitas, em
-pé em [cenário simples], apontando pra [parte do corpo do tema], luz quente,
-vertical 9:16, sem texto, sem gore
-Vídeo: [esqueleto igual] fala pra câmera mexendo a mandíbula, aponta pra
-[parte do corpo] e gesticula, câmera fixa, 10 a 30s, vertical 9:16
+Skeleton do ONE: esqueleto 3D simpático ossos marfim, olhos grandes nas órbitas, mandíbula móvel, sem gore; assinatura visual: faixa vermelha na testa; sem texto na imagem, vertical 9:16
 ```
-Fala: dor comum + explicação simples do corpo + frase repetível; hábito/curiosidade, sem cura/diagnóstico, com disclaimer.
-Gancho: "Sua coluna tá pedindo socorro e você nem ouviu."
+Cena:
+```
+[bloco fixo acima] em cenário simples único: [lugar], fala apontando pra parte do corpo que brilha laranja, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–30s: dor comum + explicação simples + frase repetível, disclaimer, sem cura.
+Gancho: "Sua coluna tá pedindo socorro"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: COLUNA PEDINDO SOCORRO.
+Evitar: trocar faixa/cor do osso, órgão realista, promessa de cura; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 30. Viral Stage
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [produto/personagem próprio] no centro de um palco com luz de show,
-plateia desfocada ao fundo, câmera girando devagar ao redor, confete leve
-no final, 10 a 15s, vertical 9:16, sem texto
+produto/personagem próprio no centro do palco, luz de show; assinatura visual: confete dourado caindo no final; sem texto na imagem, vertical 9:16
 ```
-Fala: 1 frase de apresentação + CTA.
-Gancho: "Ele entrou como estrela."
+Cena:
+```
+[bloco fixo acima] em palco único, plateia desfocada, gira devagar enquanto câmera orbita, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s, 1 frase de apresentação + CTA.
+Gancho: "Ele entrou como estrela"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: ENTROU COMO ESTRELA.
+Evitar: plateia com rosto nítido, texto queimado; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 31. PS2 Brand Promo
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [produto/loja própria] em 3D estilo console anos 2000, câmera
-passeando pela [rua/vitrine] até parar no produto, luz de fim de tarde,
-10 a 20s, vertical 9:16, sem marca de jogo alheio
+loja/produto próprio em 3D anos 2000, luz fim de tarde; assinatura visual: placa da loja na cor [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda nostálgica + oferta no final.
-Gancho: "A loja da sua infância voltou."
+Cena:
+```
+[bloco fixo acima] em uma rua/vitrine só, câmera passeia até parar no produto, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, legenda nostálgica + oferta no final.
+Gancho: "A loja da sua infância voltou"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: LOJA DA INFÂNCIA.
+Evitar: marca de jogo alheio, preço inventado; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## Animals & Pets
 
 ### 32. Dancing Pet
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [pet descrito] em pé em posição de dança em [cenário], expressão
-animada, vertical 9:16, sem texto
-Vídeo: [pet igual] dança no ritmo de [música livre de direitos], câmera
-fixa, 10s, vertical 9:16
+pet [descrição] em pé, expressão animada; assinatura visual: óculos de sol [cor] na testa; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, só música licenciada/livre.
-Gancho: "Ele dança melhor que eu."
+Cena:
+```
+[bloco fixo acima] em um cenário só: [sala/quintal], dança no ritmo, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala, música livre/licenciada.
+Gancho: "Ele dança melhor que eu"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DANÇA MELHOR QUE EU.
+Evitar: música sem licença, pet mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 33. Animal Diving
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [animal] saltando de [altura: trampolim/penhasco] em câmera lenta,
-mergulho perfeito em [piscina/mar], respingo bonito, 10s, vertical 9:16,
-sem texto
+animal [animal] pelagem [cor], corpo alongado no salto; assinatura visual: prancha/trampolim vermelho; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma ou legenda de nota do mergulho.
+Cena:
+```
+[bloco fixo acima] em um lugar só: [piscina/mar], salta e mergulha em câmera lenta, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala ou legenda de nota.
 Gancho: "Nota 10 ou nota 0?"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NOTA DEZ OU ZERO.
+Evitar: corte no meio do salto; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 34. Podcast Animal
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [animal] sentado em mesa de podcast com microfone e fone, luz neon
-suave ao fundo, expressão séria de entrevistado, vertical 9:16, sem texto
-Vídeo: [animal igual] "responde" mexendo a boca e a cabeça, câmera fixa,
-15 a 30s, vertical 9:16
+animal [animal] sentado à mesa de podcast, expressão séria; assinatura visual: fone de ouvido [cor] e microfone; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda como entrevista engraçada, pergunta e resposta curtas.
-Gancho: "Ele finalmente contou a verdade."
+Cena:
+```
+[bloco fixo acima] em estúdio único com neon suave, responde mexendo boca e cabeça, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, legenda entrevista: pergunta e resposta curtas.
+Gancho: "Ele finalmente contou a verdade"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: CONTOU A VERDADE.
+Evitar: microfone mudando de lado, legenda queimada; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 35. X-Ray Animal
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: [animal] em raio-x estilizado mostrando [osso/órgão curioso], fundo
-escuro, brilho azul suave, vertical 9:16, sem texto
-Vídeo: câmera aproxima do ponto curioso do raio-x, destaque pulsando,
-10s, vertical 9:16
+animal [animal] em raio-x estilizado, brilho azul suave; assinatura visual: ponto curioso brilhando laranja; sem texto na imagem, vertical 9:16
 ```
-Fala: curiosidade simples em 1 frase, sem diagnóstico.
-Gancho: "Olha o que tem dentro dele."
+Cena:
+```
+[bloco fixo acima] em fundo escuro único, câmera aproxima do ponto curioso, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s, curiosidade em 1 frase, sem diagnóstico.
+Gancho: "Olha o que tem dentro dele"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DENTRO DELE TEM.
+Evitar: diagnóstico, órgão gore; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 36. Micro Camera Animal
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: câmera minúscula seguindo [animal pequeno] pelo [jardim/chão da casa]
-como documentário, obstáculos gigantes na escala dele, 15 a 30s, vertical
-9:16, sem texto
+animal pequeno [animal] visto em macro documentário; assinatura visual: folha verde como guarda-chuva dele; sem texto na imagem, vertical 9:16
 ```
-Fala: narração estilo documentário, frases curtas.
-Gancho: "Na escala dele, isso é uma montanha."
+Cena:
+```
+[bloco fixo acima] em um caminho só: [jardim/chão], atravessa obstáculos gigantes na escala dele, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, narração documentário frases curtas.
+Gancho: "Na escala dele, isso é montanha"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: MONTANHA PRA ELE.
+Evitar: escala quebrando, câmera tremendo demais; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 37. Dragon Ride POV
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: primeira pessoa voando nas costas de um dragão genérico sobre
-[paisagem: montanhas/mar/cidade], asas batendo nas laterais do quadro,
-vento forte, 10 a 20s, vertical 9:16, sem texto, sem dragão de filme/série
+primeira pessoa nas costas de dragão genérico, asas nas bordas; assinatura visual: escamas [cor] do dragão em toda série; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, som de vento.
-Gancho: "Segura firme."
+Cena:
+```
+[bloco fixo acima] em uma paisagem só: [montanhas/mar/cidade], voa sobre a paisagem batendo asas, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala, som de vento.
+Gancho: "Segura firme"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SEGURA FIRME AÍ.
+Evitar: dragão de filme/série, mostrar rosto; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## DIY & Crafts
 
 ### 38. Cardboard Crafts
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: timelapse de mãos construindo [objeto] só com papelão e cola sobre
-mesa limpa, câmera de cima fixa, peça pronta girando no final, 15s,
-vertical 9:16, sem texto, sem rosto
+mãos sobre mesa limpa, papelão e cola; assinatura visual: tesoura de cabo [cor] sempre na mesa; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma ou legenda dos materiais.
-Gancho: "Isso era uma caixa ontem."
+Cena:
+```
+[bloco fixo acima] em mesa única vista de cima, constrói o objeto em timelapse, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15s sem fala ou legenda dos materiais.
+Gancho: "Isso era uma caixa ontem"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: ERA UMA CAIXA.
+Evitar: rosto aparecendo, peça pronta antes da hora; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 39. Woodcraft
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: timelapse esculpindo [objeto/animal] num bloco de madeira, lascas
-caindo, câmera macro fixa, peça lixada e brilhante no final, 15 a 30s,
-vertical 9:16, sem texto
+bloco de madeira clara, ferramentas simples; assinatura visual: luvas marrons nas mãos; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, som de ferramenta.
-Gancho: "Ele já tava dentro da madeira."
+Cena:
+```
+[bloco fixo acima] em bancada única em macro, esculpe o objeto, lascas caindo, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s sem fala, som de ferramenta.
+Gancho: "Ele já tava dentro da madeira"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DENTRO DA MADEIRA.
+Evitar: madeira mudando de cor, corte pulando etapa; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 40. Fruitcraft
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: timelapse esculpindo [fruta] em forma de [animal/flor], faca pequena,
-câmera macro, resultado girando no final, 10 a 15s, vertical 9:16, sem texto
+fruta [fruta] inteira e brilhante, faca pequena; assinatura visual: tábua redonda de madeira; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: "Não é pra comer, é pra olhar."
+Cena:
+```
+[bloco fixo acima] em mesa única em macro, esculpe a fruta em animal/flor, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala.
+Gancho: "Não é pra comer, é pra olhar"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NÃO É PRA COMER.
+Evitar: fruta trocando no meio; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 41. Fruit Mold
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [fruta] crescendo dentro de molde em formato de [forma engraçada] em
-timelapse, colheita e corte mostrando o formato, 15s, vertical 9:16,
-sem texto
+fruta [fruta] crescendo em molde [forma]; assinatura visual: molde transparente [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda curta de surpresa.
-Gancho: "A fruta nasceu quadrada."
+Cena:
+```
+[bloco fixo acima] em um galho/mesa só, cresce, colhe e corta mostrando formato, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15s, legenda curta de surpresa.
+Gancho: "A fruta nasceu quadrada"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NASCEU QUADRADA ASSIM.
+Evitar: formato mudando depois do corte; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 42. Mechanical Toy
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: brinquedo mecânico de madeira de [tema] funcionando com engrenagens
-visíveis, câmera macro girando devagar ao redor, 10 a 20s, vertical 9:16,
-sem texto
+brinquedo mecânico de madeira [tema], engrenagens visíveis; assinatura visual: engrenagem central pintada de vermelho; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, som de engrenagem.
-Gancho: "Sem pilha, sem motor, só madeira."
+Cena:
+```
+[bloco fixo acima] em mesa única, câmera macro orbitando, funciona girando as engrenagens, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala, som de engrenagem.
+Gancho: "Sem pilha, sem motor"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SÓ MADEIRA FUNCIONANDO.
+Evitar: pilha/motor aparecendo; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 43. Topiary
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: timelapse podando arbusto até virar [animal/objeto], folhas caindo,
-câmera fixa de frente, forma final perfeita no fim, 15s, vertical 9:16,
-sem texto
+arbusto verde denso em jardim; assinatura visual: tesoura de poda [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: "O jardim ganhou um morador."
+Cena:
+```
+[bloco fixo acima] em um jardim só, câmera de frente, poda até virar animal/objeto, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15s sem fala.
+Gancho: "O jardim ganhou um morador"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NOVO MORADOR DO JARDIM.
+Evitar: forma final diferente do prometido; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 44. Handcraft Designs
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: mãos fazendo [artesanato: bordado, cerâmica, resina] em macro,
-cada etapa em corte rápido, peça pronta na mão no final, 15 a 30s,
-vertical 9:16, sem texto, sem rosto
+mãos fazendo [artesanato] em macro, unhas naturais; assinatura visual: anel simples sempre no mesmo dedo; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda com o passo em 3 palavras por etapa.
-Gancho: "Feito à mão, um por um."
+Cena:
+```
+[bloco fixo acima] em mesa única de trabalho, uma etapa por corte rápido até peça pronta, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, legenda do passo em 3 palavras.
+Gancho: "Feito à mão, um por um"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: FEITO À MÃO.
+Evitar: rosto aparecendo, etapa pulada; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## Oddly Satisfying
 
 ### 45. Room Glow Up
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [cômodo] se transformando em 4 estágios visíveis em timelapse,
-câmera travada no mesmo ângulo, luz igual em todos os estágios, resultado
-final aconchegante, 10 a 20s, vertical 9:16, sem pessoa, sem texto
+cômodo [cômodo] em 4 estágios, mesma luz; assinatura visual: quadro [cor] na parede em todos estágios; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma ou legenda antes/depois.
-Gancho: "O mesmo quarto, outra vida."
+Cena:
+```
+[bloco fixo acima] em mesmo ângulo travado do cômodo, transforma estágio por estágio, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala ou legenda antes/depois.
+Gancho: "O mesmo quarto, outra vida"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: OUTRA VIDA AQUI.
+Evitar: ângulo mudando, pessoa na cena; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 46. Floor Transformation
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: timelapse de piso sendo refeito com [material brilhante] em
-[cômodo], espalhando e nivelando, reflexo espelhado no final, câmera fixa
-de canto, 15s, vertical 9:16, sem texto
+piso sendo refeito com [material brilhante]; assinatura visual: balde [cor] no canto em toda cena; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: "Esse chão virou espelho."
+Cena:
+```
+[bloco fixo acima] em um cômodo só, câmera de canto, espalha e nivela até reflexo espelhado, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15s sem fala.
+Gancho: "Esse chão virou espelho"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: CHÃO VIROU ESPELHO.
+Evitar: reflexo antes de terminar; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 47. Restoration Timelapse
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [objeto velho/ferrugento] sendo restaurado etapa por etapa em
-timelapse, limpeza, lixa, pintura, objeto novo brilhando no final, câmera
-fixa, 20 a 30s, vertical 9:16, sem texto
+objeto velho/ferrugento [objeto] em bancada; assinatura visual: escova de cabo [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda de cada etapa em 2 palavras.
-Gancho: "Ele tinha 40 anos de ferrugem."
+Cena:
+```
+[bloco fixo acima] em bancada única, câmera fixa, limpa, lixa e pinta etapa por etapa, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 20–30s, legenda de etapa em 2 palavras.
+Gancho: "Ele tinha 40 anos de ferrugem"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: 40 ANOS DE FERRUGEM.
+Evitar: objeto trocando por novo de repente; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 48. Rust Removal
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: macro de [objeto de metal] coberto de ferrugem sendo limpo com
-[spray/escova], ferrugem saindo em flocos, metal brilhando embaixo,
-10 a 20s, vertical 9:16, sem texto
+objeto de metal [objeto] coberto de ferrugem em macro; assinatura visual: spray/escova [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, som de escova.
-Gancho: "Olha a cor que tava escondida."
+Cena:
+```
+[bloco fixo acima] em mesa única em macro, remove ferrugem em flocos revelando metal, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala, som de escova.
+Gancho: "Olha a cor escondida"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: COR TAVA ESCONDIDA.
+Evitar: metal brilhando antes da limpeza; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 49. Macro ASMR Satisfying
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: macro de [textura: areia cinética, espuma, gel] sendo cortada e
-apertada devagar, fundo limpo de uma cor, som nítido, 10 a 15s, vertical
-9:16, sem texto
+textura [areia/espuma/gel] de cor [cor] em macro; assinatura visual: fundo limpo de uma cor só; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: legenda "Só mais um corte."
+Cena:
+```
+[bloco fixo acima] em superfície única, corta e aperta devagar, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala, som nítido.
+Gancho: "Só mais um corte"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SÓ MAIS UM CORTE.
+Evitar: fala por cima, cor mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 50. Hydraulic Press Satisfying
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: prensa esmagando [objeto colorido] em câmera lenta, cores se
-espalhando de forma bonita, câmera fixa de frente, 10s, vertical 9:16,
-sem texto
+prensa cinza, objeto colorido [objeto] no centro; assinatura visual: faixa amarela na prensa; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma.
-Gancho: "A cor final ninguém adivinha."
+Cena:
+```
+[bloco fixo acima] em fundo único desfocado, esmaga em câmera lenta espalhando cores, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala.
+Gancho: "A cor final ninguém adivinha"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: COR FINAL SURPRESA.
+Evitar: corte antes de espalhar; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
+
 
 ## Loja — formatos extras
 
 ### 51. Fruit Slicer
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [fruta] sendo fatiada em câmera lenta com lâmina afiada, fatias
-caindo em leque perfeito, fundo limpo, 10s, vertical 9:16, sem texto
+fruta [fruta] brilhante, lâmina afiada; assinatura visual: tábua [cor] em toda série; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, som de corte.
-Gancho: "Fatias perfeitas ou nada."
+Cena:
+```
+[bloco fixo acima] em fundo limpo único, fatia em câmera lenta, fatias em leque, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala, som de corte.
+Gancho: "Fatias perfeitas ou nada"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: FATIAS PERFEITAS AQUI.
+Evitar: fatias mudando de tamanho; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 52. Food Eating Itself
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [comida] com boca de desenho comendo a si mesma em loop engraçado,
-expressão feliz, fundo simples, 10s, vertical 9:16, sem texto
+comida [comida] com boca de desenho, expressão feliz; assinatura visual: guardanapo xadrez embaixo; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda curta de humor.
-Gancho: "Ele se comeu inteiro."
+Cena:
+```
+[bloco fixo acima] em fundo simples único, come a si mesma em loop, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s, legenda curta de humor.
+Gancho: "Ele se comeu inteiro"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SE COMEU INTEIRO.
+Evitar: loop quebrando, gore; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 53. Fruit Movie
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: frutas com rostos de desenho atuando uma cena curta de [gênero:
-drama/comédia] em [cenário de cozinha], câmera fixa, 15 a 30s, vertical
-9:16, sem legenda queimada
+frutas com rostos de desenho [fruta A e B], roupas simples; assinatura visual: chapéu [cor] na fruta principal; sem texto na imagem, vertical 9:16
 ```
-Fala: diálogo curto entre 2 frutas, vozes diferentes.
-Gancho: "A banana descobriu a verdade."
+Cena:
+```
+[bloco fixo acima] em cenário de cozinha único, atuam cena curta de [gênero], câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, diálogo curto 2 vozes.
+Gancho: "A banana descobriu a verdade"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: DESCOBRIU A VERDADE.
+Evitar: legenda queimada, fruta trocando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 54. Fruit Avatar
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: avatar de [fruta] com rosto expressivo e [acessório], fundo de uma
-cor, vertical 9:16, sem texto
-Vídeo: [avatar igual] fala pra câmera com lip-sync, 10s, vertical 9:16
+avatar de [fruta] rosto expressivo; assinatura visual: acessório fixo [acessório]; sem texto na imagem, vertical 9:16
 ```
-Fala: 25 palavras, personagem fixo da série.
-Gancho: "Eu sou a [fruta] e hoje eu vou falar a verdade."
+Cena:
+```
+[bloco fixo acima] em fundo de uma cor só, fala pra câmera com lip-sync, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s ≈25 palavras, personagem fixo da série.
+Gancho: "Eu sou a [fruta] e vou falar a verdade"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: VOU FALAR A VERDADE.
+Evitar: acessório sumindo, fundo mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 55. Matchstick Shorts
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: palitos de fósforo formando [cena/personagem] se mexendo quadro a
-quadro sobre mesa, stop-motion simples, 10 a 20s, vertical 9:16, sem texto
+palitos de fósforo formando [cena], stop-motion; assinatura visual: um palito pintado de vermelho é o herói; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda de história em 3 frases.
-Gancho: "Tudo isso com palito de fósforo."
+Cena:
+```
+[bloco fixo acima] em mesa única, cena se mexe quadro a quadro, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, legenda história em 3 frases.
+Gancho: "Tudo isso com palito"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SÓ PALITO DE FÓSFORO.
+Evitar: palito herói trocando de cor; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 56. Claymation
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: personagem de massinha próprio fazendo [ação cômica] em cenário de
-massinha, stop-motion com textura de dedo visível, 10 a 20s, vertical
-9:16, sem texto
+personagem de massinha próprio [cor], textura de dedo visível; assinatura visual: chapéu de massinha [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: sons engraçados ou legenda curta.
-Gancho: "Ele é de massinha e já se meteu em confusão."
+Cena:
+```
+[bloco fixo acima] em um cenário de massinha só, ação cômica em cenário de massinha, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, sons engraçados ou legenda curta.
+Gancho: "Ele é de massinha e se meteu em confusão"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: CONFUSÃO DE MASSINHA.
+Evitar: textura virando 3D liso; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
-### 57. Blocky World / Roblox Shorts (mundo de blocos próprio)
+### 57. Blocky World (blocos próprio)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: personagem de blocos genérico em mundo de blocos próprio fazendo
-[desafio: pular plataformas/fugir], câmera seguindo, 15 a 30s, vertical
-9:16, sem texto, sem marca/logo de jogo alheio
+personagem de blocos genérico [cores], mundo de blocos próprio; assinatura visual: mochila de bloco [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: narração de desafio ou legenda de contagem.
-Gancho: "Se cair, volta pro começo."
+Cena:
+```
+[bloco fixo acima] em um percurso de blocos só, desafio de pular plataformas/fugir, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, narração de desafio ou contagem.
+Gancho: "Se cair, volta pro começo"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: CAIU, VOLTA TUDO.
+Evitar: marca/logo de jogo alheio; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 58. 3D Stickman
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: boneco palito 3D simples fazendo [ação/história curta] em cenário
-mínimo de uma cor, movimento exagerado, 30 a 60s, vertical 9:16, sem texto
+boneco palito 3D simples, cabeça redonda; assinatura visual: cachecol [cor] sempre no pescoço; sem texto na imagem, vertical 9:16
 ```
-Fala: narração de história em 3 atos, legenda grande na edição.
-Gancho: "Ele só tinha um plano. Deu errado."
+Cena:
+```
+[bloco fixo acima] em cenário mínimo de uma cor, história curta com movimento exagerado, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 30–60s, narração 3 atos, legenda grande na edição.
+Gancho: "Ele só tinha um plano"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: PLANO DEU ERRADO.
+Evitar: cachecol sumindo, cenário enchendo; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
-### 59. Wojak Studio (personagem genérico próprio)
+### 59. Personagem Genérico (traço simples)
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: personagem de traço simples e genérico com expressão [triste/
-cansado/feliz] em [situação do dia a dia], fundo limpo, vertical 9:16,
-sem texto — desenho próprio, sem copiar meme/personagem alheio
-Vídeo: [personagem igual] reage a [situação] em 3 cortes rápidos, 10 a 20s,
-vertical 9:16
+personagem de traço simples próprio, expressão [triste/cansado/feliz]; assinatura visual: camiseta [cor] sempre igual; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda como pensamento do personagem.
-Gancho: "Eu todo dia às 6 da manhã."
+Cena:
+```
+[bloco fixo acima] em fundo limpo único: [situação], reage à situação em 3 cortes rápidos, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, legenda como pensamento.
+Gancho: "Eu todo dia às 6 da manhã"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: TODO DIA ASSIM.
+Evitar: copiar meme/personagem alheio, traço mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 60. Magic Tricks
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: truque impossível com [objeto comum] em mesa limpa, câmera fixa de
-frente sem corte, objeto [some/troca de cor/atravessa] no final, 10 a 20s,
-vertical 9:16, sem texto
+objeto comum [objeto] em mesa limpa, mãos simples; assinatura visual: toalha [cor] sob o objeto; sem texto na imagem, vertical 9:16
 ```
-Fala: 1 frase antes e silêncio no truque.
-Gancho: "Olha bem, não tem corte."
+Cena:
+```
+[bloco fixo acima] em mesa única, câmera de frente fixa, truque impossível sem corte, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s, 1 frase antes e silêncio no truque.
+Gancho: "Olha bem, não tem corte"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NÃO TEM CORTE.
+Evitar: corte escondido, mão extra; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 61. Giant Cam
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: câmera gigante revelando [cidade/objeto] em escala impossível,
-personagens minúsculos reagindo, câmera afastando devagar, 10 a 15s,
-vertical 9:16, sem texto
+objeto/cidade em escala impossível, personagens minúsculos; assinatura visual: câmera gigante de corpo [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma ou legenda de escala.
-Gancho: "Isso aqui é maior que a cidade."
+Cena:
+```
+[bloco fixo acima] em uma paisagem só, câmera afasta revelando escala, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–15s sem fala ou legenda de escala.
+Gancho: "Isso é maior que a cidade"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: MAIOR QUE A CIDADE.
+Evitar: escala quebrando no afastamento; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 62. Dream Drive
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: primeira pessoa dirigindo por [estrada dos sonhos: nuvens, neon,
-floresta brilhante], volante visível embaixo do quadro, velocidade suave,
-15 a 30s, vertical 9:16, sem texto, sem marca de carro
+primeira pessoa dirigindo, volante visível embaixo; assinatura visual: luz neon [cor] no painel; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma, som de motor suave e música livre.
-Gancho: "Essa estrada não existe. Ainda."
+Cena:
+```
+[bloco fixo acima] em uma estrada só: [nuvens/neon/floresta], dirige pela estrada dos sonhos, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s sem fala, motor suave e música livre.
+Gancho: "Essa estrada não existe ainda"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: ESTRADA QUE NÃO EXISTE.
+Evitar: marca de carro, mostrar motorista; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 63. Car Evolution
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [veículo genérico] evoluindo de modelo antigo pra futurista em
-transições suaves no mesmo ângulo, fundo neutro, 15 a 20s, vertical 9:16,
-sem texto, sem marca/modelo real
+veículo genérico no mesmo ângulo, fundo neutro; assinatura visual: placa em branco sempre igual; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda com o ano de cada estágio.
-Gancho: "100 anos em 15 segundos."
+Cena:
+```
+[bloco fixo acima] em fundo neutro único, evolui de antigo pra futurista em transições, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–20s, legenda com ano de cada estágio.
+Gancho: "100 anos em 15 segundos"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: 100 ANOS AQUI.
+Evitar: marca/modelo real, ângulo mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 64. Every Explained
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [tema curioso] explicado com desenho simples animado, um elemento
-novo por cena, fundo limpo, 30 a 60s, vertical 9:16, sem texto queimado
+desenho simples animado, fundo limpo, um elemento por cena; assinatura visual: seta [cor] apontando o elemento novo; sem texto na imagem, vertical 9:16
 ```
-Fala: explicação em frases de criança de 12 anos, 1 ideia por cena.
-Gancho: "Ninguém te explicou isso direito."
+Cena:
+```
+[bloco fixo acima] em fundo limpo único, explica um elemento novo por cena, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 30–60s, frases de criança de 12 anos, 1 ideia por cena.
+Gancho: "Ninguém te explicou isso direito"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: NINGUÉM EXPLICOU DIREITO.
+Evitar: texto queimado, duas ideias na cena; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 65. Guru Short Maker
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: personagem mentor genérico próprio em [cenário calmo] falando uma
-lição curta pra câmera, gestos calmos, luz quente, 20 a 40s, vertical
-9:16, sem legenda queimada
+mentor genérico próprio [descrição], gestos calmos; assinatura visual: colar/pulseira [cor] sempre visível; sem texto na imagem, vertical 9:16
 ```
-Fala: 1 lição prática com exemplo, sem promessa de ganho/cura.
-Gancho: "Uma frase pra você guardar hoje."
+Cena:
+```
+[bloco fixo acima] em cenário calmo único: [lugar], fala uma lição curta pra câmera, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 20–40s, 1 lição prática com exemplo, sem promessa.
+Gancho: "Uma frase pra guardar hoje"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: GUARDA ESSA FRASE.
+Evitar: promessa de ganho/cura, legenda queimada; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 66. Mini Rescue
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: [animal/personagem mini] sendo resgatado de [situação apertada] por
-mãos cuidadosas, final feliz, câmera macro, 15 a 30s, vertical 9:16,
-sem texto
+animal/personagem mini [descrição], mãos cuidadosas; assinatura visual: lenço [cor] onde ele pousa no final; sem texto na imagem, vertical 9:16
 ```
-Fala: legenda curta de tensão e alívio.
-Gancho: "Ele tava preso há horas."
+Cena:
+```
+[bloco fixo acima] em um lugar apertado só: [lugar], é resgatado da situação apertada, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, legenda tensão e alívio.
+Gancho: "Ele tava preso há horas"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: PRESO HÁ HORAS.
+Evitar: final feliz cortado, escala mudando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 67. Paper Explainer
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: recortes de papel se montando sobre mesa pra explicar [tema],
-mãos movendo as peças em stop-motion, 20 a 40s, vertical 9:16, sem texto
-queimado
+recortes de papel colorido sobre mesa, mãos movendo peças; assinatura visual: peça principal sempre [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: narração simples, 1 ideia por peça que entra.
-Gancho: "Explicado com papel e tesoura."
+Cena:
+```
+[bloco fixo acima] em mesa única, stop-motion, peças se montam explicando o tema, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 20–40s, narração simples, 1 ideia por peça.
+Gancho: "Explicado com papel e tesoura"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: PAPEL E TESOURA EXPLICA.
+Evitar: texto queimado, peça mudando de cor; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 68. Poly Skit
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Vídeo: personagens low poly genéricos atuando esquete curta de [situação
-engraçada], cenário simples, cortes rápidos, 15 a 30s, vertical 9:16,
-sem legenda queimada
+personagens low poly genéricos [cores], cenário simples; assinatura visual: personagem principal de camisa [cor]; sem texto na imagem, vertical 9:16
 ```
-Fala: diálogo curto com vozes diferentes.
-Gancho: "Ele falou a coisa errada na hora errada."
+Cena:
+```
+[bloco fixo acima] em um cenário simples só, esquete curta com cortes rápidos, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 15–30s, diálogo curto vozes diferentes.
+Gancho: "Ele falou a coisa errada"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: FALOU COISA ERRADA.
+Evitar: legenda queimada, personagem trocando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 69. Environment Maker
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: ambiente completo de [lugar imaginado] sem personagem, luz [hora
-do dia], detalhe alto, vertical 9:16, sem texto
-Vídeo: câmera passeando devagar pelo ambiente, [elemento] se mexendo,
-10 a 20s, vertical 9:16
+ambiente completo [lugar imaginado] sem personagem, detalhe alto; assinatura visual: elemento assinatura [elemento] sempre presente; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma; serve de cenário travado pra série.
-Gancho: "Esse lugar só existe aqui."
+Cena:
+```
+[bloco fixo acima] em o próprio ambiente é o cenário único, câmera passeia, elemento se mexe, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10–20s sem fala; cenário travado pra série.
+Gancho: "Esse lugar só existe aqui"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: SÓ EXISTE AQUI.
+Evitar: personagem entrando, luz mudando sem motivo; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
 
 ### 70. Relight
+Bloco fixo (repetir palavra por palavra em toda cena):
 ```
-Imagem: mesma cena de [personagem/objeto próprio] reluzida com luz de
-[amanhecer/neon/vela], sombras novas, vertical 9:16, sem texto
-Vídeo: luz da cena mudando de [clima A] pra [clima B] sem mover a câmera,
-10s, vertical 9:16
+mesma cena de [personagem/objeto próprio], composição travada; assinatura visual: objeto de cor [cor] marca a cena; sem texto na imagem, vertical 9:16
 ```
-Fala: nenhuma ou 1 frase sobre o clima.
-Gancho: "Mesma cena, outra alma."
+Cena:
+```
+[bloco fixo acima] em mesmo cenário único, luz muda de clima A pra B sem mover câmera, câmera fixa na altura dos olhos (ou macro/de cima quando o formato pede), luz quente e igual em todas as cenas, vertical 9:16, sem legenda queimada
+```
+Tempos: gancho 0–3s → desenvolvimento (uma ação por clipe de 5–10s) → reação/virada → frase ou imagem final repetível.
+Fala/duração: 10s sem fala ou 1 frase sobre o clima.
+Gancho: "Mesma cena, outra alma"
+Capa: personagem/objeto olhando pra câmera + assinatura visual visível + 3 palavras: OUTRA ALMA AQUI.
+Evitar: câmera movendo, objeto trocando; trocar assinatura/cenário no meio, duas ações no mesmo clipe, texto queimado.
