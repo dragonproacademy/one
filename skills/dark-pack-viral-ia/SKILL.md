@@ -1,6 +1,6 @@
 ---
 name: dark-pack-viral-ia
-description: Dark Pack Viral com IA — canal dark/sem aparecer que posta todo dia e vende: escolher 1 formato viral (objeto falante, stickman, wojak, pixel science, história narrada, ASMR/satisfying, mascote de marca), roteiro curto em português, prompt de imagem/vídeo, voz, legenda, capa, postagem e medição 48h. Use quando o usuário pedir canal dark, vídeo viral sem aparecer, fruta/objeto falante, stickman, ASMR, história narrada, mascote pra marca ou volume de vídeo com IA. Fontes e formatos adaptados do AI Century (aicenturies.com), com método ONE.
+description: Dark Pack Viral com IA — canal dark/sem aparecer que posta todo dia e vende: escolher 1 formato viral (objeto falante, stickman, wojak, pixel science, história narrada, ASMR/satisfying, mascote de marca), roteiro curto em português, prompt de imagem/vídeo, voz, legenda, capa, postagem e medição 48h. Use quando o usuário pedir canal dark, vídeo viral sem aparecer, fruta/objeto falante, stickman, ASMR, história narrada, mascote pra marca, skeleton/esqueleto falante ou volume de vídeo com IA. Fontes e formatos adaptados do AI Century (aicenturies.com), com método ONE.
 ---
 
 # Dark Pack Viral com IA 🐉
@@ -18,7 +18,8 @@ Antes de gerar qualquer coisa, feche em 1 frase: **formato + público + como vir
 3. **História Narrada** — fato real curioso/crime/história em 60–105s, personagem e cenário travados por folha de referência, um prompt por cena. Retenção alta, série infinita.
 4. **ASMR / Satisfying** — transformação, restauração, prensa, limpeza, cômodo que se arruma em timelapse. Sem idioma, loop natural. Risco: saturação e política de conteúdo repetitivo — variar objeto e ângulo sempre.
 5. **Mascote de Marca** — logo vira personagem falante com roteiro de 30s. Para vender precisa acrescentar o que o formato não traz: oferta, prova, preço e CTA.
-6. **Clonar Formato que Vendeu** — referência viral desmontada cena por cena (Dragon REA Video), estrutura modelada com personagem/produto próprios. Nunca copiar roteiro, rosto, marca ou áudio.
+6. **Skeleton Falante** — esqueleto 3D simpático falando de corpo/hábito/postura, apontando pro osso da dica. Série infinita, reconhecível de longe. Saúde só hábito/curiosidade, sem cura.
+7. **Clonar Formato que Vendeu** — referência viral desmontada cena por cena (Dragon REA Video), estrutura modelada com personagem/produto próprios. Nunca copiar roteiro, rosto, marca ou áudio.
 
 Detalhe de cada formato, entrada → saída e prompt-base: `references/formatos.md`.
 

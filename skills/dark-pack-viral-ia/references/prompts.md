@@ -48,3 +48,18 @@ Roteiro 30s: dor em 3s → mascote apresenta → prova mostrável → preço/ofe
 
 ## Capa (todo vídeo)
 3 palavras grandes + personagem olhando pra câmera + fundo contrastante. Capa promete o que o vídeo entrega, sem mentir.
+
+## Skeleton Falante — imagem
+```
+Esqueleto 3D estilizado e simpático, olhos grandes expressivos nas órbitas,
+em pé em [cenário simples], apontando pra [parte do corpo do tema],
+expressão [reclamando/surpreso], luz quente, vertical 9:16, sem texto,
+sem gore, clima de desenho animado
+```
+## Skeleton Falante — vídeo
+```
+[esqueleto descrito igual] fala pra câmera com movimento de mandíbula,
+aponta pra [parte do corpo], gesticula, câmera fixa, 10 a 30 segundos,
+vertical 9:16, sem legenda queimada
+```
+Fala: gancho de dor comum + explicação simples do corpo + frase final repetível.

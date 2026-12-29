@@ -43,3 +43,9 @@
 - Quer views sem idioma: ASMR/Satisfying.
 - Quer vender produto/marca: Mascote + Objeto Falante do produto.
 - Já tem referência que vendeu: Clonar Formato.
+
+## 7. Skeleton Falante (esqueleto 3D)
+- **Entra:** tema de corpo/saúde/hábito ou reclamação engraçada do dia a dia.
+- **Sai:** esqueleto 3D estilizado falando pra câmera, apontando pro osso/órgão da piada ou da dica, 10–30s.
+- **Vira dinheiro:** formato reconhecível de longe no feed, série infinita (postura, sono, treino, celular, trabalho sentado), afiliado de saúde/bem-estar sem promessa de cura.
+- **Cuidado:** personagem próprio, nunca copiar pack/prompt alheio; saúde só hábito e curiosidade, disclaimer, sem diagnóstico.
