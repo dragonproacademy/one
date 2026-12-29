@@ -77,7 +77,6 @@ Chaves do JSON: `_instrucoes_de_uso`, `slots`, `character_sheet_prompt` (com `pr
 | Entrada andando / transição | andando |
 | Conversa sentada, review calmo | sentada |
 
-Exemplos visuais em `assets/exemplo-board/` (`00-guia-board-rosto.png`, `00-guia-board-corpo-completo.png`, `03-foto-mae-1080x1920.webp`).
 
 ## Troca rápida de produto (mesma criadora, oferta nova)
 

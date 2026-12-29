@@ -1,6 +1,6 @@
 ---
 name: ugc-creator-affiliate
-description: Cria criativos UGC (vídeos e fotos de criador falando para a câmera do celular) com IA a partir da foto do lead/modelo do cliente, mantendo a consistência do personagem com o board em JSON e trocando só o cenário ou o produto. O usuário escolhe Com áudio ou Sem áudio e Português do Brasil ou Inglês. Puxa referências que estão escalando (EnrichLabs — Winning Meta Ads, Viral Videos, Winning UGC Ads, Viral Launch Videos, Oneshot, Marketing Skills, Adspy), puxa as skills do site https://agent.enrichlabs.ai/skills para o projeto, extrai o workflow de um vídeo de referência e sempre pede foto da modelo, foto do produto e vídeo de referência. Use quando o usuário pedir "criar um UGC", "UGC creator", "UGC affiliate", "anúncio UGC", "vídeo com a minha modelo", "board de personagem", "referências de anúncios", "o que está escalando", "recriar esse anúncio", "extrair o workflow desse vídeo", "puxar skills".
+description: Cria criativos UGC (vídeos e fotos de criador falando para a câmera do celular) com IA a partir da foto do lead/modelo do cliente, mantendo a consistência do personagem com o board em JSON e trocando só o cenário ou o produto. O usuário escolhe Com áudio ou Sem áudio e Português do Brasil ou Inglês. Puxa referências que estão escalando (EnrichLabs — Winning Meta Ads, Viral Videos, Winning UGC Ads, Viral Launch Videos, Oneshot, Marketing Skills, Adspy), puxa as skills do site https://agent.enrichlabs.ai/skills para o projeto, extrai o workflow de um vídeo de referência, refaz formato viral com o Popost (link de TikTok/Instagram/YouTube vira projeto editável de remake, 200+ templates) e sempre pede foto da modelo, foto do produto e vídeo de referência. Use quando o usuário pedir "criar um UGC", "UGC creator", "UGC affiliate", "anúncio UGC", "vídeo com a minha modelo", "board de personagem", "referências de anúncios", "o que está escalando", "recriar esse anúncio", "extrair o workflow desse vídeo", "puxar skills", "remake com Popost", "refazer esse viral", "clonar formato".
 ---
 
 # UGC Creator Affiliate
@@ -39,6 +39,14 @@ Quando o cliente pedir "referências", "o que está funcionando", "referência d
 | Competitors' Meta Ads (Adspy) | https://agent.enrichlabs.ai/adspy | Você coloca seu site → a ferramenta descobre seus concorrentes → mostra os anúncios Meta deles que estão rodando há mais tempo → cria uma versão sua do que escolher. | Cliente quer espiar e superar concorrentes. |
 
 Detalhes de como puxar os dados e transformar em ficha de replicação: `references/referencias-enrichlabs.md`.
+
+## Remake com Popost — rota de produção do formato viral
+
+Depois da ficha de replicação (passo 1), a produção do remake pode ir pelo **Popost** (https://github.com/PopostAI/popost): cola o link da referência (TikTok, Instagram, YouTube e +10 plataformas, ou arquivo local) e ele refaz gancho, estrutura, ritmo e movimento com teu personagem/produto/tema, em projeto editável (texto, camadas, legenda, timeline) com 200+ templates. Serve para apresentador IA, motion design, explainer, promo, shoppable e carrossel/post de imagem.
+
+Trava: o Popost executa o remake, não substitui board nem roteiro — personagem travado pelo board, roteiro reescrito, nunca copiar texto/rosto/marca da referência. Custo dito antes: local grátis e motion/explainer ~zero; apresentador/imagem/voz usam modelo pago (hospedado ou chave do usuário, só em ambiente seguro). Instalação pelo repo oficial na máquina do usuário (`npm install -g popost && popost install`, Node ^20.19 ou >=22.12, FFmpeg + Chrome para vídeo; avisar que o npm se auto-atualiza, `POPOST_NO_AUTO_UPDATE=1` desliga). Licença Apache 2.0 com termos: uso comercial próprio e saída comercial livres, mas redistribuir o software com ganho comercial exige permissão escrita — por isso ele é referenciado e instalado da fonte, nunca embutido em pacote pago. Brief, custos, licença e conferência: `references/popost-remake.md`.
+
+**Regras do personagem (Alex, 2026-12-28) — valem pra toda série:** pacote de consistência fechado (foto de referência + board JSON + folha de corpo inteiro + folha de expressões + folha da casa) em toda geração; rosto mudou, regenera. Rotacionar roupa e detalhes do fundo a cada vídeo pra parecer pessoa real postando em dias diferentes; rosto/cabelo/óculos nunca mudam; crachá/identidade sempre igual e limpo. Modelo do cliente é a modelo — produto novo entra nela, na cor que ele mandar. **Voz travada:** um modelo de voz só pra série, todas as linhas geradas com ele antes da montagem, takes com boca no ritmo da linha, legenda entra na montagem (nunca queimada da fala antiga), boca x fala conferida take a take. Voz casa com a imagem (etnia/idade/região); nunca clonar voz identificável de famoso. Todo vídeo sai com capa; publicar com rótulo de IA e disclaimer em saúde. Detalhe completo: `references/popost-remake.md` § Regras completas do personagem.
 
 ## Fluxo de trabalho (siga na ordem)
 
@@ -98,10 +106,10 @@ Critérios de aceite (o pedido só está pronto quando todos passam):
 skills/ugc-creator-affiliate/
 ├── SKILL.md                          (este arquivo)
 ├── assets/
-│   ├── character_sheet_ugc_tiktok_shop.json   (JSON do board — template)
-│   └── exemplo-board/                (exemplos visuais: board rosto, board corpo, foto-mãe)
+│   └── character_sheet_ugc_tiktok_shop.json   (JSON do board — template)
 ├── references/
 │   ├── referencias-enrichlabs.md     (7 links + como puxar dados + ficha de replicação)
+│   ├── popost-remake.md              (Popost: remake viral editável, instalação, brief, custos, licença)
 │   ├── board-consistencia.md         (JSON, slots, ângulos, regras de consistência)
 │   ├── prompts-imagem-video.md       (prompt reverso, frame, A-roll/B-roll, troca Muse, tabela de problemas)
 │   ├── opcoes-audio-idioma.md        (Com áudio/Sem áudio × Português do Brasil/Inglês: prompts, comandos, critérios)
@@ -114,9 +122,6 @@ skills/ugc-creator-affiliate/
 │   ├── gen_video.py                  (muse2api — vídeos em lote, --lang pt-BR|en, --audio/--no-audio, --dry-run)
 │   ├── fetch_enrichlabs_skills.py    (puxa os 6 pacotes de skills de https://agent.enrichlabs.ai/skills)
 │   └── common.py                     (leitura de chaves do ambiente)
-└── evals/
-    ├── cases.json                    (36 casos golden: board, links, pedido obrigatório, consistência, opções, erros)
-    └── run_evals.py                  (roda tudo e reporta a nota: python3 evals/run_evals.py)
 ```
 
 ## Pasta do projeto do cliente

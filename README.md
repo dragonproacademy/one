@@ -102,3 +102,8 @@ Sem git? Baixa o ZIP em **Code > Download ZIP**, abre a pasta e roda o mesmo com
 | 42 | **Dinheiro Todo Mês Sem Caçar Cliente Novo** | Sistema pra cliente ficar, renovar e gastar mais, em vez de cancelar em silêncio. | `retencao-receita-recorrente` |
 
 Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
+
+## Atualização 2026-12-28
+
+- **UGC Creator Affiliate atualizada**: remake de formato viral com Popost (link vira projeto editável), pacote de consistência fechado (foto + board JSON + corpo inteiro + expressões + casa), roupa/fundo rotacionando pra parecer pessoa real, voz travada sincronizada e capa em todo vídeo. Detalhe em `skills/ugc-creator-affiliate/references/popost-remake.md`.
+- **Oferta Insana v1.3.1**: 82 armas de funil mineradas de Swipefile/Swiped, com a biblioteca completa em `skills/copy-ofertas-irresistiveis/references/swipe-funis.md` e referências por tema.
