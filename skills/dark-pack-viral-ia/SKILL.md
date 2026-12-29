@@ -28,7 +28,7 @@ Detalhe de cada formato, entrada → saída e prompt-base: `references/formatos.
 1. **Gancho nos 3 primeiros segundos:** frase que a pessoa repetiria pra um amigo. Sem gancho, sem vídeo.
 2. **Roteiro curto em português:** 10s ≈ 25 palavras, 30s ≈ 75, 60s ≈ 150. Uma ideia só por vídeo.
 3. **Personagem travado:** folha de referência (rosto/corpo/expressões) reusada em toda cena; mudou, regenera. Board completa quando for série com personagem fixo.
-4. **Prompt por cena:** personagem + ação + cenário + câmera + luz + estilo, um movimento só por cena. Templates em `references/prompts.md`.
+4. **Prompt por cena:** personagem + ação + cenário + câmera + luz + estilo, um movimento só por cena. Templates em `references/prompts.md`; biblioteca completa com prompt pronto pra todos os formatos do catálogo em `references/prompts-completos.md`.
 5. **Voz com licença comercial:** conferir o plano antes de postar pra vender; plano grátis de voz/vídeo muitas vezes proíbe uso comercial.
 6. **Legenda + capa:** legenda de 2–4 palavras por vez, capa com 3 palavras grandes. Todo vídeo sai com capa.
 7. **Postar e medir 48h:** views, retenção, compartilhamentos, cliques, vendas. Número manda: formato que não segura em 30 vídeos troca; cena que segura vira série.
