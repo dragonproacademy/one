@@ -1,6 +1,6 @@
 # Vitrine OpenRooster — Catálogo de Funcionários Digitais
 
-> **Pacote ONE completo — 42 skills.** Este é o arsenal inteiro do ONE, sem faltar nenhuma: da descoberta do que vende até o dinheiro todo mês. Cada skill ganhou um **nome forte de vitrine** (simples, direto, sem jargão) — é esse nome que vende. O nome técnico da pasta fica só pra subir sem quebrar.
+> **Pacote ONE completo — 43 skills.** Este é o arsenal inteiro do ONE, sem faltar nenhuma: da descoberta do que vende até o dinheiro todo mês. Cada skill ganhou um **nome forte de vitrine** (simples, direto, sem jargão) — é esse nome que vende. O nome técnico da pasta fica só pra subir sem quebrar.
 
 **Pra quem vai subir na vitrine:** este arquivo explica tudo sozinho. Cada item abaixo é um funcionário digital pronto: você sobe a pasta dele, usa o **nome forte** como título de venda e a frase simples como descrição. O nome técnico da pasta (slug) fica só na última linha de cada item, pra subir sem quebrar nada.
 

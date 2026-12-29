@@ -1,6 +1,6 @@
 ---
 name: ugc-creator-affiliate
-description: Cria criativos UGC (vídeos e fotos de criador falando para a câmera do celular) com IA a partir da foto do lead/modelo do cliente, mantendo a consistência do personagem com o board em JSON e trocando só o cenário ou o produto. O usuário escolhe Com áudio ou Sem áudio e Português do Brasil ou Inglês. Puxa referências que estão escalando (EnrichLabs — Winning Meta Ads, Viral Videos, Winning UGC Ads, Viral Launch Videos, Oneshot, Marketing Skills, Adspy), puxa as skills do site https://agent.enrichlabs.ai/skills para o projeto, extrai o workflow de um vídeo de referência, refaz formato viral com o Popost (link de TikTok/Instagram/YouTube vira projeto editável de remake, 200+ templates) e sempre pede foto da modelo, foto do produto e vídeo de referência. Use quando o usuário pedir "criar um UGC", "UGC creator", "UGC affiliate", "anúncio UGC", "vídeo com a minha modelo", "board de personagem", "referências de anúncios", "o que está escalando", "recriar esse anúncio", "extrair o workflow desse vídeo", "puxar skills", "remake com Popost", "refazer esse viral", "clonar formato".
+description: Cria criativos UGC (vídeos e fotos de criador falando para a câmera do celular) com IA a partir da foto do lead/modelo do cliente, mantendo a consistência do personagem com o board em JSON e trocando só o cenário ou o produto. O usuário escolhe Com áudio ou Sem áudio e Português do Brasil ou Inglês. Puxa referências que estão escalando (EnrichLabs — Winning Meta Ads, Viral Videos, Winning UGC Ads, Viral Launch Videos, Oneshot, Marketing Skills, Adspy), puxa as skills do site https://agent.enrichlabs.ai/skills para o projeto, extrai o workflow de um vídeo de referência, desmonta a referência cena por cena com o REA Video (filmado x IA x código, cortes, legenda, áudio, prompt reverso e plano de remake), refaz formato viral com o Popost (link de TikTok/Instagram/YouTube vira projeto editável de remake, 200+ templates) e sempre pede foto da modelo, foto do produto e vídeo de referência. Use quando o usuário pedir "criar um UGC", "UGC creator", "UGC affiliate", "anúncio UGC", "vídeo com a minha modelo", "board de personagem", "referências de anúncios", "o que está escalando", "recriar esse anúncio", "extrair o workflow desse vídeo", "puxar skills", "remake com Popost", "refazer esse viral", "clonar formato".
 ---
 
 # UGC Creator Affiliate
@@ -39,6 +39,10 @@ Quando o cliente pedir "referências", "o que está funcionando", "referência d
 | Competitors' Meta Ads (Adspy) | https://agent.enrichlabs.ai/adspy | Você coloca seu site → a ferramenta descobre seus concorrentes → mostra os anúncios Meta deles que estão rodando há mais tempo → cria uma versão sua do que escolher. | Cliente quer espiar e superar concorrentes. |
 
 Detalhes de como puxar os dados e transformar em ficha de replicação: `references/referencias-enrichlabs.md`.
+
+## Desmontar a referência com REA Video — antes de refazer
+
+Referência forte ou vídeo misto: rode o **REA Video** (https://github.com/JuneYaooo/rea-video, Apache 2.0, instalar da fonte com aprovação do usuário, nunca embutir em pacote pago) para desmontar cena por cena — filmado x IA x código/avatar/3D/tela, cortes e ritmo, legenda com tempo de entrada/saída, áudio (voz, música/BPM, efeitos), prompt reverso por cena e plano de remake. Saída: relatório para a pessoa + `VIDEO.md` em camadas para o agente. Precisa ffmpeg + Python 3.10+; sem modelo de visão já roda, com visão (chave em ambiente seguro, custo aprovado antes) melhora a leitura e gera prompt por cena. Relatório em chinês/inglês: resumir em português simples. Ele alimenta a ficha de replicação (passo 1) e diz o que gerar, o que gravar e o que é texto/código antes de gastar geração — não substitui board, roteiro reescrito nem prova, e nunca copia roteiro/rosto/marca/áudio da referência. Quando usar, limites e entrega mínima: `references/rea-video.md`.
 
 ## Remake com Popost — rota de produção do formato viral
 
@@ -109,6 +113,7 @@ skills/ugc-creator-affiliate/
 │   └── character_sheet_ugc_tiktok_shop.json   (JSON do board — template)
 ├── references/
 │   ├── referencias-enrichlabs.md     (7 links + como puxar dados + ficha de replicação)
+│   ├── rea-video.md                  (REA Video: desmontar referência cena por cena, quando usar, custos, limites)
 │   ├── popost-remake.md              (Popost: remake viral editável, instalação, brief, custos, licença)
 │   ├── board-consistencia.md         (JSON, slots, ângulos, regras de consistência)
 │   ├── prompts-imagem-video.md       (prompt reverso, frame, A-roll/B-roll, troca Muse, tabela de problemas)

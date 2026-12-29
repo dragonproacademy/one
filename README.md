@@ -1,11 +1,11 @@
-# ONE — 42 Funcionários Digitais
+# ONE — 43 Funcionários Digitais
 
-![ONE — 42 Funcionários Digitais](capa-repo-one.webp)
+![ONE — 43 Funcionários Digitais](capa-repo-one.webp)
 
 Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar, proteger e reter.
 
 ## O que tem dentro
-42 skills em `skills/`, na ordem do dinheiro: descobrir → oferta → produzir → anunciar → fechar → proteger → reter. Catálogo completo com nome forte e pedido pronto em `VITRINE.md`.
+43 skills em `skills/`, na ordem do dinheiro: descobrir → oferta → produzir → anunciar → fechar → proteger → reter. Catálogo completo com nome forte e pedido pronto em `VITRINE.md`.
 
 ## Onde funciona
 - **Muse**: copie as pastas de `skills/` para as custom skills do seu Muse e confirme cada uma pelo nome.
@@ -15,7 +15,7 @@ Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar
 - **Antigravity / Gravity**: leia `AGENTS.md` e `GEMINI.md`.
 
 ## Como usar em 3 passos
-1. Instale primeiro o essencial da sua frente (5 skills), não as 42 de uma vez.
+1. Instale primeiro o essencial da sua frente (5 skills), não as 43 de uma vez.
 2. Confirme cada skill instalada pelo nome.
 3. Peça a missão 1 com número: lista, abordados, responderam, reunião, proposta, pago, R$.
 
@@ -33,7 +33,7 @@ Um comando baixa o sistema inteiro:
 git clone https://github.com/dragonproacademy/one.git && cd one
 ```
 
-Depois instala as 42 skills na ferramenta que tu já usa:
+Depois instala as 43 skills na ferramenta que tu já usa:
 
 ```bash
 ./install.sh claude      # Claude Code  -> ~/.claude/skills
@@ -54,7 +54,7 @@ git clone https://github.com/dragonproacademy/one.git; cd one
 
 Sem git? Baixa o ZIP em **Code > Download ZIP**, abre a pasta e roda o mesmo comando.
 
-## Os 42 funcionários
+## Os 43 funcionários
 
 | # | Funcionário | O que faz | Pasta |
 |---|---|---|---|
@@ -100,6 +100,7 @@ Sem git? Baixa o ZIP em **Code > Download ZIP**, abre a pasta e roda o mesmo com
 | 40 | **Mentor do Dinheiro e da Liberdade** | Mentor financeiro direto: patrimônio, liberdade e cabeça de quem constrói riqueza. | `senhor-x-financial-advisor-v4` |
 | 41 | **Cliente Feliz Que Compra de Novo** | Cuida do cliente depois da venda: acompanha o resultado, pede a prova e oferece o próximo passo. | `pos-venda-max` |
 | 42 | **Dinheiro Todo Mês Sem Caçar Cliente Novo** | Sistema pra cliente ficar, renovar e gastar mais, em vez de cancelar em silêncio. | `retencao-receita-recorrente` |
+| 43 | **Dragon REA Video: A Receita do Vídeo Que Vendeu** | Desmonta o vídeo que bombou cena por cena — filmado, IA ou código — e entrega o plano pra refazer com seu produto. | `dragon-rea-video` |
 
 Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
 
