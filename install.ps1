@@ -4,7 +4,7 @@ Set-Location $PSScriptRoot
 function Install-To($Dest) {
   New-Item -ItemType Directory -Force -Path $Dest | Out-Null
   Copy-Item -Recurse -Force "skills\*" $Dest
-  Write-Host "43 skills instaladas em $Dest"
+  Write-Host "44 skills instaladas em $Dest"
 }
 switch ($Target) {
   "claude" { Install-To "$HOME\.claude\skills" }

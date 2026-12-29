@@ -2,7 +2,7 @@
 set -e
 cd "$(dirname "$0")"
 target="${1:-all}"
-install_to(){ mkdir -p "$1"; cp -R skills/. "$1"/; echo "43 skills instaladas em $1"; }
+install_to(){ mkdir -p "$1"; cp -R skills/. "$1"/; echo "44 skills instaladas em $1"; }
 case "$target" in
   claude) install_to "$HOME/.claude/skills";;
   codex) install_to "$HOME/.codex/skills";;
