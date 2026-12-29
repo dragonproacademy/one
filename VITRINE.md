@@ -386,6 +386,22 @@
 - Pasta (slug técnico): `retencao-receita-recorrente`
 
 
+### Dragon REA Video: A Receita do Vídeo Que Vendeu
+
+- **O que faz:** Desmonta o vídeo que bombou cena por cena — filmado, IA ou código — legenda, áudio e ritmo, e entrega o plano pra refazer com teu produto.
+- **Pra quem é:** Quem quer vender com vídeo e não sabe por que o vídeo do concorrente vende.
+- **Como vira dinheiro:** Em vez de adivinhar formato, tu refaz a estrutura que já provou que vende, com tua cara e teu produto.
+- **Pedido pronto pra copiar:** `Desmonte esse vídeo cena por cena e monte o plano pra eu refazer com meu produto: [link]`
+- Pasta (slug técnico): `dragon-rea-video`
+
+### Dark Pack Viral com IA
+
+- **O que faz:** Canal sem aparecer que posta todo dia: 70 formatos dark com prompt completo pronto — objeto falante, skeleton, stickman, história narrada, ASMR, mascote de marca.
+- **Pra quem é:** Quem quer audiência e venda sem mostrar o rosto.
+- **Como vira dinheiro:** Constância no formato que o povo já assiste vira audiência; audiência com produto na bio vira Pix, medindo 48h.
+- **Pedido pronto pra copiar:** `Escolha 1 formato dark pra mim e monte personagem travado, roteiro de 30 segundos e capa: meu produto é [produto]`
+- Pasta (slug técnico): `dark-pack-viral-ia`
+
 ---
 
 ## Tabela rápida: nome forte → pasta
@@ -434,6 +450,8 @@
 | Mentor do Dinheiro e da Liberdade | `senhor-x-financial-advisor-v4` |
 | Cliente Feliz Que Compra de Novo | `pos-venda-max` |
 | Dinheiro Todo Mês Sem Caçar Cliente Novo | `retencao-receita-recorrente` |
+| Dragon REA Video: A Receita do Vídeo Que Vendeu | `dragon-rea-video` |
+| Dark Pack Viral com IA | `dark-pack-viral-ia` |
 
 ## Funcionários com programinha (script) — atenção ao custo
 
@@ -449,4 +467,4 @@ Estes têm arquivos de programa dentro da pasta. Alguns chamam serviço externo 
 Os demais funcionários são só texto de método, sem programinha.
 
 
-**Total da vitrine: 42 funcionários digitais.**
+**Total da vitrine: 44 funcionários digitais.**

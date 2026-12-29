@@ -105,6 +105,12 @@ Sem git? Baixa o ZIP em **Code > Download ZIP**, abre a pasta e roda o mesmo com
 
 Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
 
+## Atualização 2026-12-29 — V2: ONE 44 skills
+
+- **Dragon REA Video** (`dragon-rea-video`): desmonta o vídeo que vendeu cena por cena — filmado, IA ou código — legenda, áudio e ritmo, e entrega o plano pra refazer com teu produto, sem copiar o vídeo dos outros.
+- **Dark Pack Viral com IA** (`dark-pack-viral-ia`): canal sem aparecer que posta todo dia. Catálogo completo de formatos dark, biblioteca de prompts completos de 70 formatos no padrão v2 (personagem travado, uma ação por clipe, gancho em 3 segundos, capa de 3 palavras), objeto falante, skeleton, stickman, história narrada, ASMR e mascote de marca. Constância vira audiência, audiência vira Pix — medindo 48h, sem promessa de ganho.
+- **UGC Creator Affiliate** ganhou a referência REA: desmontar a referência cena por cena antes de refazer.
+
 ## Atualização 2026-12-28
 
 - **UGC Creator Affiliate atualizada**: remake de formato viral com Popost (link vira projeto editável), pacote de consistência fechado (foto + board JSON + corpo inteiro + expressões + casa), roupa/fundo rotacionando pra parecer pessoa real, voz travada sincronizada e capa em todo vídeo. Detalhe em `skills/ugc-creator-affiliate/references/popost-remake.md`.
