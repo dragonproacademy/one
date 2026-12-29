@@ -1,6 +1,6 @@
 ---
 name: dark-pack-viral-ia
-description: Dark Pack Viral com IA — canal dark/sem aparecer que posta todo dia e vende: escolher 1 formato viral (objeto falante, stickman, wojak, pixel science, história narrada, ASMR/satisfying, mascote de marca), roteiro curto em português, prompt de imagem/vídeo, voz, legenda, capa, postagem e medição 48h. Use quando o usuário pedir canal dark, vídeo viral sem aparecer, fruta/objeto falante, stickman, ASMR, história narrada, mascote pra marca, skeleton/esqueleto falante ou volume de vídeo com IA. Fontes e formatos adaptados do AI Century (aicenturies.com), com método ONE.
+description: "Dark Pack Viral com IA — canal dark/sem aparecer que posta todo dia e vende: escolher 1 formato viral (objeto falante, stickman, wojak, pixel science, história narrada, ASMR/satisfying, mascote de marca), roteiro curto em português, prompt de imagem/vídeo, voz, legenda, capa, postagem e medição 48h. Use quando o usuário pedir canal dark, vídeo viral sem aparecer, fruta/objeto falante, stickman, ASMR, história narrada, mascote pra marca, skeleton/esqueleto falante ou volume de vídeo com IA. Fontes e formatos adaptados do AI Century (aicenturies.com), com método ONE."
 ---
 
 # Dark Pack Viral com IA 🐉
