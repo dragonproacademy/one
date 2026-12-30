@@ -122,9 +122,13 @@ def download_url(url: str, out_dir: Path) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     stem = slugify(url.rstrip("/").split("/")[-1].split("?")[0] or "ref-video")
     dest = out_dir / f"{stem}.mp4"
+    print("Reminder: download only references you have the right to analyze; "
+          "model the structure, never copy the creator's video, face, or audio.")
     cmd = [
         yt_dlp,
         "--no-playlist",
+        "--max-filesize", "200M",
+        "--match-filter", "duration <= 600",
         "-f",
         "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best",
         "--merge-output-format",
@@ -495,6 +499,10 @@ def main(argv: list[str]) -> int:
 
     slug = slugify(video_path.stem)
     info = probe_video(video_path)
+    if info["duration_s"] > 600:
+        raise RuntimeError(
+            f"Video is {info['duration_s']:.0f}s; teardown cap is 600s (10 min) "
+            "to avoid disk/API cost surprises. Trim the reference first.")
     frames = sample_frames(video_path, info["duration_s"], max(4, min(args.frames, 16)), out_dir / "frames" / slug)
     local_transcript = try_local_transcript(video_path, out_dir / "work") if info["has_audio"] else []
 
