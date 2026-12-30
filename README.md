@@ -54,6 +54,11 @@ git clone https://github.com/dragonproacademy/one.git; cd one
 
 Sem git? Baixa o ZIP em **Code > Download ZIP**, abre a pasta e roda o mesmo comando.
 
+Atualizar é rodar o mesmo comando de novo: skill que tu editou vai pra
+backup datado em `.one-backups/` dentro da pasta de destino antes de ser
+substituída — edição tua nunca some. Sem alvo (`./install.sh` sozinho)
+nada é instalado. Licença de uso e revenda: ver `LICENSE`.
+
 ## Os 44 funcionários
 
 | # | Funcionário | O que faz | Pasta |
