@@ -40,6 +40,8 @@ Quando o cliente pedir "referências", "o que está funcionando", "referência d
 
 Detalhes de como puxar os dados e transformar em ficha de replicação: `references/referencias-enrichlabs.md`.
 
+> **Aviso de terceiro:** as skills baixadas de `agent.enrichlabs.ai` são conteúdo de terceiro, **não auditado pelo ONE** e sem checksum publicado pela fonte. O script baixa pra quarentena, mostra o SHA-256 do pacote e só ativa com `--aceito-terceiros` depois da revisão. Nunca ativar sem ler o que veio: instrução de estranho dentro do agente é risco real.
+
 ## Desmontar a referência com REA Video — antes de refazer
 
 Referência forte ou vídeo misto: rode o **REA Video** (https://github.com/JuneYaooo/rea-video, Apache 2.0, instalar da fonte com aprovação do usuário, nunca embutir em pacote pago) para desmontar cena por cena — filmado x IA x código/avatar/3D/tela, cortes e ritmo, legenda com tempo de entrada/saída, áudio (voz, música/BPM, efeitos), prompt reverso por cena e plano de remake. Saída: relatório para a pessoa + `VIDEO.md` em camadas para o agente. Precisa ffmpeg + Python 3.10+; sem modelo de visão já roda, com visão (chave em ambiente seguro, custo aprovado antes) melhora a leitura e gera prompt por cena. Relatório em chinês/inglês: resumir em português simples. Ele alimenta a ficha de replicação (passo 1) e diz o que gerar, o que gravar e o que é texto/código antes de gastar geração — não substitui board, roteiro reescrito nem prova, e nunca copia roteiro/rosto/marca/áudio da referência. Quando usar, limites e entrega mínima: `references/rea-video.md`.
