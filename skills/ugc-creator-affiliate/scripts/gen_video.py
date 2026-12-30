@@ -28,6 +28,7 @@ import base64
 import json
 import mimetypes
 import pathlib
+import re
 import sys
 import time
 import urllib.error
@@ -148,8 +149,17 @@ def download(url, out):
         dl_headers["Authorization"] = headers()["Authorization"]
     req = urllib.request.Request(url, headers=dl_headers)
     tmp = out.with_suffix(out.suffix + ".part")
+    total = 0
     with urllib.request.urlopen(req, timeout=300) as resp, open(tmp, "wb") as f:
-        f.write(resp.read())
+        while True:
+            chunk = resp.read(1024 * 1024)
+            if not chunk:
+                break
+            total += len(chunk)
+            if total > 500 * 1024 * 1024:
+                f.close(); tmp.unlink(missing_ok=True)
+                raise RuntimeError("download acima do teto de 500 MB; abortado")
+            f.write(chunk)
     if tmp.stat().st_size < 10_000:
         tmp.unlink()
         raise RuntimeError("arquivo baixado pequeno demais; provavelmente não é um vídeo")
@@ -173,7 +183,11 @@ def main():
         if opts["dry_run"]:
             print(json.dumps({"id": job.get("id"), "language": lang, "audio": audio, "prompt": prompt}, ensure_ascii=False), flush=True)
             continue
-        out = out_dir / f"{job['id']}.mp4"
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", str(job.get("id", ""))):
+            raise SystemExit(f"id de job invalido: {job.get('id')!r} (use letras, numeros, - e _)")
+        out = (out_dir / f"{job['id']}.mp4").resolve()
+        if out.parent != out_dir.resolve():
+            raise SystemExit(f"id de job fora da pasta de saida: {job['id']!r}")
         if out.exists():
             print(job["id"], "já existe, pulando", flush=True)
             continue
