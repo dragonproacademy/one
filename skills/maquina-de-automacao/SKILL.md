@@ -24,9 +24,20 @@ Nunca inventar resultado, preço, cliente ou depoimento. Sem prova, marcar lacun
 4. **HeyReach n8n templates** — https://www.heyreach.io/n8n-templates
    Prospecção LinkedIn B2B: comentário vira lead, resposta positiva vai CRM, agente marca call, qualifica lead, sincroniza HubSpot/Airtable/Sheets. Precisa conta HeyReach. LinkedIn tem limite: volume baixo, conta aquecida, humano aprova resposta.
 
-## Banco de 340 referências
+## Banco de dados: 167.075 automações
 
-`references/banco-300-referencias.md` — 340 referências reais coletadas via Keenable em 2026-12-30 (150 queries EN/PT, 735 URLs únicas, curadoria das melhores), em 19 categorias: n8n, Make, Zapier, WhatsApp, agentes/MCP, lead, TikTok Shop/conteúdo, CRM/follow-up, contratação, financeiro, banco/memória, hospedagem, vender agência, email, ecommerce, atendimento, negócio local, dados e operação. ⭐ marca as 3 melhores de cada categoria. Uso método 12: 1 dor → 3 referências ⭐ → adapta a mais simples → audita → liga pequeno → placar prova. Nenhuma URL inventada; preço/limite conferir na fonte antes de prometer.
+`references/automacoes.db` (SQLite + busca FTS) e `references/automacoes.csv` — **167.075 automações reais** coletadas 2026-12-30 só com metadados públicos (título, nicho/mercado, ferramenta, integrações, URL, descrição curta), sem baixar código de terceiro: Zapier templates 131.527, n8n.io templates 14.264, AutoGineer 10.999, Make templates 7.830, zie619 workflows 2.061, banco curado Keenable 335, HeyReach 59. Separado por nichos e mercados: Lead e prospecção 53.042, Vendas CRM follow-up 27.508, Calendário e operação 27.291, Atendimento 9.733, Financeiro 8.132, Outros 6.462, Hospedagem/infra 6.280, Vender agência 5.685, Dados/relatórios 5.525, Contratação RH 4.869, Agentes IA/MCP 3.966, TikTok Shop/conteúdo 3.362, Email marketing 2.831, Ecommerce 1.179, WhatsApp que vende 629, Negócio local 302, Banco/memória 279. ⭐ = curada ou muito vista.
+
+Buscar antes de construir, método 12:
+- `python3 scripts/buscar_automacao.py whatsapp lead` — palavra da dor
+- `python3 scripts/buscar_automacao.py --categoria "WhatsApp que vende" --ferramenta n8n`
+- `python3 scripts/buscar_automacao.py --categorias` — nichos e mercados com contagem
+
+Achou perto, adapta a mais simples ⭐. Não achou, monta do zero. Auditar workflow inteiro antes de botar chave; preço/limite conferir na fonte.
+
+## Banco de 341 referências curadas
+
+`references/banco-300-referencias.md` — 341 referências reais coletadas via Keenable em 2026-12-30 (150 queries EN/PT, 735 URLs únicas, curadoria das melhores), em 19 nichos e mercados. ⭐ marca as 3 melhores de cada um. Nenhuma URL inventada.
 
 ## WhatsApp que vende (primeira máquina)
 
