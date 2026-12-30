@@ -5,7 +5,7 @@
 Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar, proteger e reter.
 
 ## O que tem dentro
-44 skills em `skills/`, na ordem do dinheiro: descobrir → oferta → produzir → anunciar → fechar → proteger → reter. Catálogo completo com nome forte e pedido pronto em `VITRINE.md`.
+45 skills em `skills/`, na ordem do dinheiro: descobrir → oferta → produzir → anunciar → fechar → proteger → reter. Catálogo completo com nome forte e pedido pronto em `VITRINE.md`.
 
 ## Onde funciona
 - **Muse**: copie as pastas de `skills/` para as custom skills do seu Muse e confirme cada uma pelo nome.
@@ -33,7 +33,7 @@ Um comando baixa o sistema inteiro:
 git clone https://github.com/dragonproacademy/one.git && cd one
 ```
 
-Depois instala as 44 skills na ferramenta que tu já usa:
+Depois instala as 45 skills na ferramenta que tu já usa:
 
 ```bash
 ./install.sh claude      # Claude Code  -> ~/.claude/skills
@@ -59,7 +59,7 @@ backup datado em `.one-backups/` dentro da pasta de destino antes de ser
 substituída — edição tua nunca some. Sem alvo (`./install.sh` sozinho)
 nada é instalado. Licença de uso e revenda: ver `LICENSE`.
 
-## Os 44 funcionários
+## Os 45 funcionários
 
 | # | Funcionário | O que faz | Pasta |
 |---|---|---|---|
@@ -107,10 +107,15 @@ nada é instalado. Licença de uso e revenda: ver `LICENSE`.
 | 42 | **Dinheiro Todo Mês Sem Caçar Cliente Novo** | Sistema pra cliente ficar, renovar e gastar mais, em vez de cancelar em silêncio. | `retencao-receita-recorrente` |
 | 43 | **Dragon REA Video: A Receita do Vídeo Que Vendeu** | Desmonta o vídeo que bombou cena por cena — filmado, IA ou código — e entrega o plano pra refazer com seu produto. | `dragon-rea-video` |
 | 44 | **Dark Pack Viral com IA** | Canal sem aparecer que posta todo dia: objeto falante, stickman, história narrada, ASMR e mascote de marca, com roteiro, prompt e medição. | `dark-pack-viral-ia` |
+| 45 | **Máquina de Automação** | Robôs que vendem: WhatsApp com cérebro, lead, atendimento, follow-up, YouTube, LinkedIn e contratação automatizados pra ti e pros teus clientes. | `maquina-de-automacao` |
 
 Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
 
-## Atualização 2026-12-29 — V2: ONE 44 skills
+## Atualização 2026-12-30 — ONE 45 skills
+
+- **Máquina de Automação** (`maquina-de-automacao`): robôs que vendem. WhatsApp com cérebro primeiro, lead, atendimento, follow-up, YouTube, LinkedIn, contratação e financeiro automatizados pra ti e pros teus clientes, com kit completo de instalação, hospedagem, estratégia e funil.
+
+## Atualização 2026-12-29 — V2
 
 - **Dragon REA Video** (`dragon-rea-video`): desmonta o vídeo que vendeu cena por cena — filmado, IA ou código — legenda, áudio e ritmo, e entrega o plano pra refazer com teu produto, sem copiar o vídeo dos outros.
 - **Dark Pack Viral com IA** (`dark-pack-viral-ia`): canal sem aparecer que posta todo dia. Catálogo completo de formatos dark, biblioteca de prompts completos de 70 formatos no padrão v2 (personagem travado, uma ação por clipe, gancho em 3 segundos, capa de 3 palavras), objeto falante, skeleton, stickman, história narrada, ASMR e mascote de marca. Constância vira audiência, audiência vira Pix — medindo 48h, sem promessa de ganho.
