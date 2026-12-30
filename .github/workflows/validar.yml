@@ -14,8 +14,8 @@ jobs:
       - name: install em HOME falso, 2x, sem perder edição
         run: |
           export HOME="$(mktemp -d)"
-          ./install.sh claude
+          bash install.sh claude
           echo "edicao do usuario" >> "$HOME/.claude/skills/robe/SKILL.md"
-          ./install.sh claude
+          bash install.sh claude
           grep -rl "edicao do usuario" "$HOME/.claude/skills/.one-backups/" || exit 1
           test "$(ls "$HOME/.claude/skills" | grep -vc '^\.')" -eq 44
