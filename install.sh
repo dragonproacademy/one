@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Instala as 44 skills do ONE. Sem alvo explícito, não instala nada.
+# Instala as 45 skills do ONE. Sem alvo explícito, não instala nada.
 # Segurança: skill existente que difere da nova vai pra backup datado em
 # <destino>/.one-backups/ antes de ser substituída — edição do usuário
 # nunca some. O manifesto <destino>/.one-manifest.txt registra o que este
@@ -42,7 +42,7 @@ install_to() {
     echo "$nome" >> "$manifest.tmp"
   done
   mv "$manifest.tmp" "$manifest"
-  echo "44 skills instaladas em $dest (backups em $dest/.one-backups, se houve)"
+  echo "45 skills instaladas em $dest (backups em $dest/.one-backups, se houve)"
 }
 
 target="${1:-}"
