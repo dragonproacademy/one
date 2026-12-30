@@ -1,4 +1,4 @@
-# Vitrine OpenRooster — Catálogo de Funcionários Digitais
+# Vitrine ONE — Catálogo de Funcionários Digitais
 
 > **Pacote ONE completo — 44 skills.** Este é o arsenal inteiro do ONE, sem faltar nenhuma: da descoberta do que vende até o dinheiro todo mês. Cada skill ganhou um **nome forte de vitrine** (simples, direto, sem jargão) — é esse nome que vende. O nome técnico da pasta fica só pra subir sem quebrar.
 
