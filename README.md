@@ -1,6 +1,6 @@
-# ONE — 44 Funcionários Digitais
+# ONE — 45 Funcionários de IA
 
-![ONE — 44 Funcionários Digitais](capa-repo-one.webp)
+![ONE — 45 Funcionários de IA](capa-repo-one.webp)
 
 Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar, proteger e reter.
 
