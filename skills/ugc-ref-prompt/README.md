@@ -30,7 +30,7 @@ Or drop the `ugc-ref-prompt/` folder directly into your agent's skills directory
 **Draft a brand-new text-only prompt from 1–3 reference pins (`VIDLAB_API_KEY`):**
 
 ```bash
-export VIDLAB_API_KEY="your-key"
+# Set VIDLAB_API_KEY through your system secure credential screen / secret manager. Never paste the key in chat, screenshots, or a plain terminal command (shell history). Local .env only outside the repo, chmod 600.
 python3 scripts/ref_to_prompt.py pin1.jpg pin2.jpg \
   --kind creator \
   --aspect 9:16 \
