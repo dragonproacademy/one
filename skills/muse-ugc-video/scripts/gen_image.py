@@ -97,8 +97,12 @@ def generate_one(body, out_path, retries=2):
             detail = e.read().decode(errors="replace")[:300]
             if e.code in (401, 403):
                 raise SystemExit(f"鉴权失败（{e.code}）：检查 GEMINI_API_KEY，或者账户是否已开通付费。{detail}")
-            err = f"HTTP {e.code}: {detail}"
-        except Exception as e:  # noqa: BLE001
+            if e.code != 429:
+                raise RuntimeError(f"HTTP {e.code} (sem retry: pode ter gerado e cobrado): {detail}")
+            err = f"HTTP 429: {detail}"; time.sleep(10 * (attempt + 1)); continue
+        except RuntimeError:
+            raise  # resposta sem imagem: repetir pode cobrar de novo
+        except Exception as e:  # noqa: BLE001  (erro de rede: retry)
             err = str(e)
         if attempt < retries:
             print(f"{out_path.name} 第 {attempt + 1} 次失败，重试：{err}", flush=True)
@@ -117,6 +121,10 @@ def main():
     p.add_argument("--aspect", default="9:16")
     p.add_argument("--size", default="2K")
     a = p.parse_args()
+    if not 1 <= a.n <= 8:
+        raise SystemExit('-n deve ficar entre 1 e 8 (teto de custo por chamada)')
+    if a.n > 1:
+        print(f'Aviso de custo: {a.n} imagens pagas serao geradas (cobranca por imagem).', flush=True)
 
     prompt = a.prompt if a.prompt else pathlib.Path(a.prompt_file).read_text(encoding="utf-8").strip()
     for ref in a.ref:
