@@ -1,4 +1,4 @@
-# Instala as 44 skills do ONE. Sem alvo explicito, nao instala nada.
+# Instala as 45 skills do ONE. Sem alvo explicito, nao instala nada.
 # Seguranca: skill existente que difere da nova vai pra backup datado em
 # <destino>\.one-backups\ antes de ser substituida. O manifesto
 # <destino>\.one-manifest.txt registra o que este instalador colocou; na
@@ -50,7 +50,7 @@ function Install-To($Dest) {
     $Novos += $Nome
   }
   Set-Content -Path $Manifest -Value $Novos
-  Write-Host "44 skills instaladas em $Dest (backups em $Dest\.one-backups, se houve)"
+  Write-Host "45 skills instaladas em $Dest (backups em $Dest\.one-backups, se houve)"
 }
 
 switch ($Target) {
