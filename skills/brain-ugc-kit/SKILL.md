@@ -1,5 +1,5 @@
 ---
-name: brain_ugc_kit
+name: brain-ugc-kit
 description: >-
   Kit de UGC com IA: playbook em 10 etapas (formato vencedor, criador
   consistente, gancho, roteiro, stills, image-to-video, voz/lip-sync, edição
