@@ -1,5 +1,5 @@
 ---
-name: mom-test-pro-2
+name: mom-test-pro
 description: Transforma conversas com clientes, leads, seguidores e audiências em fatos, compromissos e campanhas que vendem — sem falsos positivos, sem elogios vazios e sem parecer robô. Ative sempre que um agente precisar validar ofertas, investigar dores de mercado, qualificar leads, escrever copy ou roteiros de conversa, rodar pesquisas, ou conduzir DMs, comentários, calls e e-mails — em qualquer canal, junto a Grok Bot, Muse AI, OpenBot ou outro agente.
 ---
 
