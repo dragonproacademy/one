@@ -1,0 +1,23 @@
+ONE — Licença de uso e revenda
+
+Copyright (c) 2026 Alex Justino (Dragon Academy)
+
+Quem comprou ou recebeu o ONE pode usar as skills deste repositório,
+modificar e revender o pacote e as skills dele, inclusive cobrando pelo
+seu trabalho de instalação, configuração, suporte e acompanhamento.
+
+Sem garantia de resultado: o material é entregue "como está", sem garantia
+de lucro, venda ou funcionamento em qualquer ferramenta. Quem usa e quem
+revende responde pelo que promete ao cliente dele.
+
+Exceções de terceiro (valem as licenças originais, mantidos os créditos):
+- skills/ponytail — MIT, DietrichGebert (LICENSE na pasta).
+- skills/dragon-rea-video — baseado no rea-video de JuneYaooo,
+  Apache 2.0 (LICENSE-APACHE-2.0.txt e NOTICE.md na pasta).
+- skills/ugc-montage, ugc-ref-prompt, ugc-scriptwriter, ugc-teardown —
+  MIT, Machina (LICENSE em cada pasta).
+- skills/video-pro — MIT, Awesome Muse Skills contributors
+  (LICENSE e CREDITOS.txt na pasta).
+
+Marcas, nomes e obras de terceiros citados nas skills pertencem aos
+respectivos donos; a citação é referência de estudo, não endosso.
