@@ -12,7 +12,7 @@ description: >
   Sintetiza Schwartz, Hopkins, Collier, Sugarman, Halbert, Makepeace, Kennedy,
   Whitman, D'Souza, Dan Henry, Bencivenga, Bly, Wiebe, Brunson, Georgi, Hormozi
   e Carlton.
-license: uso interno do projeto
+license: "ONE — uso e revenda permitidos (ver LICENSE na raiz)"
 ---
 
 # Oferta Insana — 82 armas de funil que já venderam
