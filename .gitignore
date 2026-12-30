@@ -1,5 +1,19 @@
 .env
+.env.*
+!.env.example
 *.key
 *.pem
 node_modules/
 __pycache__/
+*.pyc
+# saídas e dados locais, nunca commitar
+evals/traces/
+**/evals/traces/
+skills/enrichlabs/
+teardowns/
+outputs/
+clips/
+frames/
+*.part
+.one-backups/
+.one-manifest.txt
