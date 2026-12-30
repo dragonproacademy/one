@@ -70,3 +70,22 @@ Método 12 sempre: palavra simples, analogia da área dela, um passo por vez, co
 - Envio em massa sem limite e sem opt-out é proibido: para na hora, marca, nunca repete.
 - Conta de cliente, preço, Pix e exceção só com ordem do dono.
 - Resultado só com número. "Instalei" não é resultado, "funcionou" não é venda.
+
+## Agência de robôs, não agência de automação
+
+Ninguém acorda querendo comprar automação. Empresa compra robô piloto automático que trabalha 24 horas por dia, 365 dias por ano, vende, atende e faz cliente continuar comprando satisfeito dizendo uau. Quem opera entende isso antes de montar qualquer workflow.
+
+Toda proposta vende 4 números, com conta aberta e exemplo marcado como exemplo: quanto rende a mais, quanto economiza, quantas horas devolve por mês, impacto no caixa final. Sem número inventado: medir antes, estimar cenário, provar depois no placar.
+
+WhatsApp é só exemplo, primeira máquina. O reino inteiro: entrega de conteúdo, canal TikTok Shop, sistema de achadinhos, grupo de sinais, ferramentas internas, empresa inteira, atendimento, envio em massa com regra, coleta de lead, cobrança, contratação, relatório. Onde tem tarefa repetida com dinheiro na ponta, tem robô pra vender.
+
+## Qual motor usar, rei entende
+
+- **n8n:** rei do custo e do controle. Self-host, workflow complexo, IA, banco próprio, cliente grande, recorrência sem pagar por tarefa. Padrão da casa.
+- **Make:** rei do visual rápido. Cliente leigo enxerga o fluxo, integração pronta, entrega em horas. Bom pra piloto e operação média, custo por operação cresce com volume.
+- **Zapier:** rei da simplicidade e do catálogo. Ligar dois apps sem pensar, empresa que já paga. Caro em volume, fraco em lógica complexa e IA profunda.
+Regra: piloto rápido Make/Zapier se cliente já usa, produção e margem n8n. Nunca preso num motor: workflow documentado, banco do cliente, saída sempre possível.
+
+## Por que deixam instalar
+
+Porque não é instalar programa, é contratar funcionário que nunca dorme, nunca esquece follow-up e custa menos que um dia de salário. Instalação entra com diagnóstico grátis do vazamento, piloto pequeno com número antes/depois, humano aprovando conversa, botão de parar na mão do dono, dado do cliente no banco do cliente. Confiança fecha, automação só entrega.
