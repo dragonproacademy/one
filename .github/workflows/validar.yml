@@ -1,0 +1,21 @@
+name: validar
+on: [push, pull_request]
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - run: python3 tools/validar_repo.py
+      - run: python3 -m py_compile $(find skills tools -name '*.py')
+      - name: install em HOME falso, 2x, sem perder edição
+        run: |
+          export HOME="$(mktemp -d)"
+          ./install.sh claude
+          echo "edicao do usuario" >> "$HOME/.claude/skills/robe/SKILL.md"
+          ./install.sh claude
+          grep -rl "edicao do usuario" "$HOME/.claude/skills/.one-backups/" || exit 1
+          test "$(ls "$HOME/.claude/skills" | grep -vc '^\.')" -eq 44
