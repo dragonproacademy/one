@@ -1,5 +1,5 @@
 ---
-name: billion-dollar-business
+name: billion-dollar-business-generica
 description: "1 Billion Dollar Business — conselho de 8 experts de negócios (Hormozi, Cardone, Godin, Gary Vee, Belfort, Brunson, Kennedy, Robbins) com 40+ frameworks para ofertas, precificação, vendas, posicionamento, conteúdo, funis, high-ticket e performance, adaptado ao One Person Business de quem instala (ofertas digitais, serviços, afiliados, e-commerce, Brasil). Use quando o dono pedir conselho de negócio, melhorar oferta/preço, vender mais, fechar venda, montar funil, conteúdo que vende ou destravar mindset — ou chamar /board, /hormozi, /cardone, /godin, /garyvee, /belfort, /brunson, /kennedy, /robbins."
 ---
 
