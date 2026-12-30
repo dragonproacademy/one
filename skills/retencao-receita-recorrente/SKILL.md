@@ -1,9 +1,9 @@
 ---
 name: retencao-receita-recorrente
-description: Super skill operacional de receita: Customer Success, retenção, receita recorrente e a camada de oferta/aquisição que determina o churn futuro (B2B e B2C, Brasil). Ative quando o pedido envolver churn, NRR/GRR, LTV/CAC, health score, onboarding, primeiros 100 dias, QBR/EBR, reativação, expansão, RFM, automação com IA, entrevistas de cliente, oferta e preço, low ticket vs high ticket, funil, discovery, proposta ou negociação. Compila Mehta, Steinman e Murphy, Coleman, Ross, Dunford, Fitzpatrick, Hormozi, Brunson, Rackham, Keenan, Voss, Blount, Whitman, D'Souza e Wickman (EOS), com as autoridades Murphy, Reichheld (NPS), Hyken e Nirpaz, e as competências de métricas financeiras, dados/RFM, IA e persuasão aplicada.
+description: "Super skill operacional de receita: Customer Success, retenção, receita recorrente e a camada de oferta/aquisição que determina o churn futuro (B2B e B2C, Brasil). Ative quando o pedido envolver churn, NRR/GRR, LTV/CAC, health score, onboarding, primeiros 100 dias, QBR/EBR, reativação, expansão, RFM, automação com IA, entrevistas de cliente, oferta e preço, low ticket vs high ticket, funil, discovery, proposta ou negociação. Compila Mehta, Steinman e Murphy, Coleman, Ross, Dunford, Fitzpatrick, Hormozi, Brunson, Rackham, Keenan, Voss, Blount, Whitman, D'Souza e Wickman (EOS), com as autoridades Murphy, Reichheld (NPS), Hyken e Nirpaz, e as competências de métricas financeiras, dados/RFM, IA e persuasão aplicada."
 version: 1.1.0
 language: pt-BR
-license: uso interno
+license: "ONE — uso e revenda permitidos (ver LICENSE na raiz)"
 ---
 
 # Super Skill — Retenção e Receita Recorrente
