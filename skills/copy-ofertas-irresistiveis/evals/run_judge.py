@@ -25,8 +25,12 @@ BASE = Path(__file__).resolve().parent.parent
 SKILL = BASE / "SKILL.md"
 CASOS = BASE / "evals" / "casos.jsonl"
 
-# Preço por 1M tokens (USD). Ajuste se o provedor mudar.
-PRECO = {"input": 2.50, "output": 10.00}
+# Preço por 1M tokens (USD), por modelo. Modelo fora da tabela = erro,
+# nunca custo calculado com preço de outro modelo.
+PRECOS = {
+    "gpt-4o": {"input": 2.50, "output": 10.00},
+    "gpt-4o-mini": {"input": 0.15, "output": 0.60},
+}
 
 JUDGE_SCHEMA = {
     "name": "avaliacao_copy",
@@ -105,7 +109,8 @@ def chamar_modelo(modelo: str, sistema: str, usuario: str) -> tuple[dict, dict]:
     )
     latencia = time.monotonic() - inicio
     uso = resp.usage
-    custo = (uso.prompt_tokens * PRECO["input"] + uso.completion_tokens * PRECO["output"]) / 1_000_000
+    preco = PRECOS[modelo]
+    custo = (uso.prompt_tokens * preco["input"] + uso.completion_tokens * preco["output"]) / 1_000_000
     meta = {"modelo": modelo, "latencia_s": round(latencia, 2),
             "tokens_in": uso.prompt_tokens, "tokens_out": uso.completion_tokens,
             "custo_usd": round(custo, 6)}
@@ -117,7 +122,8 @@ def main() -> int:
     ap.add_argument("--caso", help="id do caso, ex. caso-03")
     ap.add_argument("--todos", action="store_true")
     ap.add_argument("--model", default=os.environ.get("EVAL_MODEL", "gpt-4o"))
-    ap.add_argument("--resposta", help="arquivo com a resposta a avaliar")
+    ap.add_argument("--resposta", help="arquivo com a resposta a avaliar (um caso)")
+    ap.add_argument("--respostas-dir", help="pasta com <caso>.md por caso (obrigatório com --todos)")
     ap.add_argument("--out", default=str(BASE / "evals" / "traces"))
     args = ap.parse_args()
 
@@ -132,7 +138,15 @@ def main() -> int:
         print("Dependência ausente: pip install openai", file=sys.stderr)
         return 3
 
-    if not args.resposta:
+    if args.model not in PRECOS:
+        print(f"Modelo sem preço conhecido: {args.model}. "
+              f"Adicione em PRECOS ou use um de: {', '.join(PRECOS)}", file=sys.stderr)
+        return 2
+    if args.todos and not args.respostas_dir:
+        print("--todos exige --respostas-dir com um <caso>.md por caso; "
+              "uma resposta só não avalia todos os casos.", file=sys.stderr)
+        return 2
+    if not args.todos and not args.resposta:
         print("Falta --resposta <arquivo.md> com a peça a avaliar.", file=sys.stderr)
         return 2
 
@@ -142,12 +156,19 @@ def main() -> int:
         print(f"Caso não encontrado: {args.caso}", file=sys.stderr)
         return 2
 
-    resposta = Path(args.resposta).read_text(encoding="utf-8")
+    resposta = Path(args.resposta).read_text(encoding="utf-8") if args.resposta else ""
     skill = carregar_skill()
     Path(args.out).mkdir(parents=True, exist_ok=True)
     resultados = []
 
     for caso in alvo:
+        if args.todos:
+            arq = Path(args.respostas_dir) / f"{caso['id']}.md"
+            if not arq.exists():
+                print(f"{caso['id']}: sem resposta em {arq}", file=sys.stderr)
+                resultados.append({"caso": caso["id"], "erro": f"sem resposta: {arq}"})
+                continue
+            resposta = arq.read_text(encoding="utf-8")
         prompt = USUARIO.format(
             skill=skill, briefing=caso["briefing"],
             esperado=json.dumps(caso["esperado"], ensure_ascii=False),
