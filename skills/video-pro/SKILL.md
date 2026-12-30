@@ -1,6 +1,6 @@
 ---
 name: video-pro
-description: Cuida da parte técnica do vídeo profissional: codecs, compressão, proporções de tela e especificações de entrega. Use quando a pessoa quiser comprimir vídeo, escolher as configurações de exportação, preparar para YouTube, Reels ou cliente, ou resolver problema de qualidade e tamanho de arquivo.
+description: "Cuida da parte técnica do vídeo profissional: codecs, compressão, proporções de tela e especificações de entrega. Use quando a pessoa quiser comprimir vídeo, escolher as configurações de exportação, preparar para YouTube, Reels ou cliente, ou resolver problema de qualidade e tamanho de arquivo."
 category: media
 ---
 
