@@ -36,14 +36,14 @@ python3 scripts/teardown.py path/to/ad.mp4 --prep-only --out-dir teardowns/
 **Option B — Automated teardown via VidLab (`VIDLAB_API_KEY`):**
 
 ```bash
-export VIDLAB_API_KEY="your-key"
+# Set VIDLAB_API_KEY through your system secure credential screen / secret manager. Never paste the key in chat, screenshots, or a plain terminal command (shell history). Local .env only outside the repo, chmod 600.
 python3 scripts/teardown.py path/to/ad.mp4 --provider vidlab --out-dir teardowns/
 ```
 
 **Option C — Automated teardown with native video + audio via Gemini (`GEMINI_API_KEY`):**
 
 ```bash
-export GEMINI_API_KEY="your-key"
+# Set GEMINI_API_KEY through your system secure credential screen / secret manager. Never paste the key in chat, screenshots, or a plain terminal command (shell history). Local .env only outside the repo, chmod 600.
 python3 scripts/teardown.py path/to/ad.mp4 --provider gemini --out-dir teardowns/
 ```
 
