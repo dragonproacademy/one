@@ -5,6 +5,7 @@ As chaves ficam só na memória: nunca são impressas nem gravadas em arquivo.
 """
 import os
 import pathlib
+import stat
 
 ENV_FILE = pathlib.Path.home() / ".ugc-creator-affiliate" / ".env"
 
@@ -12,6 +13,11 @@ ENV_FILE = pathlib.Path.home() / ".ugc-creator-affiliate" / ".env"
 def _load_env_file():
     values = {}
     if ENV_FILE.exists():
+        if os.name == "posix" and stat.S_IMODE(ENV_FILE.stat().st_mode) & 0o077:
+            raise SystemExit(
+                f"{ENV_FILE} esta legivel por outros usuarios. "
+                f"Rode: chmod 600 {ENV_FILE} (chave nunca em arquivo aberto)"
+            )
         for line in ENV_FILE.read_text(encoding="utf-8").splitlines():
             line = line.strip()
             if not line or line.startswith("#") or "=" not in line:
