@@ -24,6 +24,10 @@ Nunca inventar resultado, preço, cliente ou depoimento. Sem prova, marcar lacun
 4. **HeyReach n8n templates** — https://www.heyreach.io/n8n-templates
    Prospecção LinkedIn B2B: comentário vira lead, resposta positiva vai CRM, agente marca call, qualifica lead, sincroniza HubSpot/Airtable/Sheets. Precisa conta HeyReach. LinkedIn tem limite: volume baixo, conta aquecida, humano aprova resposta.
 
+## Banco de 340 referências
+
+`references/banco-300-referencias.md` — 340 referências reais coletadas via Keenable em 2026-12-30 (150 queries EN/PT, 735 URLs únicas, curadoria das melhores), em 19 categorias: n8n, Make, Zapier, WhatsApp, agentes/MCP, lead, TikTok Shop/conteúdo, CRM/follow-up, contratação, financeiro, banco/memória, hospedagem, vender agência, email, ecommerce, atendimento, negócio local, dados e operação. ⭐ marca as 3 melhores de cada categoria. Uso método 12: 1 dor → 3 referências ⭐ → adapta a mais simples → audita → liga pequeno → placar prova. Nenhuma URL inventada; preço/limite conferir na fonte antes de prometer.
+
 ## WhatsApp que vende (primeira máquina)
 
 Não é automação seca: é vendedor com cérebro. Cliente chama, IA entende, responde com personalidade da pessoa, quebra objeção, manda link certo, anota no banco, volta em quem sumiu e chama humano quando trava.
