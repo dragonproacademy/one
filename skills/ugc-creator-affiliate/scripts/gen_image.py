@@ -104,8 +104,10 @@ def generate_one(body, out_path, timeout, retries=2):
                 err = f"HTTP 429 (limite de uso): {detail}"
                 time.sleep(10 * (attempt + 1))
                 continue
-            err = f"HTTP {e.code}: {detail}"
-        except Exception as e:  # noqa: BLE001
+            raise RuntimeError(f"HTTP {e.code} (sem retry: pode ter gerado e cobrado): {detail}")
+        except RuntimeError:
+            raise  # resposta sem imagem: repetir pode cobrar de novo
+        except Exception as e:  # noqa: BLE001  (erro de rede: retry)
             err = str(e)
         if attempt < retries:
             print(f"{out_path.name}: tentativa {attempt + 1} falhou, repetindo: {err}", flush=True)
@@ -126,6 +128,10 @@ def main():
     p.add_argument("--timeout", type=int, default=300)
     p.add_argument("--retries", type=int, default=2)
     a = p.parse_args()
+    if not 1 <= a.n <= 8:
+        raise SystemExit('-n deve ficar entre 1 e 8 (teto de custo por chamada)')
+    if a.n > 1:
+        print(f'Aviso de custo: {a.n} imagens pagas serao geradas (cobranca por imagem).', flush=True)
 
     prompt = a.prompt if a.prompt else pathlib.Path(a.prompt_file).read_text(encoding="utf-8").strip()
     for ref in a.ref:
