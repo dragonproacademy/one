@@ -1,6 +1,6 @@
 ---
 name: dark-pack-viral-ia
-description: "Dark Pack Viral com IA — canal dark/sem aparecer que posta todo dia e vende: escolher 1 formato viral (objeto falante, stickman, wojak, pixel science, história narrada, ASMR/satisfying, mascote de marca), roteiro curto em português, prompt de imagem/vídeo, voz, legenda, capa, postagem e medição 48h. Use quando o usuário pedir canal dark, vídeo viral sem aparecer, fruta/objeto falante, stickman, ASMR, história narrada, mascote pra marca, skeleton/esqueleto falante ou volume de vídeo com IA. Fontes e formatos adaptados do AI Century (aicenturies.com), com método ONE."
+description: "Dark Pack Viral com IA — canal dark/sem aparecer que posta todo dia e vende: escolher 1 formato viral (objeto falante, stickman, wojak, pixel science, história narrada, ASMR/satisfying, mascote de marca), roteiro curto em português, prompt de imagem/vídeo, voz, legenda, capa, postagem e medição 48h. Use quando o usuário pedir canal dark, vídeo viral sem aparecer, fruta/objeto falante, stickman, ASMR, história narrada, mascote pra marca, skeleton/esqueleto falante, novelinha/doraminha/micro-drama ou volume de vídeo com IA. Fontes e formatos adaptados do AI Century (aicenturies.com), com método ONE."
 ---
 
 # Dark Pack Viral com IA 🐉
@@ -48,4 +48,4 @@ Detalhe de cada formato, entrada → saída e prompt-base: `references/formatos.
 - Conteúdo repetitivo idêntico derruba canal: variar tema, objeto e gancho, manter o formato.
 - Fonte externa de skills/prompts (AI Century e outras): usar a ideia e o formato, escrever prompt próprio em português; não redistribuir arquivo/prompt alheio como coleção. MCP de terceiro só com aprovação do usuário, sabendo que ele recebe os argumentos da conversa.
 
-Catálogo completo de formatos dark pra escolher e testar: `references/catalogo-completo.md`. Fontes, links e o que cada recurso externo faz: `references/fontes.md`.
+Catálogo completo de formatos dark pra escolher e testar: `references/catalogo-completo.md`. Inventário expandido do radar (110 tutoriais, ~53 skills, 79 loja, 86 prompts, 136 nichos, 157 ferramentas; skeleton/novelinha/doraminha/micro-drama e template original por categoria): `references/catalogo-expandido.md` — ler quando pedirem catálogo completo, novelinha ou onde mora um formato. Fontes, links e o que cada recurso externo faz: `references/fontes.md`.
