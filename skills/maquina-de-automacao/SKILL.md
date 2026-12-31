@@ -26,6 +26,8 @@ Nunca inventar resultado, preço, cliente ou depoimento. Sem prova, marcar lacun
 
 ## Banco de dados: 167.075 automações
 
+O banco grande fica fora do clone pra repo continuar leve. Baixar o zip completo no Release: https://github.com/dragonproacademy/one/releases/tag/maquina-automacao-banco-v1 — extrair e substituir a pasta `maquina-de-automacao`.
+
 `references/automacoes.db` (SQLite + busca FTS) e `references/automacoes.csv` — **167.075 automações reais** coletadas 2026-12-30 só com metadados públicos (título, nicho/mercado, ferramenta, integrações, URL, descrição curta), sem baixar código de terceiro: Zapier templates 131.527, n8n.io templates 14.264, AutoGineer 10.999, Make templates 7.830, zie619 workflows 2.061, banco curado Keenable 335, HeyReach 59. Separado por nichos e mercados: Lead e prospecção 53.042, Vendas CRM follow-up 27.508, Calendário e operação 27.291, Atendimento 9.733, Financeiro 8.132, Outros 6.462, Hospedagem/infra 6.280, Vender agência 5.685, Dados/relatórios 5.525, Contratação RH 4.869, Agentes IA/MCP 3.966, TikTok Shop/conteúdo 3.362, Email marketing 2.831, Ecommerce 1.179, WhatsApp que vende 629, Negócio local 302, Banco/memória 279. ⭐ = curada ou muito vista.
 
 Buscar antes de construir, método 12:
