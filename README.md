@@ -15,7 +15,7 @@ Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar
 - **Antigravity / Gravity**: leia `AGENTS.md` e `GEMINI.md`.
 
 ## Como usar em 3 passos
-1. Instale primeiro o essencial da sua frente (5 skills), não as 44 de uma vez.
+1. Instale primeiro o essencial da sua frente (5 skills), não as 45 de uma vez.
 2. Confirme cada skill instalada pelo nome.
 3. Peça a missão 1 com número: lista, abordados, responderam, reunião, proposta, pago, R$.
 
@@ -110,6 +110,11 @@ nada é instalado. Licença de uso e revenda: ver `LICENSE`.
 | 45 | **Máquina de Automação** | Robôs que vendem: WhatsApp com cérebro, lead, atendimento, follow-up, YouTube, LinkedIn e contratação automatizados pra ti e pros teus clientes. | `maquina-de-automacao` |
 
 Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
+
+## Atualização 2026-12-31 — Dark expandido + banco da Máquina
+
+- **Dark Pack Viral com IA** expandido no repo: catálogo expandido + prompts dos 70 formatos divididos em 4 arquivos (01–18, 19–31, 32–50, 51–70), skeleton, novelinha e doraminha.
+- **Banco da Máquina de Automação: 167.075 automações.** O arquivo grande fica fora do clone pra baixar rápido. Passo simples: baixa o zip no [Release do banco](https://github.com/dragonproacademy/one/releases/tag/maquina-automacao-banco-v1), extrai e substitui a pasta `skills/maquina-de-automacao` pela do zip. Aí a busca local funciona: `python3 skills/maquina-de-automacao/scripts/buscar_automacao.py whatsapp lead`.
 
 ## Atualização 2026-12-30 — ONE 45 skills
 

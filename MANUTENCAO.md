@@ -19,4 +19,9 @@ mesma entrega** — `tools/validar_repo.py` (CI) confere o que dá pra conferir.
   `index.html` é página única com imagem embutida de propósito (abre
   sozinha, sem arquivo vizinho).
 
+- **Banco da Máquina** (`automacoes.db`/`.csv`, 167.075): fora do git
+  (`.gitignore`), vai no Release `maquina-automacao-banco-v1`. Nunca
+  commitar o banco no clone; atualizou o banco, sobe Release novo e
+  troca o link na skill/README/AGENTS na mesma entrega.
+
 Antes de subir qualquer atualização: `python3 tools/validar_repo.py`.

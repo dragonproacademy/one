@@ -402,6 +402,15 @@
 - **Pedido pronto pra copiar:** `Escolha 1 formato dark pra mim e monte personagem travado, roteiro de 30 segundos e capa: meu produto é [produto]`
 - Pasta (slug técnico): `dark-pack-viral-ia`
 
+### Máquina de Automação
+
+- **O que faz:** Robôs que vendem: WhatsApp com cérebro, lead, atendimento, follow-up, YouTube, LinkedIn e contratação automatizados, com banco de 167.075 automações pra escolher a mais simples e adaptar.
+- **Pra quem é:** Quem perde cliente porque demora a responder ou esquece de voltar em quem chamou.
+- **Como vira dinheiro:** Lead respondido rápido e follow-up sem esquecimento viram reunião e venda; a mesma máquina pode ser vendida pra cliente local.
+- **Pedido pronto pra copiar:** `Monte minha máquina de WhatsApp que vende [produto] pra [cliente]: funil, respostas, follow-up e placar de 7 dias`
+- Pasta (slug técnico): `maquina-de-automacao`
+- Banco grande fora do clone: baixar o zip no Release https://github.com/dragonproacademy/one/releases/tag/maquina-automacao-banco-v1 e substituir a pasta.
+
 ---
 
 ## Tabela rápida: nome forte → pasta
@@ -460,9 +469,10 @@ Estes têm arquivos de programa dentro da pasta. Alguns chamam serviço externo 
 
 - **Oferta Insana** (`copy-ofertas-irresistiveis`): `evals/run_eval.py`, `evals/run_judge.py`, `evals/validar_pacote.py`
 - **Vídeo Falando Pra Câmera Sem Aparecer** (`muse-ugc-video`): `scripts/common.py`, `scripts/gen_image.py`, `scripts/gen_video.py`, `scripts/review_sheet.py`
-- **Vendedor Virtual Que Não Cansa** (`ugc-creator-affiliate`): `evals/run_evals.py`, `scripts/board_prompt.py`, `scripts/common.py`, `scripts/fetch_enrichlabs_skills.py`, `scripts/gen_image.py`, `scripts/gen_video.py`
+- **Vendedor Virtual Que Não Cansa** (`ugc-creator-affiliate`): `scripts/board_prompt.py`, `scripts/common.py`, `scripts/fetch_enrichlabs_skills.py`, `scripts/gen_image.py`, `scripts/gen_video.py`
 - **Desmonte o Vídeo Que Vendeu Muito** (`ugc-teardown`): `scripts/teardown.py`
 - **Copie o Estilo da Foto Perfeita** (`ugc-ref-prompt`): `scripts/ref_to_prompt.py`
+- **Máquina de Automação** (`maquina-de-automacao`): `scripts/buscar_automacao.py` (só busca no banco local, sem custo externo; banco vem do Release)
 - **Edição de Vídeo Que Segura o Dedo** (`ugc-montage`): `scripts/analyze_ref.py`, `scripts/montage.py`, `scripts/render_overlay.mjs`
 
 Os demais funcionários são só texto de método, sem programinha.

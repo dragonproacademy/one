@@ -94,6 +94,48 @@ for nome in ["adskills-output-voice.md", "connected-account-safety.md"]:
     if len(hs) > 1:
         erros.append(f"references/{nome}: {len(copias)} cópias divergiram (ver MANUTENCAO.md)")
 
+# contagem velha sem a palavra "skills" (44 pessoas, os 44, 44 de uma vez)
+for arq in ["README.md", "VITRINE.md", "AGENTS.md", "install.sh", "install.ps1"]:
+    texto = (ROOT / arq).read_text(encoding="utf-8")
+    for n in re.findall(r"\b(19|39|40|41|42|43|44)\s+(?:pessoas|funcionários|de uma vez)\b|\bos (44|43|42)\b", texto, re.I):
+        erros.append(f"{arq}: contagem velha {n} (repo tem {total})")
+idx = (ROOT / "index.html").read_text(encoding="utf-8", errors="replace")
+for padrao in [r"Os 44\b", r"os 44\b", r"44 pessoas", r"equipe de 44"]:
+    if re.search(padrao, idx):
+        erros.append(f"index.html: contagem velha {padrao!r} (repo tem {total})")
+
+# palavra-chave de porta / segredo / CPF nunca no repo público
+for arq in [ROOT / "README.md", ROOT / "VITRINE.md", ROOT / "index.html",
+            *sorted((ROOT / "skills").glob("*/SKILL.md"))]:
+    texto = arq.read_text(encoding="utf-8", errors="replace")
+    portas = "FLOR" + "PAQUISTANESA|" + "ROOSTER" + "ONE|" + "REVO" + "2027"  # montado pra não vazar no repo
+    if re.search(portas + r"|sk-[A-Za-z0-9_-]{20,}|ghp_[A-Za-z0-9]{20,}|\b\d{3}\.\d{3}\.\d{3}-\d{2}\b", texto):
+        erros.append(f"{arq.relative_to(ROOT)}: palavra-chave/segredo/CPF no repo")
+
+# banco da Máquina: fora do git, link do Release na skill e no README
+gi = (ROOT / ".gitignore").read_text(encoding="utf-8")
+for nome in ["automacoes.db", "automacoes.csv"]:
+    if nome not in gi:
+        erros.append(f".gitignore: falta {nome} (banco vai no Release, não no clone)")
+for arq in ["skills/maquina-de-automacao/SKILL.md", "README.md", "AGENTS.md"]:
+    if "maquina-automacao-banco-v1" not in (ROOT / arq).read_text(encoding="utf-8"):
+        erros.append(f"{arq}: sem link do Release do banco")
+
+# Dark expandido completo
+for nome in ["catalogo-expandido.md", "prompts-01-18-shorts-cinematic-asmr.md",
+             "prompts-19-31-estilos-venda.md", "prompts-32-50-animais-diy-satisfying.md",
+             "prompts-51-70-loja-extras.md"]:
+    if not (ROOT / "skills/dark-pack-viral-ia/references" / nome).exists():
+        erros.append(f"dark-pack-viral-ia: falta references/{nome}")
+
+# toda skill aparece no README e na VITRINE
+for arq in ["README.md", "VITRINE.md"]:
+    texto = (ROOT / arq).read_text(encoding="utf-8")
+    for pasta in skills:
+        if pasta.name not in texto:
+            erros.append(f"{arq}: skill {pasta.name} não aparece")
+
+
 if erros:
     print(f"FALHOU ({len(erros)}):")
     for e in erros:

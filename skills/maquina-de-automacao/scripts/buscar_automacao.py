@@ -18,6 +18,11 @@ def main():
     p.add_argument('--limite', type=int, default=10)
     p.add_argument('--categorias', action='store_true', help='lista nichos e mercados com contagem')
     a = p.parse_args()
+    if not os.path.exists(DB):
+        print('Banco ainda não baixado 😕 Ele fica fora do clone pra baixar rápido.')
+        print('Passo simples: baixa o zip em https://github.com/dragonproacademy/one/releases/tag/maquina-automacao-banco-v1')
+        print('Extrai e substitui a pasta maquina-de-automacao pela do zip. Aí roda a busca de novo. 💰')
+        return 1
     con = sqlite3.connect(DB); con.row_factory = sqlite3.Row
     if a.categorias:
         total = con.execute('SELECT COUNT(*) FROM automacoes').fetchone()[0]
@@ -28,8 +33,9 @@ def main():
     where, params = [], []
     if a.palavras:
         q = ' AND '.join('"' + re.sub(r'[^A-Za-zÀ-ÿ0-9 ]', ' ', w).strip() + '"' for w in a.palavras if w.strip())
-        where.append('id IN (SELECT rowid FROM automacoes_fts WHERE automacoes_fts MATCH ?)')
-        params.append(q)
+        if q:
+            where.append('id IN (SELECT rowid FROM automacoes_fts WHERE automacoes_fts MATCH ?)')
+            params.append(q)
     if a.categoria:
         where.append('categoria LIKE ?'); params.append('%' + a.categoria + '%')
     if a.ferramenta:
@@ -52,4 +58,4 @@ def main():
     print('Próximo passo método 12: abre a ⭐, audita antes de botar chave, adapta a mais simples, liga pequeno com 10 entradas e mede no placar. 💰')
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main() or 0)

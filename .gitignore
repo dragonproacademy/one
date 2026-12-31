@@ -15,5 +15,8 @@ outputs/
 clips/
 frames/
 *.part
+# banco grande da Maquina: fora do clone, vai no Release maquina-automacao-banco-v1
+skills/maquina-de-automacao/references/automacoes.db
+skills/maquina-de-automacao/references/automacoes.csv
 .one-backups/
 .one-manifest.txt
