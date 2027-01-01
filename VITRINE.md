@@ -1,6 +1,6 @@
 # Vitrine ONE — Catálogo de Funcionários Digitais
 
-> **Pacote ONE completo — 45 skills.** Este é o arsenal inteiro do ONE, sem faltar nenhuma: da descoberta do que vende até o dinheiro todo mês. Cada skill ganhou um **nome forte de vitrine** (simples, direto, sem jargão) — é esse nome que vende. O nome técnico da pasta fica só pra subir sem quebrar.
+> **Pacote ONE completo — 46 skills.** Este é o arsenal inteiro do ONE, sem faltar nenhuma: da descoberta do que vende até o dinheiro todo mês. Cada skill ganhou um **nome forte de vitrine** (simples, direto, sem jargão) — é esse nome que vende. O nome técnico da pasta fica só pra subir sem quebrar.
 
 **Pra quem vai subir na vitrine:** este arquivo explica tudo sozinho. Cada item abaixo é um funcionário digital pronto: você sobe a pasta dele, usa o **nome forte** como título de venda e a frase simples como descrição. O nome técnico da pasta (slug) fica só na última linha de cada item, pra subir sem quebrar nada.
 
@@ -462,6 +462,7 @@
 | Dragon REA Video: A Receita do Vídeo Que Vendeu | `dragon-rea-video` |
 | Dark Pack Viral com IA | `dark-pack-viral-ia` |
 | Máquina de Automação | `maquina-de-automacao` |
+| Dev com Café (beta) | `dev-com-cafe` |
 
 ## Funcionários com programinha (script) — atenção ao custo
 
@@ -478,4 +479,4 @@ Estes têm arquivos de programa dentro da pasta. Alguns chamam serviço externo 
 Os demais funcionários são só texto de método, sem programinha.
 
 
-**Total da vitrine: 45 funcionários digitais.**
+**Total da vitrine: 46 funcionários digitais.**

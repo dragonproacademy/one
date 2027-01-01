@@ -1,11 +1,11 @@
-# ONE — 45 Funcionários de IA
+# ONE — 46 Funcionários de IA
 
-![ONE — 45 Funcionários de IA](capa-repo-one.webp)
+![ONE — 46 Funcionários de IA](capa-repo-one.webp)
 
 Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar, proteger e reter.
 
 ## O que tem dentro
-45 skills em `skills/`, na ordem do dinheiro: descobrir → oferta → produzir → anunciar → fechar → proteger → reter. Catálogo completo com nome forte e pedido pronto em `VITRINE.md`.
+46 skills em `skills/`, na ordem do dinheiro: descobrir → oferta → produzir → anunciar → fechar → proteger → reter. Catálogo completo com nome forte e pedido pronto em `VITRINE.md`.
 
 ## Onde funciona
 - **Muse**: copie as pastas de `skills/` para as custom skills do seu Muse e confirme cada uma pelo nome.
@@ -15,7 +15,7 @@ Uma pessoa só, com uma equipe inteira de agentes trabalhando pra vender, fechar
 - **Antigravity / Gravity**: leia `AGENTS.md` e `GEMINI.md`.
 
 ## Como usar em 3 passos
-1. Instale primeiro o essencial da sua frente (5 skills), não as 45 de uma vez.
+1. Instale primeiro o essencial da sua frente (5 skills), não as 46 de uma vez.
 2. Confirme cada skill instalada pelo nome.
 3. Peça a missão 1 com número: lista, abordados, responderam, reunião, proposta, pago, R$.
 
@@ -33,7 +33,7 @@ Um comando baixa o sistema inteiro:
 git clone https://github.com/dragonproacademy/one.git && cd one
 ```
 
-Depois instala as 45 skills na ferramenta que tu já usa:
+Depois instala as 46 skills na ferramenta que tu já usa:
 
 ```bash
 ./install.sh claude      # Claude Code  -> ~/.claude/skills
@@ -59,7 +59,7 @@ backup datado em `.one-backups/` dentro da pasta de destino antes de ser
 substituída — edição tua nunca some. Sem alvo (`./install.sh` sozinho)
 nada é instalado. Licença de uso e revenda: ver `LICENSE`.
 
-## Os 45 funcionários
+## Os 46 funcionários
 
 | # | Funcionário | O que faz | Pasta |
 |---|---|---|---|
@@ -108,6 +108,7 @@ nada é instalado. Licença de uso e revenda: ver `LICENSE`.
 | 43 | **Dragon REA Video: A Receita do Vídeo Que Vendeu** | Desmonta o vídeo que bombou cena por cena — filmado, IA ou código — e entrega o plano pra refazer com seu produto. | `dragon-rea-video` |
 | 44 | **Dark Pack Viral com IA** | Canal sem aparecer que posta todo dia: objeto falante, stickman, história narrada, ASMR e mascote de marca, com roteiro, prompt e medição. | `dark-pack-viral-ia` |
 | 45 | **Máquina de Automação** | Robôs que vendem: WhatsApp com cérebro, lead, atendimento, follow-up, YouTube, LinkedIn e contratação automatizados pra ti e pros teus clientes. | `maquina-de-automacao` |
+| 46 | **Dev com Café (beta)** | Página premium sem cara de IA: método em 7 goles, referência Framer/Figma, imagem, motion e prova. | `dev-com-cafe` |
 
 Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.md).
 
@@ -116,7 +117,7 @@ Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.
 - **Dark Pack Viral com IA** expandido no repo: catálogo expandido + prompts dos 70 formatos divididos em 4 arquivos (01–18, 19–31, 32–50, 51–70), skeleton, novelinha e doraminha.
 - **Banco da Máquina de Automação: 167.075 automações.** O arquivo grande fica fora do clone pra baixar rápido. Passo simples: baixa o zip no [Release do banco](https://github.com/dragonproacademy/one/releases/tag/maquina-automacao-banco-v1), extrai e substitui a pasta `skills/maquina-de-automacao` pela do zip. Aí a busca local funciona: `python3 skills/maquina-de-automacao/scripts/buscar_automacao.py whatsapp lead`.
 
-## Atualização 2026-12-30 — ONE 45 skills
+## Atualização 2026-12-30 — ONE ganha a Máquina de Automação
 
 - **Máquina de Automação** (`maquina-de-automacao`): robôs que vendem. WhatsApp com cérebro primeiro, lead, atendimento, follow-up, YouTube, LinkedIn, contratação e financeiro automatizados pra ti e pros teus clientes, com kit completo de instalação, hospedagem, estratégia e funil.
 
@@ -130,3 +131,6 @@ Detalhe completo de cada um, com pedido pronto pra copiar: [VITRINE.md](VITRINE.
 
 - **UGC Creator Affiliate atualizada**: remake de formato viral com Popost (link vira projeto editável), pacote de consistência fechado (foto + board JSON + corpo inteiro + expressões + casa), roupa/fundo rotacionando pra parecer pessoa real, voz travada sincronizada e capa em todo vídeo. Detalhe em `skills/ugc-creator-affiliate/references/popost-remake.md`.
 - **Oferta Insana v1.3.1**: 82 armas de funil mineradas de Swipefile/Swiped, com a biblioteca completa em `skills/copy-ofertas-irresistiveis/references/swipe-funis.md` e referências por tema.
+
+## Atualização 2027-01-01 — Skill 46 beta: Dev com Café
+Dev com Café entra em beta como skill 46: método Café em 7 Goles, referências Framer/Figma auditadas, página premium com imagem, motion e prova em navegador real. Instale pelo nome `dev-com-cafe`, teste numa página real e traga a prova.

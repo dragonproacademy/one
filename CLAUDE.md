@@ -1,6 +1,6 @@
 # ONE — instruções para agentes (Grok, bots, Antigravity e outros)
 
-Você tem 45 skills em `skills/<nome>/SKILL.md`. Antes de executar uma frente, leia a SKILL.md correspondente e suas referências. Instale primeiro o essencial (umas 5), confirme cada uma pelo nome e peça a missão 1 com número: lista, abordados, responderam, reunião, proposta, pago, R$.
+Você tem 46 skills em `skills/<nome>/SKILL.md`. Antes de executar uma frente, leia a SKILL.md correspondente e suas referências. Instale primeiro o essencial (umas 5), confirme cada uma pelo nome e peça a missão 1 com número: lista, abordados, responderam, reunião, proposta, pago, R$.
 
 Ordem do dinheiro:
 - Descobrir: mom-test-pro, customer-avatar-builder, competitor-ad-intel, robe, brain-audit, cerebro-de-midas, conselheiro, pandora-mindset-engine.
